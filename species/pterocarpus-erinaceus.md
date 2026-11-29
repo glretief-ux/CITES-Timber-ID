@@ -21,6 +21,9 @@ The annotation above decides which products need a document at all. Details, val
 ![Pterocarpus erinaceus end grain](../docs/photos/pterocarpus-erinaceus/pterocarpus-erinaceus-commons-1.jpg)  
 *Pterocarpus erinaceus* - transverse (cross-section), microscope section, scale bar 500 micrometres (more magnified than a hand lens). Wikimedia Commons, CC BY-SA 4.0.
 
+![Pterocarpus erinaceus end grain](../docs/photos/pterocarpus-erinaceus/pterocarpus-erinaceus-liu2024.jpg)  
+*Pterocarpus erinaceus* - transverse (end grain), hand-lens scale photo (XyloTron), exact width not stated. Liu et al. 2024, CC BY 4.0.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/pterocarpus-erinaceus.svg)
 
 ## Key diagnostic summary

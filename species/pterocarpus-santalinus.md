@@ -18,6 +18,9 @@ The annotation above decides which products need a document at all. Details, val
 
 ## End-grain view
 
+![Pterocarpus santalinus end grain](../docs/photos/pterocarpus-santalinus/pterocarpus-santalinus-liu2024.jpg)  
+*Pterocarpus santalinus* - transverse (end grain), hand-lens scale photo (XyloTron), exact width not stated. Liu et al. 2024, CC BY 4.0.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/pterocarpus-santalinus.svg)
 
 ## Key diagnostic summary

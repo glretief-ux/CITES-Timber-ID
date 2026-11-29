@@ -27,6 +27,9 @@ The annotation above decides which products need a document at all. Details, val
 ![Pterocarpus tinctorius end grain](../docs/photos/pterocarpus-tinctorius/pterocarpus-tinctorius-rmca-3.jpg)  
 *Pterocarpus tinctorius* - transverse (cross-section), microscope section (more magnified than a hand lens). RMCA Tervuren, CC BY 4.0.
 
+![Pterocarpus tinctorius end grain](../docs/photos/pterocarpus-tinctorius/pterocarpus-tinctorius-liu2024.jpg)  
+*Pterocarpus tinctorius* - transverse (end grain), hand-lens scale photo (XyloTron), exact width not stated. Liu et al. 2024, CC BY 4.0.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/pterocarpus-tinctorius.svg)
 
 ## Key diagnostic summary

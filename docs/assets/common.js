@@ -71,8 +71,11 @@
     d.byId = Object.fromEntries(d.taxa.map(t => [t.id, t]));
     return d;
   }));
+  /* microscope sections are much more magnified than a 10x lens, so they never stand in for a lens photo */
+  const isMicro = p => /microscope/i.test(p.optics || "");
+  const lensPhotos = t => (t.photos || []).filter(p => !isMicro(p));
   const thumb = t => {
-    const p = (t.photos || []).find(x => x.listed !== false) || (t.photos || [])[0];
+    const l = lensPhotos(t), p = l.find(x => x.listed !== false) || l[0];
     return p ? '<span class="lens ' + t.appendix + '"><img loading="lazy" alt="" src="' + BASE + "photos/" + p.thumb + '"></span>'
       : '<span class="lens draw ' + t.appendix + '"><img loading="lazy" alt="" src="' + BASE + t.schematic + '"></span>';
   };
@@ -90,7 +93,7 @@
     if (t.id === "dalbergia-spp") extra += "<i>Dalbergia</i> originating in and exported from Mexico follows annotation #6 (logs, sawn wood, veneer, plywood only). ";
     return { codes, extra, app: sp ? sp.app : t.appendix };
   }
-  window.TID = { BASE, esc, fold, chip, DOCS, loadTimber, thumb, names, listing, $: s => document.querySelector(s) };
+  window.TID = { BASE, esc, fold, chip, DOCS, loadTimber, thumb, isMicro, lensPhotos, names, listing, $: s => document.querySelector(s) };
   if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register(BASE + "sw.js").catch(() => {});
   const app = document.createElement("script"); app.src = BASE + "assets/pwa.js"; document.body.append(app);
 })();

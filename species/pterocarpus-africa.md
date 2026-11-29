@@ -27,6 +27,9 @@ The annotation above decides which products need a document at all. Details, val
 ![Pterocarpus soyauxii end grain](../docs/photos/pterocarpus-africa/pterocarpus-soyauxii-rmca-3.jpg)  
 *Pterocarpus soyauxii* - transverse (cross-section), microscope section (more magnified than a hand lens). RMCA Tervuren, CC BY 4.0.
 
+![Pterocarpus angolensis end grain](../docs/photos/pterocarpus-africa/pterocarpus-angolensis-liu2024.jpg)  
+*Pterocarpus angolensis* - transverse (end grain), hand-lens scale photo (XyloTron), exact width not stated. Liu et al. 2024, CC BY 4.0.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/pterocarpus-africa.svg)
 
 ## Key diagnostic summary

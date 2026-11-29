@@ -1,6 +1,6 @@
 /* Photo compare: the officer's own end-grain photo beside the reference photos. A visual aid, not identification. */
 (function () {
-  const { esc, chip, loadTimber, BASE, $ } = TID;
+  const { esc, chip, loadTimber, lensPhotos, BASE, $ } = TID;
   /* a pane with pinch, drag, wheel and button zoom, and rotation */
   function viewer(pane) {
     const stage = pane.querySelector(".stage"), img = stage.querySelector("img"), pts = new Map();
@@ -47,11 +47,11 @@
       $("#rprev").disabled = $("#rnext").disabled = shots.length < 2;
       $("#rcap").innerHTML = p ? "<b class='sci'>" + esc(p.species) + "</b>" + (p.listed === false ? ' <span class="chip nl">Look-alike, not CITES-listed</span>' : "") + "<br>" + esc(p.optics || "") +
         '<br><span class="muted">' + esc(p.credit || p.source) + ', <a href="' + esc(p.licence_url || p.source_url) + '" target="_blank" rel="noopener">' + esc(p.licence) + "</a></span>"
-        : "<b>This is a drawing, not a photograph.</b> No reference photo that may legally be copied here has been found for this timber." + (t.photo_links.length ? ' <a href="' + esc(t.photo_links[0].url) + '" target="_blank" rel="noopener">See the published photo on DELTA</a> (needs a connection).' : "");
+        : "<b>This is a drawing, not a photograph.</b> No 10x photo that may legally be copied here has been found for this timber." + (t.photo_links.length ? ' <a href="' + esc(t.photo_links[0].url) + '" target="_blank" rel="noopener">See the published photo on DELTA</a> (needs a connection).' : "");
     }
     function choose(id) {
       t = D.byId[id] || list[0].t; sel.value = t.id; n = 0;
-      shots = t.photos.slice().sort((a, b) => (a.listed === false) - (b.listed === false));
+      shots = lensPhotos(t).sort((a, b) => (a.listed === false) - (b.listed === false));
       const e = t.endgrain;
       $("#cinfo").innerHTML = '<h2 class="sci">' + esc(t.scientific_name) + "</h2><p>" + chip(t.appendix) + "</p><p><b>What to look for:</b> " + esc(t.key_diagnostic) + "</p><ul class='tight'>" +
         [["Porosity", e.porosity], ["Pore size", e.pore_size], ["Pore contents", e.deposits], ["Parenchyma", (e.parenchyma || []).join(", ")], ["Rays", e.rays], ["Ripple marks", e.ripple_marks], ["Heartwood", t.heartwood]]

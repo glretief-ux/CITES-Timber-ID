@@ -7107,6 +7107,36 @@
      "licence": "CC BY 4.0",
      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
      "source_url": "https://doi.org/10.5281/zenodo.235668"
+    },
+    {
+     "species": "Guibourtia demeusei",
+     "listed": true,
+     "file": "guibourtia-bubinga/guibourtia-demeusei-liu2024.jpg",
+     "thumb": "guibourtia-bubinga/guibourtia-demeusei-liu2024-thumb.jpg",
+     "w": 720,
+     "h": 720,
+     "surface": "transverse (end grain)",
+     "optics": "hand-lens scale photo (XyloTron), exact width not stated",
+     "source": "Liu et al. 2024",
+     "credit": "Liu S., Zheng C., Wang J., Lu Y., Yao J., Zou Z., Yin Y., He T. (2024), Frontiers in Plant Science 15:1368885, doi:10.3389/fpls.2024.1368885. Cut out of Figure 1",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
+    },
+    {
+     "species": "Guibourtia tessmannii",
+     "listed": true,
+     "file": "guibourtia-bubinga/guibourtia-tessmannii-liu2024.jpg",
+     "thumb": "guibourtia-bubinga/guibourtia-tessmannii-liu2024-thumb.jpg",
+     "w": 720,
+     "h": 720,
+     "surface": "transverse (end grain)",
+     "optics": "hand-lens scale photo (XyloTron), exact width not stated",
+     "source": "Liu et al. 2024",
+     "credit": "Liu S., Zheng C., Wang J., Lu Y., Yao J., Zou Z., Yin Y., He T. (2024), Frontiers in Plant Science 15:1368885, doi:10.3389/fpls.2024.1368885. Cut out of Figure 1",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
     }
    ]
   },
@@ -7349,6 +7379,21 @@
      "licence": "CC BY-SA 4.0",
      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Erinaceus_q500.jpg"
+    },
+    {
+     "species": "Pterocarpus erinaceus",
+     "listed": true,
+     "file": "pterocarpus-erinaceus/pterocarpus-erinaceus-liu2024.jpg",
+     "thumb": "pterocarpus-erinaceus/pterocarpus-erinaceus-liu2024-thumb.jpg",
+     "w": 720,
+     "h": 720,
+     "surface": "transverse (end grain)",
+     "optics": "hand-lens scale photo (XyloTron), exact width not stated",
+     "source": "Liu et al. 2024",
+     "credit": "Liu S., Zheng C., Wang J., Lu Y., Yao J., Zou Z., Yin Y., He T. (2024), Frontiers in Plant Science 15:1368885, doi:10.3389/fpls.2024.1368885. Cut out of Figure 1",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
     }
    ]
   },
@@ -7520,7 +7565,23 @@
      "source": "CITESwoodID (Thünen Institute)"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "species": "Pterocarpus santalinus",
+     "listed": true,
+     "file": "pterocarpus-santalinus/pterocarpus-santalinus-liu2024.jpg",
+     "thumb": "pterocarpus-santalinus/pterocarpus-santalinus-liu2024-thumb.jpg",
+     "w": 720,
+     "h": 720,
+     "surface": "transverse (end grain)",
+     "optics": "hand-lens scale photo (XyloTron), exact width not stated",
+     "source": "Liu et al. 2024",
+     "credit": "Liu S., Zheng C., Wang J., Lu Y., Yao J., Zou Z., Yin Y., He T. (2024), Frontiers in Plant Science 15:1368885, doi:10.3389/fpls.2024.1368885. Cut out of Figure 1",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
+    }
+   ]
   },
   {
    "id": "pterocarpus-tinctorius",
@@ -7737,6 +7798,21 @@
      "licence": "CC BY 4.0",
      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
      "source_url": "https://doi.org/10.5281/zenodo.235668"
+    },
+    {
+     "species": "Pterocarpus tinctorius",
+     "listed": true,
+     "file": "pterocarpus-tinctorius/pterocarpus-tinctorius-liu2024.jpg",
+     "thumb": "pterocarpus-tinctorius/pterocarpus-tinctorius-liu2024-thumb.jpg",
+     "w": 720,
+     "h": 720,
+     "surface": "transverse (end grain)",
+     "optics": "hand-lens scale photo (XyloTron), exact width not stated",
+     "source": "Liu et al. 2024",
+     "credit": "Liu S., Zheng C., Wang J., Lu Y., Yao J., Zou Z., Yin Y., He T. (2024), Frontiers in Plant Science 15:1368885, doi:10.3389/fpls.2024.1368885. Cut out of Figure 1",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
     }
    ]
   },
@@ -8439,6 +8515,21 @@
      "licence": "CC BY 4.0",
      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
      "source_url": "https://doi.org/10.5281/zenodo.235668"
+    },
+    {
+     "species": "Pterocarpus angolensis",
+     "listed": true,
+     "file": "pterocarpus-africa/pterocarpus-angolensis-liu2024.jpg",
+     "thumb": "pterocarpus-africa/pterocarpus-angolensis-liu2024-thumb.jpg",
+     "w": 720,
+     "h": 720,
+     "surface": "transverse (end grain)",
+     "optics": "hand-lens scale photo (XyloTron), exact width not stated",
+     "source": "Liu et al. 2024",
+     "credit": "Liu S., Zheng C., Wang J., Lu Y., Yao J., Zou Z., Yin Y., He T. (2024), Frontiers in Plant Science 15:1368885, doi:10.3389/fpls.2024.1368885. Cut out of Figure 1",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
     }
    ]
   },
@@ -20702,7 +20793,7 @@
  "counts": {
   "entries": 39,
   "species": 696,
-  "photos": 140,
-  "entries_with_photos": 30
+  "photos": 146,
+  "entries_with_photos": 31
  }
 }

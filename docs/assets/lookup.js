@@ -1,6 +1,6 @@
 /* Lookup page: timber profiles + the full CITES plant and animal checklist. */
 (function () {
-  const { esc, fold, chip, DOCS, loadTimber, thumb, $, BASE } = TID;
+  const { esc, fold, chip, DOCS, loadTimber, thumb, isMicro, lensPhotos, $, BASE } = TID;
   const out = $("#out"), q = $("#q"), sugg = $("#sugg");
   let DATA, INDEX = [], LISTED = new Set(), GENERA = new Map(), scope = "timber", active = -1, cur = [], LOOK = [];
   const spLink = n => "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=" + encodeURIComponent(n);
@@ -108,13 +108,25 @@
     }).join("");
   }
   function gallery(t) {
-    if (!t.photos.length) return '<div class="alert grey">' + (t.photo_links.length ? '<a class="btn" style="float:right;margin:0 0 6px 10px" target="_blank" rel="noopener" href="' + esc(t.photo_links[0].url) + '">See the 10x end-grain photo on DELTA</a>' : "") + 'No end-grain photograph that may legally be copied here has been found for this timber yet. ' + (t.photo_links.length ? "The published 10x photograph is one tap away on DELTA. " : "") +
+    const lens = lensPhotos(t), micro = t.photos.filter(isMicro);
+    cur = lens.concat(micro); // the order the enlarged view steps through
+    const shot = (p, i) => '<button class="shot' + (p.listed === false ? " nl" : "") + '" data-i="' + i + '"><img loading="lazy" src="' + BASE + "photos/" + p.thumb + '" alt="End grain of ' + esc(p.species) + '">' +
+      "<span><em>" + esc(p.species) + "</em>" + (p.listed === false ? '<br><b>Look-alike, not CITES-listed</b>' : "") + '<br><span class="muted">' + esc(p.optics || "") + "</span></span></button>";
+    const sources = list => esc([...new Set(list.map(p => p.source + ", " + p.licence))].join("; "));
+    let h = "";
+    if (!lens.some(p => p.listed !== false)) h += '<div class="alert grey">' + (t.photo_links.length ? '<a class="btn" style="float:right;margin:0 0 6px 10px" target="_blank" rel="noopener" href="' + esc(t.photo_links[0].url) + '">See the 10x end-grain photo on DELTA</a>' : "") +
+      '<b>No 10x photo of this timber in the app yet.</b> None that may legally be copied here has been found. ' + (t.photo_links.length ? "The published 10x photograph is one tap away on DELTA (needs a connection). " : "") +
       'If you hold a verified reference specimen, <a href="field.html#photos">add your own photo</a>.</div>';
-    cur = t.photos;
-    return '<div class="gallery">' + t.photos.map((p, i) =>
-      '<button class="shot' + (p.listed === false ? " nl" : "") + '" data-i="' + i + '"><img loading="lazy" src="' + BASE + "photos/" + p.thumb + '" alt="End grain of ' + esc(p.species) + '">' +
-      "<span><em>" + esc(p.species) + "</em>" + (p.listed === false ? '<br><b>Look-alike, not CITES-listed</b>' : "") + '<br><span class="muted">' + esc(p.optics || "") + "</span></span></button>").join("") + "</div>" +
-      '<p class="tiny muted">Tap a photo to enlarge and zoom. Photos show the transverse (end-grain) surface. ' + esc([...new Set(t.photos.map(p => p.source + ", " + p.licence))].join("; ")) + '. <a href="about.html#credits">Full credits</a></p>';
+    if (lens.length) h += '<div class="gallery' + (lens.length < 4 ? " few" : "") + '">' + lens.map(shot).join("") + "</div>" +
+      '<p class="tiny muted">Tap a photo to enlarge and zoom. Photos show the transverse (end-grain) surface. ' + sources(lens) + '. <a href="about.html#credits">Full credits</a></p>';
+    if (micro.length) h += '<details class="more"><summary>Microscope sections (' + micro.length + "): far more magnified than a 10x lens</summary><div>" +
+      '<p class="small">For specialists. Do not compare these with what you see through a hand lens.</p><div class="gallery">' + micro.map((p, i) => shot(p, lens.length + i)).join("") + "</div>" +
+      '<p class="tiny muted">' + sources(micro) + '. <a href="about.html#credits">Full credits</a></p></div></details>';
+    return h;
+  }
+  function drawing(t) {
+    const fig = '<figure style="margin:0"><img src="' + BASE + t.schematic + '" alt="Schematic drawing of the end grain" style="width:100%;max-width:340px;border:1px solid var(--line);border-radius:6px"><figcaption class="tiny muted">Schematic drawing built from the features below. Not a photograph.</figcaption></figure>';
+    return lensPhotos(t).some(p => p.listed !== false) ? '<div><details class="more"><summary>Show the schematic drawing</summary><div>' + fig + "</div></details></div>" : fig;
   }
   function profile(ti, focus, note) {
     const t = DATA.taxa[ti], e = t.endgrain;
@@ -142,18 +154,18 @@
     h += '<div class="sect"><h3>End grain under the lens</h3>' + gallery(t) + deltaBlock(t, fsp) +
       '<div class="grid2" style="margin-top:12px"><div><p><b>What to look for.</b> ' + esc(t.key_diagnostic) + "</p>" +
       (e.special && e.special.length ? '<ul class="tight">' + e.special.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") +
-      '</div><figure style="margin:0"><img src="' + BASE + t.schematic + '" alt="Schematic drawing of the end grain" style="width:100%;max-width:340px;border:1px solid var(--line);border-radius:6px"><figcaption class="tiny muted">Schematic drawing built from the features below. Not a photograph.</figcaption></figure></div></div>';
+      "</div>" + drawing(t) + "</div></div>";
     h += '<div class="sect grid2"><div><h3 style="margin-bottom:8px">Features at 10x</h3><table class="kv">' + rows.map(r => "<tr><th>" + r[0] + "</th><td>" + esc(r[1]) + "</td></tr>").join("") + "</table></div>" +
       '<div><h3 style="margin-bottom:8px">In the hand</h3><table class="kv"><tr><th>Heartwood</th><td>' + esc(t.heartwood) + "</td></tr><tr><th>Sapwood</th><td>" + esc(t.sapwood) + "</td></tr><tr><th>Density</th><td>" + esc(t.density) +
       "</td></tr><tr><th>Smell</th><td>" + esc(t.odour) + "</td></tr><tr><th>Native range</th><td>" + esc(t.range) + "</td></tr><tr><th>Listed since</th><td>" + esc(t.listed_since) + "</td></tr></table></div></div>";
-    const mine = t.photos.find(p => p.listed !== false);
+    const mine = lensPhotos(t).find(p => p.listed !== false);
     LOOK = t.lookalikes.map(x => {
       const m = x.match(/^([A-Z][a-z]+)(?: (spp\.?|[a-z-]+))?/), r = { text: x };
       if (!m) return r;
       const nm = m[2] && !/^spp/.test(m[2]) ? m[1] + " " + m[2] : "";
-      if (nm) { const e = INDEX.find(i => (i.kind === "species" || i.kind === "entry") && i.key === fold(nm)); if (e) { r.ti = e.ti; r.sp = nm; } else { const own = t.photos.find(p => p.listed === false && p.species === nm); if (own) r.photo = own; r.name = nm; } }
+      if (nm) { const e = INDEX.find(i => (i.kind === "species" || i.kind === "entry") && i.key === fold(nm)); if (e) { r.ti = e.ti; r.sp = nm; } else { const own = lensPhotos(t).find(p => p.listed === false && p.species === nm); if (own) r.photo = own; r.name = nm; } }
       else if (GENERA.has(m[1].toLowerCase())) r.ti = GENERA.get(m[1].toLowerCase());
-      if (r.ti !== undefined) { const o = DATA.taxa[r.ti]; r.photo = o.photos.find(p => p.species === r.sp) || o.photos.find(p => p.listed !== false); r.o = o; }
+      if (r.ti !== undefined) { const o = DATA.taxa[r.ti]; r.photo = lensPhotos(o).find(p => p.species === r.sp) || lensPhotos(o).find(p => p.listed !== false); r.o = o; }
       return r;
     });
     h += '<div class="sect"><h3>Look-alikes to rule out</h3><ul class="look">' + LOOK.map((r, i) => {
@@ -221,7 +233,7 @@
   const card = t => '<a class="tcard" href="#t/' + t.id + '">' + thumb(t) + '<span><b class="sci">' + esc(t.scientific_name.split("(")[0].replace(/, /g, ", ")) + '</b><span class="cn">' + esc(t.common_names.slice(0, 3).join(", ")) + "</span>" + chip(t.appendix) + ' <span class="chip ann">' + esc(t.ann_codes.join(" ").replace("none", "all parts")) + "</span></span></a>";
   function grid() {
     const a = $("#fapp").value, r = $("#freg").value, w = $("#fwood").value, p = $("#fphoto").value;
-    const list = DATA.taxa.filter(t => (!a || t.appendix === a) && (!r || (t.regions || []).includes(r)) && (!w || t.wood_type === w) && (!p || (p === "y") === (t.photos.length > 0)))
+    const list = DATA.taxa.filter(t => (!a || t.appendix === a) && (!r || (t.regions || []).includes(r)) && (!w || t.wood_type === w) && (!p || (p === "y") === (lensPhotos(t).length > 0)))
       .sort((x, y) => x.scientific_name.localeCompare(y.scientific_name));
     $("#cards").innerHTML = list.map(card).join("") || '<p class="muted">No entry matches these filters.</p>';
     $("#count").textContent = list.length + " of " + DATA.taxa.length + " entries";
