@@ -29,6 +29,12 @@
   const btn = document.createElement("button");
   btn.type = "button"; btn.id = "appbtn"; btn.textContent = standalone ? "Offline copy" : "Get the app";
   nav.prepend(btn);
+  const sheet = document.querySelector("#moresheet");
+  if (sheet) {
+    const m = document.createElement("button"); m.type = "button"; m.textContent = standalone ? "Offline copy" : "Get the app";
+    m.onclick = () => { sheet.classList.remove("on"); document.querySelector("#morebtn").setAttribute("aria-expanded", "false"); btn.click(); };
+    sheet.prepend(m);
+  }
 
   const how = ios
     ? "<p>In Safari, tap <b>Share</b> (the square with an arrow), then <b>Add to Home Screen</b>, then <b>Add</b>. Open <b>Timber ID</b> from the new icon and save the offline copy there.</p>"
@@ -102,5 +108,5 @@
     b.hidden = false; $("#apphow").hidden = true;
     b.onclick = async () => { prompt.prompt(); await prompt.userChoice; prompt = null; b.hidden = true; $("#apphow").hidden = false; };
   });
-  addEventListener("appinstalled", () => { if (!standalone) { btn.textContent = "Offline copy"; dlg.close(); } });
+  addEventListener("appinstalled", () => { if (!standalone) { btn.textContent = "Offline copy"; if (sheet) sheet.firstChild.textContent = "Offline copy"; dlg.close(); } });
 })();

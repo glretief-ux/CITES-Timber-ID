@@ -6,8 +6,10 @@ window.BYTE_CONFIG={
  note:'I\'m not a live AI. I answer from a built-in list of questions about this tool, so short, simple questions work best. This tool is a screening aid, never a final identification.',
  starters:[['Where do I start?','where do i start'],['How do I identify a wood?','identify a wood'],['Is it a final identification?','final identification'],['Which documents are needed?','documents permit'],['Look up a species','look up species'],['What are annotations?','annotation']],
  faqs:[
+  {k:['favourite','favourites','favorite','recent','recently viewed','bookmark','save a species'],
+   a:'<p>Open a species and tap <b>Add to favourites</b>. Favourites and recently viewed species appear near the top of the Lookup page. They are kept on this device only.</p>'},
   {k:['install','app','offline','home screen','no connection','no signal','download'],
-   a:'<p>Tap <b>Get the app</b> at the top. It shows how to add Timber ID to your home screen, and <b>Save offline copy</b> stores the photos and checklists on your device for use without a connection.</p>'},
+   a:'<p>Tap <b>Get the app</b> at the top (on a phone, under <b>More</b>). It shows how to add Timber ID to your home screen, and <b>Save offline copy</b> stores the photos and checklists on your device for use without a connection.</p>'},
   {k:['where do i start','where to start','start','begin','~how do i use','~how to use','help','lost','confused','dont know','getting started','first time','new here','what do i do'],
    a:'<p>Two ways in:</p><ul><li><b><a href="key.html">10x key</a></b>: look at the end grain with a 10x hand lens and tick what you see. The tool ranks the candidate species.</li><li><b><a href="index.html">Lookup</a></b>: type a scientific, common or trade name to see its CITES listing, annotation, 10x features and look-alikes.</li></ul>'},
   {k:['identify','identification','key','hand lens','10x','end grain','end-grain','pores','rays','tick','candidates','ranked','what do i see','wood id','recognise','recognize'],

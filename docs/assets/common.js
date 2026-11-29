@@ -23,6 +23,29 @@
     '<div class="status"><div class="wrap"><b>Screening aid, not evidence of species.</b> A hand lens usually reaches genus or group. ' +
     'Confirm with a laboratory and the live listing on <a href="https://speciesplus.net" target="_blank" rel="noopener">Species+</a> before enforcement action.</div></div>';
   document.body.prepend(...top.childNodes);
+  /* bottom menu (phones): four main sections and "More" */
+  const svg = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + "</svg>";
+  const TABS = [
+    ["lookup", "index.html", "Lookup", '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>'],
+    ["key", "key.html", "Identify", '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.6"/>'],
+    ["check", "check.html", "Documents", '<path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M9 14l2.2 2.2L15.5 12"/>'],
+    ["map", "map.html", "Map", '<path d="M3 6l6-2.5 6 2.5 6-2.5v14.5L15 20.5 9 18l-6 2.5zM9 3.5V18M15 6v14.5"/>'],
+  ];
+  const cur = n => n === page ? ' aria-current="page"' : "";
+  const sheet = document.createElement("div");
+  sheet.className = "moresheet"; sheet.id = "moresheet";
+  sheet.innerHTML = NAV.filter(n => !TABS.some(t => t[0] === n[0])).map(n => '<a href="' + BASE + n[1] + '"' + cur(n[0]) + ">" + n[2] + "</a>").join("");
+  const bar = document.createElement("nav");
+  bar.className = "tabbar"; bar.setAttribute("aria-label", "Main menu");
+  bar.innerHTML = TABS.map(t => '<a href="' + BASE + t[1] + '"' + cur(t[0]) + ">" + svg(t[3]) + t[2] + "</a>").join("") +
+    '<button type="button" id="morebtn" aria-expanded="false" aria-controls="moresheet">' + svg('<path d="M4 6.5h16M4 12h16M4 17.5h16"/>') + "More</button>";
+  document.body.append(sheet, bar);
+  const more = bar.querySelector("#morebtn");
+  const openMore = on => { sheet.classList.toggle("on", on); more.setAttribute("aria-expanded", on); };
+  more.onclick = () => openMore(!sheet.classList.contains("on"));
+  document.addEventListener("click", e => { if (!bar.contains(e.target) && !sheet.contains(e.target)) openMore(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") openMore(false); });
+
   const foot = document.createElement("footer");
   foot.className = "foot";
   foot.innerHTML = '<div class="wrap"><span id="footver">CITES Timber ID</span> &nbsp;|&nbsp; <a href="' + BASE +

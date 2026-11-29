@@ -7,6 +7,32 @@
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   const PH = { timber: "Scientific, trade or common name, e.g. kosso, bubinga, Dalbergia latifolia", flora: "Any plant: scientific name, genus, family or common name, e.g. Aloe ferox, orchid", fauna: "Any animal: scientific name, genus, family or common name, e.g. Varanus, pangolin" };
 
+  /* ---------------- favourites and recently viewed (kept on this device only) ---------------- */
+  const store = {
+    get(k) { try { const v = JSON.parse(localStorage.getItem("timberid-" + k)); return Array.isArray(v) ? v.filter(x => x && typeof x.h === "string" && x.h.charAt(0) === "#" && x.n) : []; } catch (e) { return []; } },
+    set(k, v) { try { localStorage.setItem("timberid-" + k, JSON.stringify(v)); } catch (e) {} },
+  };
+  let viewed = null;
+  function drawMine() {
+    const fav = store.get("fav"), rec = store.get("recent").filter(r => !fav.some(x => x.h === r.h));
+    const row = L => '<div class="row">' + L.map(x => '<a href="' + esc(x.h) + '"><span class="sci">' + esc(x.n) + "</span>" + chips(String(x.a)) + "</a>").join("") + "</div>";
+    $("#mine").innerHTML = (fav.length ? "<h3>\u2605 Favourites</h3>" + row(fav) : "") + (rec.length ? '<h3>Recently viewed <button type="button" id="clearrec">Clear</button></h3>' + row(rec) : "");
+    const c = $("#clearrec"); if (c) c.onclick = () => { store.set("recent", []); drawMine(); };
+  }
+  function seen(h, n, a) {
+    viewed = { h, n, a };
+    store.set("recent", [viewed].concat(store.get("recent").filter(x => x.h !== h)).slice(0, 8));
+    drawMine();
+  }
+  const isFav = h => store.get("fav").some(x => x.h === h);
+  const favButton = h => '<button type="button" class="btn ghost sm favb" data-h="' + esc(h) + '" aria-pressed="' + isFav(h) + '">' + (isFav(h) ? "\u2605 Saved" : "\u2606 Add to favourites") + "</button>";
+  out.addEventListener("click", ev => {
+    const b = ev.target.closest(".favb"); if (!b || !viewed) return;
+    const on = !isFav(b.dataset.h), rest = store.get("fav").filter(x => x.h !== b.dataset.h);
+    store.set("fav", on ? [viewed].concat(rest) : rest);
+    b.setAttribute("aria-pressed", on); b.textContent = on ? "\u2605 Saved" : "\u2606 Add to favourites"; drawMine();
+  });
+
   /* ---------------- timber index ---------------- */
   function expand(str) {
     const g = str.trim().split(/\s+/)[0], res = [];
@@ -99,13 +125,14 @@
     const sl = t.species, big = sl.length > 12;
     const langs = { E: "English", S: "Spanish", F: "French" };
     const byLang = {}; t.common.forEach(c => (byLang[c[1]] = byLang[c[1]] || new Set()).add(c[0]));
+    const here = "#t/" + t.id + (fsp ? "/" + encodeURIComponent(fsp.name) : "");
     let h = '<article class="card" id="profile">';
     if (note) h += '<div class="alert blue">' + note + "</div>";
     h += '<div class="phead">' + thumb(t) + '<div style="flex:1;min-width:240px"><h2 class="sci">' + esc(t.scientific_name) + "</h2>" +
       '<div class="names">' + esc(t.common_names.join(", ")) + " &nbsp;|&nbsp; " + esc(t.family) + "</div>" +
       chip(t.appendix) + " " + t.ann_codes.map(c => '<span class="chip ann">' + (c === "none" ? "No annotation: all parts" : "Annotation " + c) + "</span>").join(" ") +
       ' <span class="chip ann">' + sl.length + " listed " + (sl.length === 1 ? "taxon" : "taxa") + "</span>" +
-      '<div class="actions"><a class="btn sm" href="check.html#' + t.id + '">Check a consignment</a><button class="btn ghost sm" id="bprint">Print this sheet</button><button class="btn ghost sm" id="bcopy">Copy link</button>' +
+      '<div class="actions">' + favButton(here) + '<a class="btn sm" href="check.html#' + t.id + '">Check a consignment</a><button class="btn ghost sm" id="bprint">Print this sheet</button><button class="btn ghost sm" id="bcopy">Copy link</button>' +
       '<a class="btn ghost sm" target="_blank" rel="noopener" href="' + spLink((fsp || {}).name || t.scientific_name.split(/[,(]/)[0].replace("spp.", "").trim()) + '">Live listing on Species+</a></div></div></div>';
     if (fsp) h += '<div class="alert blue"><b class="sci">' + esc(fsp.name) + "</b> is covered by this entry: Appendix " + fsp.app + ", " + (fsp.ann === "none" ? "no annotation" : "annotation " + fsp.ann) +
       (fsp.note ? ". " + esc(fsp.note) : "") + (fsp.dist ? ". Native to " + esc(fsp.dist.replace(/,/g, ", ")) + "." : ".") + "</div>";
@@ -150,6 +177,7 @@
       t.photo_links.map(p => '<li><a target="_blank" rel="noopener" href="' + esc(p.url) + '"><span class="sci">' + esc(p.taxon) + "</span>: DELTA description, " + esc(p.source) + "</a></li>").join("") +
       t.references.map(r => '<li><a target="_blank" rel="noopener" href="' + esc(r.url) + '">' + esc(r.title) + "</a></li>").join("") + "</ul></div></article>";
     out.innerHTML = h;
+    seen(here, fsp ? fsp.name : t.scientific_name.split("(")[0].trim(), fsp ? fsp.app : t.appendix);
     document.title = t.scientific_name.split("(")[0].trim() + " | CITES Timber ID";
     $("#bprint").onclick = () => { out.querySelectorAll("details").forEach(d => d.open = true); print(); };
     $("#bcopy").onclick = ev => { navigator.clipboard && navigator.clipboard.writeText(location.href); ev.target.textContent = "Link copied"; };
@@ -255,9 +283,11 @@
     const t = tx(w, i), iso = w.d.ISO || {};
     const g = w.groups.find(x => x.id === t.grp);
     const ti = kind === "flora" && DATA && GENERA.get(t.name.split(" ")[0].toLowerCase());
+    const here = "#" + kind + "/" + encodeURIComponent(t.name);
+    seen(here, t.name, t.app);
     let h = '<article class="card">' + (note ? '<div class="alert blue">' + note + "</div>" : "") + '<h2 class="sci">' + esc(t.name) + "</h2><p class='muted' style='margin:4px 0 10px'>" + esc([t.rank, t.fam, t.ord, t.cls].filter(Boolean).join(" | ")) + "</p>" + chips(t.app) +
       (t.party ? ' <span class="chip ann">Listed by ' + esc(t.party.split(",").map(c => iso[c] || c).join(", ")) + "</span>" : "") +
-      '<div class="actions">' + (ti !== undefined && ti !== false ? '<a class="btn sm" href="#t/' + DATA.taxa[ti].id + "/" + encodeURIComponent(t.name) + '">Open the timber profile</a>' : "") + '<a class="btn ghost sm" target="_blank" rel="noopener" href="' + spLink(t.name) + '">Live listing on Species+</a></div>';
+      '<div class="actions">' + favButton(here) + (ti !== undefined && ti !== false ? '<a class="btn sm" href="#t/' + DATA.taxa[ti].id + "/" + encodeURIComponent(t.name) + '">Open the timber profile</a>' : "") + '<a class="btn ghost sm" target="_blank" rel="noopener" href="' + spLink(t.name) + '">Live listing on Species+</a></div>';
     if (t.notes.length) h += '<div class="sect"><h3>Listing notes</h3>' + t.notes.map(x => "<p>" + fmt(x) + "</p>").join("") + "</div>";
     h += '<div class="sect"><h3>What is controlled</h3>' + (t.ann.length ? t.ann.map(x => "<p>" + fmt(x) + "</p>").join("") : "<p>No annotation: every specimen, part and derivative is controlled" + (kind === "fauna" ? ", alive or dead" : "") + ".</p>") + "</div>";
     h += '<div class="sect"><h3>Documents the consignment needs</h3>' + t.app.split("/").map(a => "<p><b>Appendix " + a + ":</b> " + DOCS[a] + "</p>").join("") + "</div>";
@@ -331,6 +361,7 @@
   });
   q.addEventListener("blur", () => setTimeout(() => sugg.style.display = "none", 150));
   $("#go").onclick = go;
+  $("#sname").onclick = () => { if (scope !== "timber") { setScope("timber"); out.innerHTML = ""; history.replaceState(null, "", "#timber"); q.value = ""; } q.scrollIntoView({ block: "center" }); q.focus(); };
   document.querySelectorAll(".scope button").forEach(b => b.onclick = () => { setScope(b.dataset.scope); q.value = ""; if (b.dataset.scope === "timber") { out.innerHTML = ""; history.replaceState(null, "", "#timber"); } else lookupWL(b.dataset.scope, ""); q.focus(); });
   document.querySelectorAll("#try button").forEach(b => b.onclick = () => { q.value = b.textContent; go(); });
 
@@ -344,7 +375,7 @@
     DATA = d; buildIndex();
     $("#stat").innerHTML = "<b>" + d.counts.species + "</b> listed tree taxa in <b>" + d.counts.entries + "</b> identification entries, <b>" + d.counts.photos + "</b> end-grain photographs, plus <a href=\"#timber\" id=\"toother\">" + (d.other_woody || []).length + " other listed trees and woody plants</a> with no timber profile. " + esc(d.listing_basis);
     const jump = $("#toother"); if (jump) jump.onclick = ev => { ev.preventDefault(); $("#other").scrollIntoView(); };
-    ["fapp", "freg", "fwood", "fphoto"].forEach(id => $("#" + id).onchange = grid); grid(); otherList(); route();
+    ["fapp", "freg", "fwood", "fphoto"].forEach(id => $("#" + id).onchange = grid); grid(); otherList(); drawMine(); route();
     window.addEventListener("hashchange", route);
   }).catch(() => { out.innerHTML = '<div class="card">The data could not be loaded. Open this page through GitHub Pages or a local web server, not as a file.</div>'; });
 })();

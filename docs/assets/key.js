@@ -29,8 +29,11 @@
   }
   loadTimber().then(D => {
     const TR = D.taxa.map(traits);
-    $("#kf").innerHTML = F.map(f => "<fieldset><legend>" + f[1] + (f[3] ? ' <span class="tiny muted">(any that apply)</span>' : "") + '</legend><div class="opts" style="grid-template-columns:1fr 1fr">' +
-      f[2].map(o => '<label><input type="' + (f[3] ? "checkbox" : "radio") + '" name="' + f[0] + '" value="' + o[0] + '"><span>' + o[1] + "</span></label>").join("") + "</div></fieldset>").join("");
+    $("#kf").innerHTML = F.map(f => "<fieldset><legend>" + f[1] + (f[3] ? ' <span class="tiny muted">(any that apply)</span>' : "") + '</legend><div class="opts">' +
+      f[2].map(o => '<label><input type="' + (f[3] ? "checkbox" : "radio") + '" name="' + f[0] + '" value="' + o[0] + '"><span>' + o[1] + "</span>" + (window.TIDfeature ? TIDfeature(f[0], o[0]) : "") + "</label>").join("") + "</div></fieldset>").join("");
+    const jump = document.createElement("button"); jump.type = "button"; jump.className = "btn kjump"; $("#kf").after(jump);
+    jump.onclick = () => $("#kcount").scrollIntoView({ block: "start" });
+    let touched = false;
     function render() {
       const sel = {}; new FormData($("#kf")).forEach((v, k) => (sel[k] = sel[k] || []).push(v));
       const ks = Object.keys(sel);
@@ -38,6 +41,9 @@
         .filter(r => r.miss.length <= 1 || !ks.length).sort((a, b) => a.miss.length - b.miss.length || a.t.scientific_name.localeCompare(b.t.scientific_name));
       const full = rows.filter(r => !r.miss.length).length;
       $("#kcount").textContent = ks.length ? full + " full match" + (full === 1 ? "" : "es") + ", " + (rows.length - full) + " one feature off" : "All " + rows.length + " listed timbers";
+      if (touched) $("#kcount").closest("section").scrollTop = 0;
+      touched = true;
+      jump.className = "btn kjump" + (ks.length ? " on" : ""); jump.textContent = "Show " + rows.length + " candidate" + (rows.length === 1 ? "" : "s") + " \u2193";
       $("#kout").innerHTML = rows.map(r => '<a class="tcard" href="index.html#t/' + r.t.id + '">' + thumb(r.t) + '<span><b class="sci">' + esc(r.t.scientific_name.split("(")[0]) + "</b>" +
         '<span class="cn">' + esc(r.t.common_names.slice(0, 3).join(", ")) + "</span>" + chip(r.t.appendix) + (ks.length ? ' <span class="chip ' + (r.miss.length ? "nl" : "ann") + '">' + (r.miss.length ? "Differs: " + esc(r.miss[0].toLowerCase()) : "Fits all " + ks.length) + "</span>" : "") +
         '<span class="cn" style="margin-top:6px;color:var(--ink)">' + esc(r.t.key_diagnostic.length > 190 ? r.t.key_diagnostic.slice(0, 187) + "..." : r.t.key_diagnostic) + "</span></span></a>").join("") ||

@@ -19,6 +19,11 @@
   <div class="wrap">
     <h1>Is this wood CITES-listed?</h1>
     <p>Type the name on the documents, or the name you suspect. Every listed tree species is covered, with end-grain photographs, what the listing controls and the documents to ask for.</p>
+    <div class="starts">
+      <button class="start" type="button" id="sname"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span><b>Check a name</b><small>Is the name on the documents listed?</small></span></button>
+      <a class="start" href="key.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.6"/><path d="M12 2.5v4M21.5 12h-4"/></svg><span><b>Identify the wood</b><small>Match what you see on the end grain</small></span></a>
+      <a class="start" href="check.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5M9 14l2.2 2.2L15.5 12"/></svg><span><b>Check documents</b><small>Which CITES papers the goods need</small></span></a>
+    </div>
     <div class="scope" role="tablist" aria-label="What to search">
       <button role="tab" data-scope="timber" aria-selected="true">Timber <span>full profiles</span></button>
       <button role="tab" data-scope="flora" aria-selected="false">All plants <span>34,363 taxa</span></button>
@@ -34,6 +39,7 @@
 </section>
 <main id="main" class="wrap">
   <div id="out" class="block" aria-live="polite"></div>
+  <section id="mine" class="mine" aria-label="Favourites and recently viewed"></section>
   <section id="browse" class="block">
     <h2 style="margin-bottom:6px">Listed timbers</h2>
     <p class="small muted" id="stat" style="margin:0 0 12px"></p>
