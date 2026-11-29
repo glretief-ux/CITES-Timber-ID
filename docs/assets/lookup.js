@@ -132,7 +132,7 @@
       '<div class="names">' + esc(t.common_names.join(", ")) + " &nbsp;|&nbsp; " + esc(t.family) + "</div>" +
       chip(t.appendix) + " " + t.ann_codes.map(c => '<span class="chip ann">' + (c === "none" ? "No annotation: all parts" : "Annotation " + c) + "</span>").join(" ") +
       ' <span class="chip ann">' + sl.length + " listed " + (sl.length === 1 ? "taxon" : "taxa") + "</span>" +
-      '<div class="actions">' + favButton(here) + '<a class="btn sm" href="check.html#' + t.id + '">Check a consignment</a><button class="btn ghost sm" id="bprint">Print this sheet</button><button class="btn ghost sm" id="bcopy">Copy link</button>' +
+      '<div class="actions">' + favButton(here) + '<a class="btn sm" href="check.html#' + t.id + '">Check a consignment</a><a class="btn ghost sm" href="compare.html#' + t.id + '">Compare my photo</a><a class="btn ghost sm" href="record.html#new/' + t.id + (fsp ? "/" + encodeURIComponent(fsp.name) : "") + '">Start inspection record</a><button class="btn ghost sm" id="bprint">Print this sheet</button><button class="btn ghost sm" id="bcopy">Copy link</button>' +
       '<a class="btn ghost sm" target="_blank" rel="noopener" href="' + spLink((fsp || {}).name || t.scientific_name.split(/[,(]/)[0].replace("spp.", "").trim()) + '">Live listing on Species+</a></div></div></div>';
     if (fsp) h += '<div class="alert blue"><b class="sci">' + esc(fsp.name) + "</b> is covered by this entry: Appendix " + fsp.app + ", " + (fsp.ann === "none" ? "no annotation" : "annotation " + fsp.ann) +
       (fsp.note ? ". " + esc(fsp.note) : "") + (fsp.dist ? ". Native to " + esc(fsp.dist.replace(/,/g, ", ")) + "." : ".") + "</div>";

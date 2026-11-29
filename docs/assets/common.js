@@ -8,6 +8,8 @@
     ["key", "key.html", "10x key"],
     ["delta", "delta.html", "DELTA keys"],
     ["check", "check.html", "Consignment check"],
+    ["compare", "compare.html", "Photo compare"],
+    ["record", "record.html", "Inspections"],
     ["field", "field.html", "Field procedure"],
     ["identify", "identify/index.html", "Photo ID (trial)"],
     ["about", "about.html", "Sources"],
@@ -74,7 +76,21 @@
     return p ? '<span class="lens ' + t.appendix + '"><img loading="lazy" alt="" src="' + BASE + "photos/" + p.thumb + '"></span>'
       : '<span class="lens draw ' + t.appendix + '"><img loading="lazy" alt="" src="' + BASE + t.schematic + '"></span>';
   };
-  window.TID = { BASE, esc, fold, chip, DOCS, loadTimber, thumb, $: s => document.querySelector(s) };
+  /* names an officer can pick, and the annotation rules that apply to a chosen one */
+  function names(D) {
+    const opts = new Map();
+    const put = (label, t, sp) => { if (!opts.has(label.toLowerCase())) opts.set(label.toLowerCase(), { label, t, sp }); };
+    D.taxa.forEach(t => t.species.forEach(s => put(s.name, t, s)));
+    D.taxa.forEach(t => { put(t.scientific_name.split("(")[0].trim(), t); t.common_names.forEach(c => put(c + " (" + t.scientific_name.split("(")[0].trim() + ")", t)); });
+    return opts;
+  }
+  function listing(t, sp) {
+    let codes = sp ? [sp.ann] : t.ann_codes, extra = "";
+    if (sp && sp.name === "Dalbergia cochinchinensis") { codes = ["#4"]; extra = "Annotation #15 sends <i>Dalbergia cochinchinensis</i> to annotation #4: all parts and derivatives. "; }
+    if (t.id === "dalbergia-spp") extra += "<i>Dalbergia</i> originating in and exported from Mexico follows annotation #6 (logs, sawn wood, veneer, plywood only). ";
+    return { codes, extra, app: sp ? sp.app : t.appendix };
+  }
+  window.TID = { BASE, esc, fold, chip, DOCS, loadTimber, thumb, names, listing, $: s => document.querySelector(s) };
   if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register(BASE + "sw.js").catch(() => {});
   const app = document.createElement("script"); app.src = BASE + "assets/pwa.js"; document.body.append(app);
 })();

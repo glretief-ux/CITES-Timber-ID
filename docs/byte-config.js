@@ -6,6 +6,10 @@ window.BYTE_CONFIG={
  note:'I\'m not a live AI. I answer from a built-in list of questions about this tool, so short, simple questions work best. This tool is a screening aid, never a final identification.',
  starters:[['Where do I start?','where do i start'],['How do I identify a wood?','identify a wood'],['Is it a final identification?','final identification'],['Which documents are needed?','documents permit'],['Look up a species','look up species'],['What are annotations?','annotation']],
  faqs:[
+  {k:['compare','photo compare','side by side','my photo','reference photo'],
+   a:'<p>Open <b><a href="compare.html">Photo compare</a></b>, pick the timber, then take or choose your end-grain photo. Zoom and turn both pictures to compare them. It is a visual aid only and does not identify the wood.</p>'},
+  {k:['inspection','record','report','pdf','export','case','notes'],
+   a:'<p>Open <b><a href="record.html">Inspections</a></b> and start a new record. Add the species, document checks, photos and notes, then tap <b>Create PDF</b>. Records stay on this device only, so export the PDF to keep a copy.</p>'},
   {k:['favourite','favourites','favorite','recent','recently viewed','bookmark','save a species'],
    a:'<p>Open a species and tap <b>Add to favourites</b>. Favourites and recently viewed species appear near the top of the Lookup page. They are kept on this device only.</p>'},
   {k:['install','app','offline','home screen','no connection','no signal','download'],

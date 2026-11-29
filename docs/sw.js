@@ -1,9 +1,10 @@
 /* Offline support. App files and data: network first, cache as fallback. Photos, drawings, fonts: cache first.
    Two caches: the app shell is replaced on each version; the offline library (photos, checklists) is kept. */
-const V = "timberid-v8", LIB = "timberid-library";
-const CORE = ["./", "index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html",
+const V = "timberid-v9", LIB = "timberid-library";
+const CORE = ["./", "index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html", "compare.html", "record.html",
   "identify/index.html", "identify/app.js", "identify/core.js",
   "manifest.webmanifest", "assets/app.css", "assets/common.js", "assets/pwa.js", "assets/lookup.js", "assets/key.js", "assets/features.js", "assets/check.js",
+  "assets/photos.js", "assets/compare.js", "assets/record.js", "assets/pdf.js",
   "assets/map.js", "assets/world.json", "assets/icon.svg", "assets/icon-192.png", "assets/apple-touch-icon.png",
   "data/timber.json", "byte.js", "byte-config.js",
   ...["sans-latin-400-normal", "sans-latin-ext-400-normal", "sans-latin-600-normal", "sans-latin-ext-600-normal", "sans-latin-400-italic",

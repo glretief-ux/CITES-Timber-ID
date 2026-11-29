@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a322e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Timber ID">
+<link rel="stylesheet" href="assets/app.css">
+<title>Photo compare | CITES Timber ID</title>
+</head>
+<body data-page="compare">
+<section class="hero small"><div class="wrap">
+  <h1>Compare your end-grain photo</h1>
+  <p>Put your photo beside the reference photos. This is a visual aid only: it does not identify the wood. Your photo is not uploaded.</p>
+</div></section>
+<main id="main" class="wrap">
+  <div class="block"><label class="flab" for="ctax">Timber to compare with</label><select id="ctax" class="inp"></select></div>
+  <p class="small muted">Pinch or use + and &#8722; to zoom, drag to move, and turn each picture until the rays run the same way. Magnification differs between photos, so zoom until the pores look a similar size, and check the stated scale.</p>
+  <div class="cmp block">
+    <section class="card pane" id="pmine"><h2>Your photo</h2>
+      <div class="stage"><img alt="Your end-grain photograph" hidden><p id="myempty">Cut the end grain clean, wet it, and photograph it through your lens.</p></div>
+      <div class="tools"><button type="button" class="btn ghost sm" data-act="out" aria-label="Zoom out">&#8722;</button><button type="button" class="btn ghost sm" data-act="in" aria-label="Zoom in">+</button><button type="button" class="btn ghost sm" data-act="left" aria-label="Turn left">&#8634;</button><button type="button" class="btn ghost sm" data-act="right" aria-label="Turn right">&#8635;</button><button type="button" class="btn ghost sm" data-act="reset">Reset</button></div>
+      <div class="actions"><label class="btn sm filebtn">Take photo<input type="file" id="cam" accept="image/*" capture="environment"></label><label class="btn ghost sm filebtn">Choose photo<input type="file" id="lib" accept="image/*"></label><button type="button" class="btn ghost sm" id="keep" disabled>Add to inspection record</button></div>
+      <p class="small" id="mymsg" role="status"></p>
+      <p class="tiny muted">A photo taken from this button may not be saved in your photo library. For evidence, take it with the Camera app first, then choose it here and keep the original.</p>
+    </section>
+    <section class="card pane" id="pref"><h2>Reference</h2>
+      <div class="stage"><img alt="" hidden></div>
+      <div class="tools"><button type="button" class="btn ghost sm" data-act="out" aria-label="Zoom out">&#8722;</button><button type="button" class="btn ghost sm" data-act="in" aria-label="Zoom in">+</button><button type="button" class="btn ghost sm" data-act="left" aria-label="Turn left">&#8634;</button><button type="button" class="btn ghost sm" data-act="right" aria-label="Turn right">&#8635;</button><button type="button" class="btn ghost sm" data-act="reset">Reset</button></div>
+      <div class="actions"><button type="button" class="btn ghost sm" id="rprev">&#8592; Previous</button><span id="rcount" class="small"></span><button type="button" class="btn ghost sm" id="rnext">Next &#8594;</button></div>
+      <p class="small" id="rcap"></p>
+    </section>
+  </div>
+  <section class="card block" id="cinfo"></section>
+</main>
+<script src="assets/common.js"></script>
+<script src="assets/photos.js"></script>
+<script src="assets/compare.js"></script>
+<script data-goatcounter="https://gertberi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="byte-config.js"></script>
+<script src="byte.js"></script>
+</body>
+</html>
