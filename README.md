@@ -2,7 +2,9 @@
 
 **A field reference that helps customs, police, forestry and border officers screen timber against the CITES Appendices.**
 
-Open it: **https://glretief-ux.github.io/CITES-Timber-ID/docs/** (works on a phone, and offline after the first visit)
+Open it: **https://glretief-ux.github.io/CITES-Timber-ID/docs/** (works on phone, tablet and PC)
+
+**Install as an app:** tap **Get the app** at the top of any page. On iPad or iPhone: Safari, Share, Add to Home Screen. On Windows or Android: Install in Edge or Chrome. Then use **Save offline copy** to work without a connection.
 
 > **Screening aid, not evidence of species.** End-grain features seen with a 10x hand lens usually identify wood to genus or species group. Confirm with a qualified laboratory and the live listing on [Species+](https://speciesplus.net) before enforcement action. This is an independent open reference, not an official publication of the CITES Secretariat or of any government.
 

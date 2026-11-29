@@ -52,5 +52,6 @@
       : '<span class="lens draw ' + t.appendix + '"><img loading="lazy" alt="" src="' + BASE + t.schematic + '"></span>';
   };
   window.TID = { BASE, esc, fold, chip, DOCS, loadTimber, thumb, $: s => document.querySelector(s) };
-  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(BASE + "sw.js").catch(() => {});
+  if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register(BASE + "sw.js").catch(() => {});
+  const app = document.createElement("script"); app.src = BASE + "assets/pwa.js"; document.body.append(app);
 })();

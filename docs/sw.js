@@ -1,13 +1,34 @@
-/* Offline support. Pages and data: network first, cache as fallback. Photos, drawings, fonts: cache first. */
-const V = "timberid-v5";
-const CORE = ["index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html", "delta.html", "assets/map.js", "assets/world.json", "assets/app.css", "assets/common.js", "assets/lookup.js", "assets/key.js", "assets/check.js", "assets/icon.svg", "data/timber.json", "byte.js", "byte-config.js"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
-self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+/* Offline support. App files and data: network first, cache as fallback. Photos, drawings, fonts: cache first.
+   Two caches: the app shell is replaced on each version; the offline library (photos, checklists) is kept. */
+const V = "timberid-v6", LIB = "timberid-library";
+const CORE = ["./", "index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html",
+  "identify/index.html", "identify/app.js", "identify/core.js",
+  "manifest.webmanifest", "assets/app.css", "assets/common.js", "assets/pwa.js", "assets/lookup.js", "assets/key.js", "assets/check.js",
+  "assets/map.js", "assets/world.json", "assets/icon.svg", "assets/icon-192.png", "assets/apple-touch-icon.png",
+  "data/timber.json", "byte.js", "byte-config.js",
+  ...["sans-latin-400-normal", "sans-latin-ext-400-normal", "sans-latin-600-normal", "sans-latin-ext-600-normal", "sans-latin-400-italic",
+      "sans-condensed-latin-500-normal", "sans-condensed-latin-600-normal"].map(n => "assets/fonts/ibm-plex-" + n + ".woff2")];
+
+self.addEventListener("install", e => {
+  e.waitUntil(caches.open(V).then(c => c.addAll(CORE.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", e => {
+  // Only remove this app's old caches: other apps on the same github.io address keep theirs.
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("timberid-") && k !== V && k !== LIB).map(k => caches.delete(k))))
+    .then(() => self.clients.claim()));
+});
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
-  if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  const stat = /\/(photos|schematics|assets\/fonts)\//.test(u.pathname) || /\.onnx$/.test(u.pathname);
-  const put = r => { if (r.ok) { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); } return r; };
-  e.respondWith(stat ? caches.match(e.request).then(r => r || fetch(e.request).then(put))
-    : fetch(e.request).then(put).catch(() => caches.match(e.request, { ignoreSearch: true })));
+  if (e.request.method !== "GET" || u.origin !== location.origin || !u.href.startsWith(self.registration.scope)) return;
+  const fixed = /\/(photos|schematics|assets\/fonts)\/(?!manifest\.json)|\.onnx$/.test(u.pathname);
+  const data = /\/(checklist-(flora|fauna)|names-(flora|fauna)|wildlife)\.json$/.test(u.pathname);
+  const name = (fixed && !/assets\/fonts/.test(u.pathname)) || data ? LIB : V;
+  const find = o => caches.open(name).then(c => c.match(e.request, o));
+  const net = () => fetch(e.request).then(r => {
+    if (r.status === 200) { const copy = r.clone(); e.waitUntil(caches.open(name).then(c => c.put(e.request, copy))); }
+    return r;
+  });
+  e.respondWith(fixed
+    ? find().then(r => r || net())
+    : net().catch(err => find({ ignoreSearch: true }).then(r => r || (e.request.mode === "navigate" ? caches.match("index.html") : null)).then(r => { if (r) return r; throw err; })));
 });
