@@ -1,0 +1,32 @@
+name: Fetch one figure for review
+
+on:
+  push:
+    branches: [review-frontiers-photos]
+    paths: [".github/workflows/review-fetch.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Figure 1 (Liu et al. 2024, CC BY)
+        run: |
+          mkdir -p _review
+          curl --fail --location --max-filesize 20000000 \
+            --user-agent "CITES-Timber-ID photo fetch (https://github.com/glretief-ux/CITES-Timber-ID)" \
+            --output _review/fpls-15-1368885-g001.webp \
+            https://www.frontiersin.org/files/Articles/1368885/xml-images/fpls-15-1368885-g001.webp
+          file _review/fpls-15-1368885-g001.webp
+          file --mime-type -b _review/fpls-15-1368885-g001.webp | grep -qx image/webp
+      - name: Commit to the review branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add _review
+          git commit -m "Review copy: Figure 1, doi:10.3389/fpls.2024.1368885 (CC BY)"
+          git push
