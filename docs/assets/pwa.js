@@ -14,6 +14,8 @@
     "#appdlg{border:0;border-radius:10px;padding:0;width:min(520px,calc(100vw - 24px));color:var(--ink);box-shadow:0 16px 50px rgba(0,0,0,.35)}" +
     "#appdlg [hidden]{display:none}#appdlg::backdrop{background:rgba(8,14,18,.6)}#appdlg>div{padding:18px}#appdlg h2{margin:0 0 8px}#appdlg h3{margin:16px 0 4px}" +
     "#appdlg progress{width:100%;height:12px;margin-top:10px}@media print{#appdlg{display:none}}";
+  // iPadOS fades the top of an installed web app under the status bar: keep the header clear of it.
+  if (standalone && ios) css.textContent += "@media screen{.top{padding-top:28px}}";
   document.head.append(css);
 
   if (standalone) {
