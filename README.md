@@ -42,6 +42,8 @@ Changes reflected:
 
 **Appendix III:** *Pinus koraiensis*, *Quercus mongolica*, *Fraxinus mandshurica* (Russian Federation); *Podocarpus neriifolius*, *Tetracentron sinense*, *Magnolia liliifera* var. *obovata* (Nepal)
 
+A further group of listed trees and woody plants that are not normally traded as timber (for example *Senna meridionalis*, *Adansonia grandidieri*, *Jubaea chilensis*, palms and Didiereaceae) is listed below the timber cards on the Lookup page, with listing details but no end-grain profile.
+
 Species within a genus usually cannot be separated with a hand lens, so the 696 listed taxa are grouped into 39 identification entries.
 
 ## End-grain photographs

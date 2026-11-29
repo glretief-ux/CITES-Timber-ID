@@ -29,7 +29,7 @@ from urllib.parse import quote_plus
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from species_data import (SPECIES, ANNOTATIONS, NON_TIMBER_LISTED_TREES, PHOTO_LINKS,  # noqa: E402
-                          CHECKLIST, PRODUCTS, COVERAGE, REGIONS, DELTA_BASE, DELTA_LOOKALIKES)
+                          CHECKLIST, PRODUCTS, COVERAGE, REGIONS, DELTA_BASE, DELTA_LOOKALIKES, OTHER_WOODY)
 from wildlife_data import FAUNA, FLORA, FAUNA_GROUPS, FLORA_GROUPS  # noqa: E402
 
 
@@ -400,6 +400,24 @@ def load_checklist():
     return out, official, d["meta"], d["count"]
 
 
+def other_woody():
+    """Listed trees and woody-stemmed plants without a timber profile."""
+    d = json.load(open(os.path.join(ROOT, "docs", "checklist-flora.json"), encoding="utf-8"))
+    n = json.load(open(os.path.join(ROOT, "docs", "names-flora.json"), encoding="utf-8"))
+    out = []
+    for group, genera in OTHER_WOODY:
+        for g in genera:
+            rows = [t for t in d["T"] if t[0].split()[0] == g]
+            if not rows:
+                print("WARNING: no checklist names for other woody genus", g)
+            for t in rows:
+                codes = [m.group(1) for m in (re.match(r"\*\*I+\*\* (#\d+)", d["A"][i]) for i in t[9]) if m]
+                out.append({"name": t[0], "group": group, "app": t[5], "ann": codes[0] if codes else "none",
+                            "dist": d["D"][t[10]] if isinstance(t[10], int) else "",
+                            "common": sorted({c[0] for c in n["c"] if c[2].lower() == t[0].lower()})})
+    return out
+
+
 def main():
     chk, official, meta, flora_n = load_checklist()
     for d in ("docs/schematics", "docs/data", "species", "data"):
@@ -448,6 +466,7 @@ def main():
         "products": [{"id": a, "label": b, "hs": c} for a, b, c in PRODUCTS],
         "coverage": {k: {"cells": v[0], "note": v[1]} for k, v in COVERAGE.items()},
         "non_timber_listed_trees": NON_TIMBER_LISTED_TREES,
+        "other_woody": other_woody(),
         "delta": {"index": DELTA_BASE + "index.htm", "key": DELTA_BASE + "ident.htm",
                   "lookalikes": {k: DELTA_BASE + "www/" + v + ".htm" for k, v in DELTA_LOOKALIKES.items()}},
         "taxa": [],

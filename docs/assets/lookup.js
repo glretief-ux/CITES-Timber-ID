@@ -37,6 +37,7 @@
         if (tr) tr.split(/\/|,| - /).forEach(x => { x = x.trim(); if (x && x.length < 30 && !/not |listed|also|genus|asian|spruce/i.test(x)) INDEX.push({ label: x, key: fold(x), ti, kind: "look", full: l }); });
       }
     }));
+    (DATA.other_woody || []).forEach(o => [o.name].concat(o.common).forEach(n => add(n, -1, "other", { sp: o.name, app: o.app })));
     const seen = new Set();
     INDEX = INDEX.filter(e => { const k = e.key + "|" + e.ti + "|" + e.kind; if (seen.has(k)) return false; seen.add(k); return true; });
   }
@@ -47,15 +48,15 @@
       let s = 0;
       if (e.key === n) s = 100; else if (e.key.startsWith(n)) s = 80; else if (e.key.split(" ").some(w => w.startsWith(n))) s = 60; else if (n.length > 3 && e.key.includes(n)) s = 40;
       if (!s) continue;
-      if (e.kind === "entry") s += 8; else if (e.kind === "species") s += 5; else if (e.kind === "look") s -= 3;
+      if (e.kind === "entry") s += 8; else if (e.kind === "species") s += 5; else if (e.kind === "look") s -= 3; else if (e.kind === "other") s -= 1;
       res.push({ e, s });
     }
     res.sort((a, b) => b.s - a.s || a.e.label.length - b.e.label.length);
     const o = [], seen = new Set();
-    for (const r of res) { const k = r.e.label.toLowerCase() + (r.e.kind === "look" ? "L" : r.e.ti); if (seen.has(k)) continue; seen.add(k); o.push(r); if (o.length >= 12) break; }
+    for (const r of res) { const k = r.e.label.toLowerCase() + (r.e.kind === "look" ? "L" : r.e.kind === "other" ? "O" + r.e.sp : r.e.ti); if (seen.has(k)) continue; seen.add(k); o.push(r); if (o.length >= 12) break; }
     return o;
   }
-  const kindLabel = e => e.kind === "look" ? "look-alike, not listed" : e.kind === "syn" ? "old name of " + e.acc : e.kind === "trade" ? "trade name" + (e.sp ? ", " + e.sp : "") : "Appendix " + DATA.taxa[e.ti].appendix;
+  const kindLabel = e => e.kind === "other" ? "Appendix " + e.app + ", no timber profile" + (e.label === e.sp ? "" : ", " + e.sp) : e.kind === "look" ? "look-alike, not listed" : e.kind === "syn" ? "old name of " + e.acc : e.kind === "trade" ? "trade name" + (e.sp ? ", " + e.sp : "") : "Appendix " + DATA.taxa[e.ti].appendix;
 
   /* ---------------- timber profile ---------------- */
   function deltaFor(t, name) { // CITESwoodID (DELTA) description page for one species of this entry
@@ -160,7 +161,9 @@
       $("#cmp").scrollIntoView({ block: "nearest" });
     });
   }
+  function openPlant(name) { setScope("flora"); q.value = name; history.replaceState(null, "", "#flora/" + encodeURIComponent(name)); lookupWL("flora", name); out.scrollIntoView({ block: "start" }); }
   function showTimber(e) {
+    if (e.kind === "other") return openPlant(e.sp);
     if (e.kind === "look") {
       const tis = [...new Set(INDEX.filter(x => x.kind === "look" && x.key === e.key).map(x => x.ti))];
       out.innerHTML = '<article class="card"><h2><span class="sci">' + esc(e.label) + '</span> <span class="chip nl">Not found in the CITES timber listings</span></h2>' +
@@ -175,6 +178,8 @@
     out.scrollIntoView({ block: "start" });
   }
   function lookupTimber(v) {
+    const genus = (DATA.other_woody || []).find(o => fold(o.name.split(" ")[0]) === fold(v));
+    if (genus) return openPlant(genus.name.split(" ")[0]);
     const s = suggestTimber(v);
     if (s.length && s[0].s >= 60) return showTimber(s[0].e);
     const g = fold(v).split(" ")[0];
@@ -192,6 +197,15 @@
       .sort((x, y) => x.scientific_name.localeCompare(y.scientific_name));
     $("#cards").innerHTML = list.map(card).join("") || '<p class="muted">No entry matches these filters.</p>';
     $("#count").textContent = list.length + " of " + DATA.taxa.length + " entries";
+  }
+
+  function otherList() {
+    const L = DATA.other_woody || []; if (!L.length) return;
+    const groups = [...new Set(L.map(o => o.group))];
+    $("#other").innerHTML = '<h2 style="margin:26px 0 6px">Other listed trees and woody plants</h2><p class="small muted" style="margin:0 0 10px"><b>' + L.length + "</b> listed taxa that are not normally traded as timber. They have no end-grain profile: tap a name for the listing, annotation and documents.</p>" +
+      groups.map(g => { const r = L.filter(o => o.group === g); return '<details class="more"><summary>' + esc(g) + " (" + r.length + ')</summary><div class="scroll"><table><thead><tr><th>Taxon</th><th>App.</th><th>Annot.</th><th>Native distribution</th></tr></thead><tbody>' +
+        r.map(o => '<tr><td><a class="sci" href="#flora/' + encodeURIComponent(o.name) + '">' + esc(o.name) + "</a>" + (o.common.length ? '<br><span class="tiny muted">' + esc(o.common.slice(0, 3).join(", ")) + "</span>" : "") + "</td><td>" + chips(o.app) + "</td><td>" + esc(o.ann) + "</td><td>" + esc(o.dist.replace(/,/g, ", ")) + "</td></tr>").join("") + "</tbody></table></div></details>"; }).join("") +
+      '<p class="small">Large listed groups with some tree-like members: <a href="#flora/Cyatheaceae">tree ferns (Cyatheaceae)</a>, <a href="#flora/Dicksonia">Dicksonia</a>, <a href="#flora/Cibotium">Cibotium</a>, <a href="#flora/Cactaceae">cacti</a>, <a href="#flora/Cycadaceae">Cycas</a>, <a href="#flora/Zamiaceae">other cycads (Zamiaceae)</a>, <a href="#flora/Euphorbia">succulent Euphorbia</a>, <a href="#flora/Pachypodium">Pachypodium</a>.</p>';
   }
 
   /* ---------------- lightbox ---------------- */
@@ -328,8 +342,9 @@
   }
   loadTimber().then(d => {
     DATA = d; buildIndex();
-    $("#stat").innerHTML = "<b>" + d.counts.species + "</b> listed tree taxa in <b>" + d.counts.entries + "</b> identification entries, <b>" + d.counts.photos + "</b> end-grain photographs. " + esc(d.listing_basis);
-    ["fapp", "freg", "fwood", "fphoto"].forEach(id => $("#" + id).onchange = grid); grid(); route();
+    $("#stat").innerHTML = "<b>" + d.counts.species + "</b> listed tree taxa in <b>" + d.counts.entries + "</b> identification entries, <b>" + d.counts.photos + "</b> end-grain photographs, plus <a href=\"#timber\" id=\"toother\">" + (d.other_woody || []).length + " other listed trees and woody plants</a> with no timber profile. " + esc(d.listing_basis);
+    const jump = $("#toother"); if (jump) jump.onclick = ev => { ev.preventDefault(); $("#other").scrollIntoView(); };
+    ["fapp", "freg", "fwood", "fphoto"].forEach(id => $("#" + id).onchange = grid); grid(); otherList(); route();
     window.addEventListener("hashchange", route);
   }).catch(() => { out.innerHTML = '<div class="card">The data could not be loaded. Open this page through GitHub Pages or a local web server, not as a file.</div>'; });
 })();

@@ -897,6 +897,15 @@ _extend("dipteryx-spp", [_sp(n, "", "Neotropics") for n in (
 _extend("cedrela-spp", [_sp("Cedrela angustifolia (= C. lilloi)", "Cedro", "Andes - App. III #5 (some countries)"),
                         _sp("Cedrela oaxacensis", "Cedro", "Mexico"), _sp("Cedrela tonduzii", "Cedro dulce", "Central America")])
 
+# Listed trees and woody-stemmed plants with no timber profile (not normally traded as wood).
+# Names, Appendix, annotation and distribution are taken from the Species+ export by build.py.
+OTHER_WOODY = [
+    ("Trees", ["Adansonia", "Balmea", "Commiphora", "Operculicarya", "Senna"]),
+    ("Palms", ["Beccariophoenix", "Dypsis", "Jubaea", "Lemurophoenix", "Lodoicea", "Marojejya", "Ravenea", "Satranala", "Voanioala"]),
+    ("Spiny-forest trees (Didiereaceae)", ["Alluaudia", "Alluaudiopsis", "Decarya", "Didierea"]),
+    ("Other tree-like plants", ["Aloidendron", "Beaucarnea", "Fouquieria"]),
+]
+
 NON_TIMBER_LISTED_TREES = [
     "Balmea stormiae (App. I, Mexico/Central America - shrubby tree, not a timber)",
     "Tree ferns Cyatheaceae/Dicksoniaceae (App. II - trunks traded as fibre/horticultural)",

@@ -194,6 +194,537 @@
   "Beaucarnea spp. (elephant-foot trees; App. II)",
   "Boswellia spp. and other resin trees are NOT CITES-listed (EU-only Annex D / national rules)"
  ],
+ "other_woody": [
+  {
+   "name": "Adansonia grandidieri",
+   "group": "Trees",
+   "app": "II",
+   "ann": "#16",
+   "dist": "Madagascar",
+   "common": [
+    "Baobab",
+    "Baobab de Grandidier",
+    "Bottletree",
+    "baobab, Grandidier’s"
+   ]
+  },
+  {
+   "name": "Balmea stormiae",
+   "group": "Trees",
+   "app": "I",
+   "ann": "none",
+   "dist": "El Salvador,Guatemala,Mexico",
+   "common": [
+    "Ayugue",
+    "Ayuque",
+    "Balmea stormiae"
+   ]
+  },
+  {
+   "name": "Commiphora wightii",
+   "group": "Trees",
+   "app": "II",
+   "ann": "#19",
+   "dist": "India,Oman,Pakistan",
+   "common": [
+    "bdellium, Indian"
+   ]
+  },
+  {
+   "name": "Operculicarya decaryi",
+   "group": "Trees",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Faux-poivrier du Japon",
+    "Jabihy",
+    "Jabily",
+    "Tree, Elephant",
+    "árbol elefante"
+   ]
+  },
+  {
+   "name": "Operculicarya hyphaenoides",
+   "group": "Trees",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Jabihy"
+   ]
+  },
+  {
+   "name": "Operculicarya pachypus",
+   "group": "Trees",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Tabily"
+   ]
+  },
+  {
+   "name": "Senna meridionalis",
+   "group": "Trees",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Taraby"
+   ]
+  },
+  {
+   "name": "Beccariophoenix madagascariensis",
+   "group": "Palms",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": [
+    "Manarano"
+   ]
+  },
+  {
+   "name": "Dypsis decaryi",
+   "group": "Palms",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": [
+    "Palm, Feather",
+    "Palm, Triangle",
+    "Palma triangular",
+    "Palmier triangle"
+   ]
+  },
+  {
+   "name": "Dypsis decipiens",
+   "group": "Palms",
+   "app": "I",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Dypsis decipiens",
+    "Palm, Butterfly",
+    "Palmera mariposa",
+    "palm, Manambe"
+   ]
+  },
+  {
+   "name": "Jubaea chilensis",
+   "group": "Palms",
+   "app": "I",
+   "ann": "none",
+   "dist": "Chile",
+   "common": [
+    "Palma chilena",
+    "Palma de coquitos",
+    "Palma de miel",
+    "Palma de vino de Chile",
+    "Palmera chilena",
+    "Palmera de coquitos",
+    "palm, Chilean"
+   ]
+  },
+  {
+   "name": "Lemurophoenix halleuxii",
+   "group": "Palms",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Lemurophoenix halleuxii",
+    "Palmera malgache",
+    "Red-lemur, Palm",
+    "varimena, Hovitra"
+   ]
+  },
+  {
+   "name": "Lodoicea maldivica",
+   "group": "Palms",
+   "app": "III",
+   "ann": "#13",
+   "dist": "Seychelles",
+   "common": [
+    "Coco de Mer",
+    "Coco de mar",
+    "Coconut, Double",
+    "Mer, Coco de",
+    "palm, Double coconut"
+   ]
+  },
+  {
+   "name": "Marojejya darianii",
+   "group": "Palms",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Marojejya darianii",
+    "Palmera ravimbe",
+    "Ravimbe"
+   ]
+  },
+  {
+   "name": "Ravenea louvelii",
+   "group": "Palms",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Lakamarefo",
+    "Ravenea louvelii"
+   ]
+  },
+  {
+   "name": "Ravenea rivularis",
+   "group": "Palms",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Gora",
+    "Palm, Majectic",
+    "Palm, Majesty",
+    "Ravenea rivularis",
+    "palm, Majestic"
+   ]
+  },
+  {
+   "name": "Satranala decussilvae",
+   "group": "Palms",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Satranabe",
+    "Satranala decussilvae"
+   ]
+  },
+  {
+   "name": "Voanioala gerardii",
+   "group": "Palms",
+   "app": "II",
+   "ann": "none",
+   "dist": "Madagascar",
+   "common": [
+    "Voanioala",
+    "Voanioala gerardii"
+   ]
+  },
+  {
+   "name": "Alluaudia ascendens",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudia comosa",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudia dumosa",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudia geayi",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudia humbertii",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudia montagnacii",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudia procera",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": [
+    "Arbre pieuvre"
+   ]
+  },
+  {
+   "name": "Alluaudiopsis fiherenensis",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Alluaudiopsis marnieriana",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Decarya madagascariensis",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Didierea madagascariensis",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Didierea trollii",
+   "group": "Spiny-forest trees (Didiereaceae)",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Madagascar",
+   "common": []
+  },
+  {
+   "name": "Aloidendron barberae",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Eswatini,Mozambique,South Africa",
+   "common": [
+    "aloe, tree"
+   ]
+  },
+  {
+   "name": "Aloidendron dichotomum",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Namibia,South Africa",
+   "common": [
+    "tree, quiver"
+   ]
+  },
+  {
+   "name": "Aloidendron eminens",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Somalia",
+   "common": []
+  },
+  {
+   "name": "Aloidendron pillansii",
+   "group": "Other tree-like plants",
+   "app": "I",
+   "ann": "none",
+   "dist": "Namibia,South Africa",
+   "common": [
+    "Aloe, Bastard Quiver Tree",
+    "aloe, Pillan’s",
+    "tree, Bastard quiver",
+    "tree, false quiver",
+    "tree, giant quiver"
+   ]
+  },
+  {
+   "name": "Aloidendron ramosissimum",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Namibia,South Africa",
+   "common": [
+    "tree, Maiden’s quiver",
+    "tree, bush quiver"
+   ]
+  },
+  {
+   "name": "Aloidendron tongaense",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Mozambique,South Africa",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea compacta",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea glassiana",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea goldmanii",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "El Salvador,Guatemala,Honduras,Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea gracilis",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea guatemalensis",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Guatemala",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea hiriartiae",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea hookeri",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": [
+    "Sacamecate"
+   ]
+  },
+  {
+   "name": "Beaucarnea inermis",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea olsonii",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea pliabilis",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Belize,Guatemala",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea purpusii",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea recurvata",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea sanctomariana",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Beaucarnea stricta",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": []
+  },
+  {
+   "name": "Fouquieria columnaris",
+   "group": "Other tree-like plants",
+   "app": "II",
+   "ann": "#4",
+   "dist": "Mexico",
+   "common": [
+    "Arbre Boojum",
+    "Cirio",
+    "Hidria",
+    "Tree, Boojum",
+    "Árbol cirio"
+   ]
+  },
+  {
+   "name": "Fouquieria fasciculata",
+   "group": "Other tree-like plants",
+   "app": "I",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": [
+    "Arbol del barril",
+    "Barril pardo",
+    "Fouquieria fasciculata",
+    "Ocotillo",
+    "barril, Arbol del",
+    "Ãrbol de barril"
+   ]
+  },
+  {
+   "name": "Fouquieria purpusii",
+   "group": "Other tree-like plants",
+   "app": "I",
+   "ann": "none",
+   "dist": "Mexico",
+   "common": [
+    "Jarilla"
+   ]
+  }
+ ],
  "delta": {
   "index": "https://www.delta-intkey.com/citeswood/en/index.htm",
   "key": "https://www.delta-intkey.com/citeswood/en/ident.htm",
