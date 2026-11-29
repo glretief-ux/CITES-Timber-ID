@@ -1,6 +1,6 @@
 /* Offline support. App files and data: network first, cache as fallback. Photos, drawings, fonts: cache first.
    Two caches: the app shell is replaced on each version; the offline library (photos, checklists) is kept. */
-const V = "timberid-v6", LIB = "timberid-library";
+const V = "timberid-v7", LIB = "timberid-library";
 const CORE = ["./", "index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html",
   "identify/index.html", "identify/app.js", "identify/core.js",
   "manifest.webmanifest", "assets/app.css", "assets/common.js", "assets/pwa.js", "assets/lookup.js", "assets/key.js", "assets/check.js",
@@ -24,7 +24,8 @@ self.addEventListener("fetch", e => {
   const data = /\/(checklist-(flora|fauna)|names-(flora|fauna)|wildlife)\.json$/.test(u.pathname);
   const name = (fixed && !/assets\/fonts/.test(u.pathname)) || data ? LIB : V;
   const find = o => caches.open(name).then(c => c.match(e.request, o));
-  const net = () => fetch(e.request).then(r => {
+  // "no-cache" asks the server whether the file changed, so a published update shows at the next opening.
+  const net = () => fetch(e.request, { cache: "no-cache" }).then(r => {
     if (r.status === 200) { const copy = r.clone(); e.waitUntil(caches.open(name).then(c => c.put(e.request, copy))); }
     return r;
   });
