@@ -418,6 +418,23 @@ def other_woody():
     return out
 
 
+def listing_scope(taxa, other):
+    """genus -> "genus" (whole genus listed), "family" (whole family listing) or "species" (named species only)."""
+    d = json.load(open(os.path.join(ROOT, "docs", "checklist-flora.json"), encoding="utf-8"))
+    names = [r["name"] for t in taxa for r in t["species"]] + [o["name"] for o in other]
+    out = {n.split()[0]: "species" for n in names}
+    for t in d["T"]:
+        g = t[0].split()[0]
+        if g not in out:
+            continue
+        notes = " ".join(d["N"][i] for i in t[8])
+        if "[GENUS listing %s spp." % g in notes or g + " spp." in [d["S"][i] for i in t[7]]:
+            out[g] = "genus"
+        elif "[FAMILY listing" in notes and out[g] == "species":
+            out[g] = "family"
+    return out
+
+
 def main():
     chk, official, meta, flora_n = load_checklist()
     for d in ("docs/schematics", "docs/data", "species", "data"):
@@ -506,6 +523,7 @@ def main():
         os.makedirs(pdir, exist_ok=True)
         with open(os.path.join(pdir, "README.md"), "w", encoding="utf-8") as f:
             f.write(photo_readme(sp))
+    data["genus_scope"] = listing_scope(data["taxa"], data["other_woody"])
     data["counts"] = {"entries": len(SPECIES), "species": n_sp,
                       "photos": sum(len(t["photos"]) for t in data["taxa"]),
                       "entries_with_photos": sum(1 for t in data["taxa"] if t["photos"])}

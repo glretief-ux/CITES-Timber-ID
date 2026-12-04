@@ -248,6 +248,53 @@
       '<p class="small">Large listed groups with some tree-like members: <a href="#flora/Cyatheaceae">tree ferns (Cyatheaceae)</a>, <a href="#flora/Dicksonia">Dicksonia</a>, <a href="#flora/Cibotium">Cibotium</a>, <a href="#flora/Cactaceae">cacti</a>, <a href="#flora/Cycadaceae">Cycas</a>, <a href="#flora/Zamiaceae">other cycads (Zamiaceae)</a>, <a href="#flora/Euphorbia">succulent Euphorbia</a>, <a href="#flora/Pachypodium">Pachypodium</a>.</p>';
   }
 
+  /* ---------------- all CITES wood species, genus by genus (plants tab) ---------------- */
+  function genera() {
+    const M = new Map();
+    const add = (name, row) => { const g = name.split(" ")[0]; let x = M.get(g); if (!x) M.set(g, x = { g, rows: [], ids: new Set(), fam: "", timber: false }); x.rows.push(row); return x; };
+    DATA.taxa.forEach(t => t.species.forEach(s => { const x = add(s.name, Object.assign({ id: t.id }, s)); x.ids.add(t.id); x.timber = true; if (!x.fam) x.fam = t.family; }));
+    (DATA.other_woody || []).forEach(o => { add(o.name, o).group = o.group; });
+    return [...M.values()].sort((a, b) => a.g.localeCompare(b.g));
+  }
+  const uniq = L => [...new Set(L.filter(Boolean))];
+  function scopeText(x) {
+    const k = (DATA.genus_scope || {})[x.g];
+    if (k === "family") return ["Whole family listing", "Covered through a family listing. Check the listing note for the genera included."];
+    if (k !== "genus") return ["Named species only", "Only the species named here are listed through this entry. Other species of the genus are not covered by it."];
+    const lim = uniq([...x.ids].map(id => DATA.byId[id].population_scope));
+    const all = !lim.length || lim.every(l => l === "All populations");
+    return [all ? "Whole genus" : "Whole genus, with limits", "Every species of the genus is covered, including newly described names that may not appear below." + (all ? "" : " <b>Limits:</b> " + lim.filter(l => l !== "All populations").map(esc).join(" | "))];
+  }
+  function genusBlock(x) {
+    const apps = uniq(x.rows.flatMap(r => String(r.app).split("/"))).sort(), anns = uniq(x.rows.map(r => r.ann)), sc = scopeText(x);
+    const rows = x.rows.slice().sort((a, b) => a.name.localeCompare(b.name)).map(r => '<tr data-n="' + esc(fold(r.name)) + '"><td><a class="sci" href="' + (r.id ? "#t/" + r.id + "/" : "#flora/") + encodeURIComponent(r.name) + '">' + esc(r.name) + "</a></td><td>" + chips(r.app) + "</td><td>" + esc(r.ann === "none" ? "all parts" : r.ann) + "</td><td>" + esc((r.dist || "").replace(/,/g, ", ")) + "</td></tr>").join("");
+    return '<details class="more gen" data-g="' + esc(fold(x.g)) + '" data-s="' + ((DATA.genus_scope || {})[x.g] || "species") + '" data-a="' + apps.join(" ") + '"><summary><span class="sci">' + esc(x.g) + "</span> (" + x.rows.length + ") " + apps.map(chip).join(" ") + ' <span class="chip ann">' + sc[0] + "</span></summary><div>" +
+      '<p class="small">' + sc[1] + " <b>Annotation:</b> " + esc(anns.map(a => a === "none" ? "none (all parts)" : a).join(", ")) + ".</p>" +
+      (x.ids.size ? '<p class="small">Timber profile: ' + [...x.ids].map(id => '<a class="sci" href="#t/' + id + '">' + esc(DATA.byId[id].scientific_name.split("(")[0].trim()) + "</a>").join("; ") + "</p>" : '<p class="small muted">' + esc(x.group || "") + ": not normally traded as timber, no end-grain profile.</p>") +
+      '<div class="scroll"><table><thead><tr><th>Species</th><th>App.</th><th>Annot.</th><th>Native distribution</th></tr></thead><tbody>' + rows + "</tbody></table></div></div></details>";
+  }
+  function woodList() {
+    const G = genera(), n = L => L.reduce((s, x) => s + x.rows.length, 0), T = G.filter(x => x.timber), O = G.filter(x => !x.timber);
+    return '<article class="card" id="wood"><h2>All CITES wood species, genus by genus</h2><p><b>' + n(T) + "</b> listed timber tree taxa in <b>" + T.length + "</b> genera, plus <b>" + n(O) + "</b> other listed trees and woody plants in <b>" + O.length + '</b> genera. Tap a genus to open every species.</p>' +
+      '<div class="filters"><input id="gq" type="search" placeholder="Filter by genus or species" aria-label="Filter by genus or species"><select id="ga" aria-label="Appendix"><option value="">Any Appendix</option><option value="I">Appendix I</option><option value="II">Appendix II</option><option value="III">Appendix III</option></select><select id="gs" aria-label="Listing type"><option value="">Any listing type</option><option value="genus">Whole genus listings</option><option value="family">Family listings</option><option value="species">Named species only</option></select><span class="count" id="gc"></span></div>' +
+      '<div id="glist"><h3>Timber genera</h3>' + T.map(genusBlock).join("") + "<h3>Other listed trees and woody plants</h3>" + O.map(genusBlock).join("") + "</div>" +
+      '<p class="small muted">Names from the Species+ export of ' + esc(DATA.checklist.date) + ". Tree ferns, cycads, cacti and succulent plants are not counted as wood here: search them above. " + '<a href="data/listed_species.csv" download>Download the timber species list (CSV)</a></p></article>';
+  }
+  function wireWood() {
+    const q2 = $("#gq"); if (!q2) return;
+    const f = () => {
+      const v = fold(q2.value), a = $("#ga").value, s = $("#gs").value; let g = 0, c = 0;
+      out.querySelectorAll("details.gen").forEach(d => {
+        const whole = !v || d.dataset.g.startsWith(v); let hit = 0;
+        d.querySelectorAll("tr[data-n]").forEach(r => { const ok = whole || r.dataset.n.includes(v); r.hidden = !ok; if (ok) hit++; });
+        const show = hit > 0 && (!a || d.dataset.a.split(" ").includes(a)) && (!s || d.dataset.s === s);
+        d.hidden = !show; d.open = show && v.length > 2; if (show) { g++; c += hit; }
+      });
+      $("#gc").textContent = c + " taxa in " + g + (g === 1 ? " genus" : " genera");
+    };
+    q2.oninput = f; $("#ga").onchange = $("#gs").onchange = f; f();
+  }
+
   /* ---------------- lightbox ---------------- */
   const lb = $("#lb"); let li = 0;
   function openLB(i) {
@@ -317,8 +364,8 @@
     loadWL(kind).then(w => {
       history.replaceState(null, "", "#" + kind + (v ? "/" + encodeURIComponent(v) : ""));
       const what = kind === "flora" ? "plant" : "animal";
-      if (!v) { out.innerHTML = '<div class="card"><h2>All CITES-listed ' + what + "s</h2><p>" + w.d.count.toLocaleString("en") + " listed taxa from the Species+ export of " + esc(w.d.meta.date) + ". Search by scientific name, genus, family, order, old name, or a common name in English, Spanish or French.</p>" +
-        '<div class="pills">' + w.groups.map(g => '<a href="#' + kind + "/" + encodeURIComponent(g.names[0] || g.name) + '">' + esc(g.name) + "</a>").join("") + "</div>" + (kind === "flora" ? '<p class="small" style="margin-top:12px">Timber has full profiles with end-grain photos: switch to <a href="#timber">Timber</a>.</p>' : "") + "</div>"; return; }
+      if (!v) { out.innerHTML = (kind === "flora" && DATA ? woodList() : "") + '<div class="card"><h2>All CITES-listed ' + what + "s</h2><p>" + w.d.count.toLocaleString("en") + " listed taxa from the Species+ export of " + esc(w.d.meta.date) + ". Search by scientific name, genus, family, order, old name, or a common name in English, Spanish or French.</p>" +
+        '<div class="pills">' + w.groups.map(g => '<a href="#' + kind + "/" + encodeURIComponent(g.names[0] || g.name) + '">' + esc(g.name) + "</a>").join("") + "</div>" + (kind === "flora" ? '<p class="small" style="margin-top:12px">Timber has full profiles with end-grain photos: switch to <a href="#timber">Timber</a>.</p>' : "") + "</div>"; wireWood(); return; }
       const n = v.trim().toLowerCase(), f = fold(v), ix = w.ix; let h = "";
       const grp = w.groups.find(g => g.names.concat(g.common, [g.name]).some(x => fold(x) === f));
       const gcard = grp ? '<div class="alert blue"><b>' + esc(grp.name) + ".</b> " + esc(grp.summary || "") + (grp.checks ? '<ul class="tight">' + grp.checks.map(c => "<li>" + esc(c) + "</li>").join("") + "</ul>" : "") + "</div>" : "";

@@ -12,7 +12,7 @@ Open it: **https://glretief-ux.github.io/CITES-Timber-ID/docs/** (works on phone
 
 | Page | Use it to |
 |---|---|
-| [Lookup](docs/index.html) | Type any scientific, trade or common name (English, Spanish, French) or an old synonym. Every one of the 696 CITES-listed tree taxa resolves to a profile with end-grain photographs, what the listing controls, required documents, 10x features, look-alikes and the complete list of listed species with native distribution. Non-listed look-alikes are flagged. Two more tabs search every CITES-listed plant (34,363 taxa) and animal (6,678 taxa). |
+| [Lookup](docs/index.html) | Type any scientific, trade or common name (English, Spanish, French) or an old synonym. Every one of the 696 CITES-listed tree taxa resolves to a profile with end-grain photographs, what the listing controls, required documents, 10x features, look-alikes and the complete list of listed species with native distribution. Non-listed look-alikes are flagged. The plants tab opens with all CITES wood species genus by genus, marking whole-genus, family and named-species listings. Two more tabs search every CITES-listed plant (34,363 taxa) and animal (6,678 taxa). |
 | [Country map](docs/map.html) | Tap a country to list every CITES-listed timber, plant or animal that is native to it. |
 | [10x key](docs/key.html) | Tick what you see on the end grain; the listed timbers that fit are ranked. |
 | [DELTA keys](docs/delta.html) | Direct links to the CITESwoodID (DELTA-Intkey) description of every listed timber and its common look-alikes. |
