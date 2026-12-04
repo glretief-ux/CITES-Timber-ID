@@ -4,7 +4,7 @@
 **Trade / common names:** Kosso, African rosewood, vène, barwood, hongmu (part)  
 **CITES Appendix:** **II**  
 **Annotation:** #17 — Logs, sawn wood, veneer sheets, plywood and transformed wood (HS 44.09, e.g. decking, flooring strips).  
-**Population covered:** All populations. Since 2023 covered by the Pterocarpus spp. (African populations) listing with annotation #17. A CITES recommendation to suspend commercial trade has applied to range States since 2022 - check current CITES Notifications  
+**Population covered:** All populations. Since 2023 covered by the Pterocarpus spp. (African populations) listing with annotation #17. Recommendations to suspend commercial trade have applied to several range States since 2022, and others have zero export quotas. Mali's suspension is partly withdrawn (Notification 2026/093, June 2026). The Standing Committee reviewed all range States in November 2026: check the current CITES list of suspensions  
 **First listed (approx. year in force):** 2016  
 **Native range:** West African savanna: Senegal to Cameroon / Central African Republic.
 

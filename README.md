@@ -1,12 +1,36 @@
+<div align="center">
+
+<img src="docs/assets/icon-192.png" width="84" alt="">
+
 # CITES Timber ID
 
 **A field reference that helps customs, police, forestry and border officers screen timber against the CITES Appendices.**
 
-Open it: **https://glretief-ux.github.io/CITES-Timber-ID/docs/** (works on phone, tablet and PC)
+[**Open the app**](https://glretief-ux.github.io/CITES-Timber-ID/docs/) · [Field procedure](guides/field-procedure.md) · [CITES documents](guides/cites-documents.md) · [Data verification](guides/data-verification.md) · [Changelog](CHANGELOG.md)
 
-**Install as an app:** tap **Get the app** at the top of any page. On iPad or iPhone: Safari, Share, Add to Home Screen. On Windows or Android: Install in Edge or Chrome. Then use **Save offline copy** to work without a connection.
+[![Rebuild](https://github.com/glretief-ux/CITES-Timber-ID/actions/workflows/build.yml/badge.svg)](https://github.com/glretief-ux/CITES-Timber-ID/actions/workflows/build.yml)
+![Listing basis](https://img.shields.io/badge/Appendices-5%20March%202026-0f4a44)
+![Code licence](https://img.shields.io/badge/code-MIT-0b5a8a)
+![Data licence](https://img.shields.io/badge/data-CC%20BY%204.0-0b5a8a)
 
+<img src=".github/screenshots/lookup.jpg" width="100%" alt="Lookup page: search by name and browse all CITES wood species genus by genus">
+
+</div>
+
+> [!IMPORTANT]
 > **Screening aid, not evidence of species.** End-grain features seen with a 10x hand lens usually identify wood to genus or species group. Confirm with a qualified laboratory and the live listing on [Species+](https://speciesplus.net) before enforcement action. This is an independent open reference, not an official publication of the CITES Secretariat or of any government.
+
+## At a glance
+
+| Listed timber tree taxa | Identification entries | Photographs | All listed plants | All listed animals |
+|:---:|:---:|:---:|:---:|:---:|
+| **696** | **39** (35 with photos) | **150** | **34,363** taxa | **6,678** taxa |
+
+| Species profile | Consignment check |
+|---|---|
+| <img src=".github/screenshots/profile.jpg" alt="Species profile showing which product forms are controlled"> | <img src=".github/screenshots/check.jpg" alt="Consignment check page"> |
+
+**Install it:** tap **Get the app** at the top of any page. On iPad or iPhone: Safari, Share, Add to Home Screen. On Windows or Android: Install in Edge or Chrome. Then use **Save offline copy** to work without a connection.
 
 ## What an officer can do with it
 
@@ -15,8 +39,7 @@ Open it: **https://glretief-ux.github.io/CITES-Timber-ID/docs/** (works on phone
 | [Lookup](docs/index.html) | Type any scientific, trade or common name (English, Spanish, French) or an old synonym. Every one of the 696 CITES-listed tree taxa resolves to a profile with end-grain photographs, what the listing controls, required documents, 10x features, look-alikes and the complete list of listed species with native distribution. Non-listed look-alikes are flagged. The plants tab opens with all CITES wood species genus by genus, marking whole-genus, family and named-species listings. Two more tabs search every CITES-listed plant (34,363 taxa) and animal (6,678 taxa). |
 | [Country map](docs/map.html) | Tap a country to list every CITES-listed timber, plant or animal that is native to it. |
 | [10x key](docs/key.html) | Tick what you see on the end grain; the listed timbers that fit are ranked. |
-| [DELTA keys](docs/delta.html) | Direct links to the CITESwoodID (DELTA-Intkey) description of every listed timber and its common look-alikes. |
-| [DELTA keys](docs/delta.html) | Direct links to the CITESwoodID (DELTA-Intkey) description, 10x photo and interactive key for every listed timber. |
+| [DELTA keys](docs/delta.html) | Direct links to the CITESwoodID (DELTA-Intkey) description, 10x photo and interactive key for every listed timber and its common look-alikes. |
 | [Consignment check](docs/check.html) | Pick the timber and the product form (by HS heading) to see whether CITES documents are required and which ones. Includes the five checks, a permit checklist, source and purpose codes, the annotation matrix and worked examples. |
 | [Field procedure](docs/field.html) | Red flags, kit, how to cut and read end grain, quick tests, sampling and chain of custody, what each laboratory method can answer, feature glossary. |
 | [Photo ID trial](docs/identify/index.html) | Experimental photo recognition for African timbers. Demonstration model only; not for casework. |
@@ -26,7 +49,7 @@ Each profile prints as a one-page sheet and has its own link to share.
 
 ## Listing basis
 
-CITES Appendices in force from **5 March 2026** (amendments adopted at CoP20, Samarkand, 24 Nov to 5 Dec 2025), checked on 13 November 2026 against the Species+ export of 22 October 2026.
+CITES Appendices in force from **5 March 2026** (amendments adopted at CoP20, Samarkand, 24 Nov to 5 Dec 2025), checked on 4 December 2026 against the Species+ export of 22 October 2026. What was and was not verified is set out in [Data verification](guides/data-verification.md).
 
 Changes reflected:
 
@@ -69,7 +92,7 @@ Copyright atlases (CITESwoodID, The Wood Database, InsideWood, Pl@ntWood) are li
 | `tools/fetch_photos.py`, `.github/workflows/photos.yml` | Fetch open-licence photographs (run from the Actions tab) |
 | `docs/` | The website (GitHub Pages) |
 | `species/`, `data/` | Field-guide pages in Markdown and the database as CSV and JSON |
-| `guides/` | Field procedure, CITES documents, glossary, photo protocol in Markdown |
+| `guides/` | Field procedure, CITES documents, data verification, glossary, photo protocol in Markdown |
 | `wood-id/` | Training pipeline and imaging protocol for the photo ID trial |
 
 ## Keeping it current

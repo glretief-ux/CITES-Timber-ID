@@ -5,7 +5,7 @@
 **CITES Appendix:** **II**  
 **Annotation:** #4 — All parts and derivatives except seeds, spores and pollen, in-vitro seedling/tissue cultures, cut flowers of artificially propagated plants and a few plant-specific items (certain Vanilla, Cactaceae, Opuntia/Selenicereus stems, finished Euphorbia antisyphilitica products). For timber: logs, sawn wood, veneer, plywood, chips AND finished products ARE covered.  
 **Population covered:** All populations  
-**First listed (approx. year in force):** 2002  
+**First listed (approx. year in force):** 1975  
 **Native range:** Costa Rica, Panama, Colombia, Ecuador (lowland wet forest).
 
 > Always confirm the live listing on [Species+](https://speciesplus.net) before seizure decisions.

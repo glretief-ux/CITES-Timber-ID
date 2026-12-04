@@ -5,7 +5,7 @@ SINGLE SOURCE OF TRUTH. Edit this file, then run:  python tools/build.py
 That regenerates data/species.json, data/species.csv, species/*.md, docs/data.json
 and the schematic end-grain drawings in docs/schematics/.
 
-Listing status checked 13 November 2026 against the Species+ CITES export of 22 October 2026 (CITES Appendices in force after CoP20,
+Listing status checked 4 December 2026 against the Species+ CITES export of 22 October 2026 (CITES Appendices in force after CoP20,
 Samarkand, Nov-Dec 2025). ALWAYS confirm the live listing and annotation on
 Species+ (https://speciesplus.net) before enforcement action - Appendix III
 listings in particular can change at any time.
@@ -164,7 +164,7 @@ SPECIES = [
     {
         "id": "dalbergia-spp", "scientific_name": "Dalbergia spp.", "rank": "genus",
         "family": "Fabaceae", "common_names": ["Rosewoods", "palisanders", "blackwoods", "hongmu (part)"],
-        "appendix": "II", "annotation": "#15", "population_scope": "All species except D. nigra (App. I). D. cochinchinensis = #4; Mexican populations = #6.",
+        "appendix": "II", "annotation": "#15", "population_scope": "All species except D. nigra (App. I). D. cochinchinensis = #4; Mexican populations = #6. Madagascar has a zero export quota for its populations (Notification 2025/133).",
         "listed_since": 2017,
         "range": "Pantropical: Central & South America, Africa, Madagascar, South & Southeast Asia (c. 250-300 species).",
         "wood_type": "hardwood",
@@ -190,7 +190,7 @@ SPECIES = [
             {"name": "Dalbergia oliveri (incl. D. bariensis)", "trade": "Burmese rosewood, tamalan", "range": "Myanmar, Thailand, Indochina", "notes": "Orange/red-brown with darker stripes; hongmu trade."},
             {"name": "Dalbergia odorifera", "trade": "Huanghuali, fragrant rosewood", "range": "Hainan (China)", "notes": "Golden to reddish-brown, strongly fragrant; very high value."},
             {"name": "Dalbergia melanoxylon", "trade": "African blackwood, mpingo", "range": "East & southern Africa", "notes": "Black-purple, extremely dense (~1,270), very fine texture; clarinets, oboes."},
-            {"name": "Dalbergia baronii, D. maritima, D. louvelii and other Malagasy spp.", "trade": "Bois de rose, Madagascar rosewood, palissandre", "range": "Madagascar", "notes": "Red to purple; trade banned by Madagascar export ban + CITES zero-quota guidance. ~48 Malagasy species."},
+            {"name": "Dalbergia baronii, D. maritima, D. louvelii and other Malagasy spp.", "trade": "Bois de rose, Madagascar rosewood, palissandre", "range": "Madagascar", "notes": "Red to purple; CITES zero export quota (Notification 2025/133) and a national export ban. ~48 Malagasy species."},
             {"name": "Dalbergia cearensis", "trade": "Kingwood", "range": "NE Brazil", "notes": "Violet-brown with black stripes; small billets."},
             {"name": "Dalbergia decipularis", "trade": "Tulipwood", "range": "NE Brazil", "notes": "Cream to pink-salmon striped; small billets."},
             {"name": "Dalbergia spruceana", "trade": "Amazon rosewood", "range": "Amazon basin", "notes": "Main look-alike of D. nigra."},
@@ -224,7 +224,7 @@ SPECIES = [
     {
         "id": "pterocarpus-erinaceus", "scientific_name": "Pterocarpus erinaceus", "rank": "species",
         "family": "Fabaceae", "common_names": ["Kosso", "African rosewood", "vène", "barwood", "hongmu (part)"],
-        "appendix": "II", "annotation": "#17", "population_scope": "All populations. Since 2023 covered by the Pterocarpus spp. (African populations) listing with annotation #17. A CITES recommendation to suspend commercial trade has applied to range States since 2022 - check current CITES Notifications", "listed_since": 2016,
+        "appendix": "II", "annotation": "#17", "population_scope": "All populations. Since 2023 covered by the Pterocarpus spp. (African populations) listing with annotation #17. Recommendations to suspend commercial trade have applied to several range States since 2022, and others have zero export quotas. Mali's suspension is partly withdrawn (Notification 2026/093, June 2026). The Standing Committee reviewed all range States in November 2026: check the current CITES list of suspensions", "listed_since": 2016,
         "range": "West African savanna: Senegal to Cameroon / Central African Republic.",
         "wood_type": "hardwood",
         "heartwood": "Golden-red to purplish red-brown with darker streaks.",
@@ -557,7 +557,7 @@ SPECIES = [
     {
         "id": "diospyros-madagascar", "scientific_name": "Diospyros spp. (Madagascar populations)", "rank": "genus",
         "family": "Ebenaceae", "common_names": ["Madagascar ebony", "ébène", "hazomainty"],
-        "appendix": "II", "annotation": "#5", "population_scope": "Populations of Madagascar only", "listed_since": 2013,
+        "appendix": "II", "annotation": "#5", "population_scope": "Populations of Madagascar only. Zero export quota (Notification 2025/133, December 2025)", "listed_since": 2013,
         "range": "Madagascar (c. 100+ endemic species).",
         "wood_type": "hardwood",
         "heartwood": "Jet black, sometimes with grey/brown streaks.",
@@ -572,7 +572,7 @@ SPECIES = [
         "lookalikes": ["Diospyros crassiflora (Gabon ebony - not listed)", "Diospyros celebica (macassar)", "Dalbergia melanoxylon", "Dyed/ blackened woods"],
         "lab_methods": "DNA/provenance; macroscopic ID = Diospyros genus only.",
         "species_included": [
-            {"name": "Diospyros perrieri, D. aculeata, D. gracilipes and c. 80+ other Malagasy spp.", "trade": "Ebony", "range": "Madagascar", "notes": "Madagascar export ban + CITES zero export quota."},
+            {"name": "Diospyros perrieri, D. aculeata, D. gracilipes and c. 80+ other Malagasy spp.", "trade": "Ebony", "range": "Madagascar", "notes": "CITES zero export quota (Notification 2025/133) and a national export ban."},
         ],
     },
     {
@@ -858,7 +858,7 @@ SPECIES = [
 SPECIES.append({
     "id": "caryocar-costaricense", "scientific_name": "Caryocar costaricense", "rank": "species",
     "family": "Caryocaraceae", "common_names": ["Ajillo", "Costus", "piquia (genus)"],
-    "appendix": "II", "annotation": "#4", "population_scope": "All populations", "listed_since": 2002,
+    "appendix": "II", "annotation": "#4", "population_scope": "All populations", "listed_since": 1975,
     "range": "Costa Rica, Panama, Colombia, Ecuador (lowland wet forest).",
     "wood_type": "hardwood",
     "heartwood": "Yellowish to light brown, often with olive tint.",
@@ -915,7 +915,7 @@ NON_TIMBER_LISTED_TREES = [
     "Senna meridionalis (App. II, Madagascar)",
     "Jubaea chilensis (Chilean wine palm; App. I)",
     "Beaucarnea spp. (elephant-foot trees; App. II)",
-    "Boswellia spp. and other resin trees are NOT CITES-listed (EU-only Annex D / national rules)",
+    "Boswellia (frankincense) does not appear in the CITES plant list used here (national or regional rules may still apply)",
 ]
 
 

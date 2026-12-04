@@ -54,4 +54,4 @@ Generated from `tools/species_data.py`. CITES Appendices in force from 5 March 2
 - Senna meridionalis (App. II, Madagascar)
 - Jubaea chilensis (Chilean wine palm; App. I)
 - Beaucarnea spp. (elephant-foot trees; App. II)
-- Boswellia spp. and other resin trees are NOT CITES-listed (EU-only Annex D / national rules)
+- Boswellia (frankincense) does not appear in the CITES plant list used here (national or regional rules may still apply)

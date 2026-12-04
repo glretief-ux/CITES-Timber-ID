@@ -1,6 +1,6 @@
 {
- "version": "2026-11",
- "checked": "13 November 2026",
+ "version": "2026-12",
+ "checked": "4 December 2026",
  "checklist": {
   "source": "Species+ CITES listed species export",
   "date": "2026-10-22",
@@ -192,7 +192,7 @@
   "Senna meridionalis (App. II, Madagascar)",
   "Jubaea chilensis (Chilean wine palm; App. I)",
   "Beaucarnea spp. (elephant-foot trees; App. II)",
-  "Boswellia spp. and other resin trees are NOT CITES-listed (EU-only Annex D / national rules)"
+  "Boswellia (frankincense) does not appear in the CITES plant list used here (national or regional rules may still apply)"
  ],
  "other_woody": [
   {
@@ -2194,7 +2194,7 @@
    ],
    "appendix": "II",
    "annotation": "#15",
-   "population_scope": "All species except D. nigra (App. I). D. cochinchinensis = #4; Mexican populations = #6.",
+   "population_scope": "All species except D. nigra (App. I). D. cochinchinensis = #4; Mexican populations = #6. Madagascar has a zero export quota for its populations (Notification 2025/133).",
    "listed_since": 2017,
    "range": "Pantropical: Central & South America, Africa, Madagascar, South & Southeast Asia (c. 250-300 species).",
    "wood_type": "hardwood",
@@ -2298,7 +2298,7 @@
      "name": "Dalbergia baronii, D. maritima, D. louvelii and other Malagasy spp.",
      "trade": "Bois de rose, Madagascar rosewood, palissandre",
      "range": "Madagascar",
-     "notes": "Red to purple; trade banned by Madagascar export ban + CITES zero-quota guidance. ~48 Malagasy species."
+     "notes": "Red to purple; CITES zero export quota (Notification 2025/133) and a national export ban. ~48 Malagasy species."
     },
     {
      "name": "Dalbergia cearensis",
@@ -2527,7 +2527,7 @@
      "note": "Except for the species listed in Appendix I",
      "dist": "Madagascar",
      "trade": "Bois de rose, Madagascar rosewood, palissandre",
-     "remark": "Red to purple; trade banned by Madagascar export ban + CITES zero-quota guidance. ~48 Malagasy species."
+     "remark": "Red to purple; CITES zero export quota (Notification 2025/133) and a national export ban. ~48 Malagasy species."
     },
     {
      "name": "Dalbergia bathiei",
@@ -7170,7 +7170,7 @@
    ],
    "appendix": "II",
    "annotation": "#17",
-   "population_scope": "All populations. Since 2023 covered by the Pterocarpus spp. (African populations) listing with annotation #17. A CITES recommendation to suspend commercial trade has applied to range States since 2022 - check current CITES Notifications",
+   "population_scope": "All populations. Since 2023 covered by the Pterocarpus spp. (African populations) listing with annotation #17. Recommendations to suspend commercial trade have applied to several range States since 2022, and others have zero export quotas. Mali's suspension is partly withdrawn (Notification 2026/093, June 2026). The Standing Committee reviewed all range States in November 2026: check the current CITES list of suspensions",
    "listed_since": 2016,
    "range": "West African savanna: Senegal to Cameroon / Central African Republic.",
    "wood_type": "hardwood",
@@ -15479,7 +15479,7 @@
    ],
    "appendix": "II",
    "annotation": "#5",
-   "population_scope": "Populations of Madagascar only",
+   "population_scope": "Populations of Madagascar only. Zero export quota (Notification 2025/133, December 2025)",
    "listed_since": 2013,
    "range": "Madagascar (c. 100+ endemic species).",
    "wood_type": "hardwood",
@@ -15519,7 +15519,7 @@
      "name": "Diospyros perrieri, D. aculeata, D. gracilipes and c. 80+ other Malagasy spp.",
      "trade": "Ebony",
      "range": "Madagascar",
-     "notes": "Madagascar export ban + CITES zero export quota."
+     "notes": "CITES zero export quota (Notification 2025/133) and a national export ban."
     }
    ],
    "ann_codes": [
@@ -16274,7 +16274,7 @@
      "note": "Populations of Madagascar.",
      "dist": "Madagascar",
      "trade": "Ebony",
-     "remark": "Madagascar export ban + CITES zero export quota."
+     "remark": "CITES zero export quota (Notification 2025/133) and a national export ban."
     },
     {
      "name": "Diospyros pervilleana",
@@ -20646,7 +20646,7 @@
    "appendix": "II",
    "annotation": "#4",
    "population_scope": "All populations",
-   "listed_since": 2002,
+   "listed_since": 1975,
    "range": "Costa Rica, Panama, Colombia, Ecuador (lowland wet forest).",
    "wood_type": "hardwood",
    "heartwood": "Yellowish to light brown, often with olive tint.",

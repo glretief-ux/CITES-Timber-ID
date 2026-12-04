@@ -4,7 +4,7 @@
 **Trade / common names:** Madagascar ebony, ébène, hazomainty  
 **CITES Appendix:** **II**  
 **Annotation:** #5 — Logs, sawn wood and veneer sheets.  
-**Population covered:** Populations of Madagascar only  
+**Population covered:** Populations of Madagascar only. Zero export quota (Notification 2025/133, December 2025)  
 **First listed (approx. year in force):** 2013  
 **Native range:** Madagascar (c. 100+ endemic species).
 

@@ -360,8 +360,8 @@ Only add images you own or that carry an open licence (public domain, CC-BY, CC-
 # ----------------------------------------------------------------- main
 import re  # noqa: E402
 
-VERSION = "2026-11"
-CHECKED = "13 November 2026"
+VERSION = "2026-12"
+CHECKED = "4 December 2026"
 
 
 def ann_codes(a):
