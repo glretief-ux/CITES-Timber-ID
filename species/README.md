@@ -17,7 +17,7 @@ Generated from `tools/species_data.py`. CITES Appendices in force from 5 March 2
 | II | [*Cedrela spp. (Neotropical populations)*](cedrela-spp.md) | Meliaceae | Spanish cedar, cigar-box cedar, cedro | #6 | 17 | 4 |
 | II | [*Dalbergia spp.*](dalbergia-spp.md) | Fabaceae | Rosewoods, palisanders, blackwoods | #15 | 287 | 12 |
 | II | [*Diospyros spp. (Madagascar populations)*](diospyros-madagascar.md) | Ebenaceae | Madagascar ebony, ébène, hazomainty | #5 | 120 | 6 |
-| II | [*Dipteryx spp.*](dipteryx-spp.md) | Fabaceae | Cumaru, shihuahuaco, Brazilian teak | #17 | 12 | 0 |
+| II | [*Dipteryx spp.*](dipteryx-spp.md) | Fabaceae | Cumaru, shihuahuaco, Brazilian teak | #17 | 12 | 1 |
 | II | [*Gonystylus spp.*](gonystylus-spp.md) | Thymelaeaceae | Ramin, melawis, lanutan-bagyo | #4 | 39 | 5 |
 | II | [*Guaiacum spp.*](guaiacum-spp.md) | Zygophyllaceae | Lignum vitae, guayacán, gaïac | #2 | 5 | 4 |
 | II | [*Guibourtia demeusei, G. pellegriniana, G. tessmannii*](guibourtia-bubinga.md) | Fabaceae | Bubinga, kevazingo (rotary veneer), African rosewood | #15 | 3 | 5 |
@@ -39,7 +39,7 @@ Generated from `tools/species_data.py`. CITES Appendices in force from 5 March 2
 | II | [*Widdringtonia whytei*](widdringtonia-whytei.md) | Cupressaceae | Mulanje cedar | none | 1 | 0 |
 | III | [*Fraxinus mandshurica*](fraxinus-mandshurica.md) | Oleaceae | Manchurian ash, tamo (figured), Japanese ash (yachidamo) | #5 | 1 | 0 |
 | III | [*Magnolia liliifera var. obovata*](magnolia-liliifera-obovata.md) | Magnoliaceae | Champ (Nepal) | #1 | 1 | 4 |
-| III | [*Pinus koraiensis*](pinus-koraiensis.md) | Pinaceae | Korean pine, Korean cedar, hong song | #5 | 1 | 0 |
+| III | [*Pinus koraiensis*](pinus-koraiensis.md) | Pinaceae | Korean pine, Korean cedar, hong song | #5 | 1 | 1 |
 | III | [*Podocarpus neriifolius*](podocarpus-neriifolius.md) | Podocarpaceae | Oleander podocarp, thitmin | #1 | 1 | 4 |
 | III | [*Quercus mongolica*](quercus-mongolica.md) | Fagaceae | Mongolian oak, Japanese oak (mizunara), Manchurian oak | #5 | 1 | 4 |
 | III | [*Tetracentron sinense*](tetracentron-sinense.md) | Trochodendraceae | Spur-leaf tree, shui qing shu | #1 | 1 | 0 |

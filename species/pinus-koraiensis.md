@@ -18,6 +18,9 @@ The annotation above decides which products need a document at all. Details, val
 
 ## End-grain view
 
+![Pinus koraiensis end grain](../docs/photos/pinus-koraiensis/pinus-koraiensis-depalacios2020.jpg)  
+*Pinus koraiensis* - transverse (end grain), phone + 24x macro lens. Arrow: axial resin canal. A lens does not separate this species from other pines of section Strobus. de Palacios et al. 2020, Forests 11:1147, Figure 2A, CC BY 4.0.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/pinus-koraiensis.svg)
 
 ## Key diagnostic summary

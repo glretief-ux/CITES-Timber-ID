@@ -13285,7 +13285,23 @@
      "source": "CITESwoodID (Thünen Institute)"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "species": "Dipteryx oleifera",
+     "listed": true,
+     "file": "dipteryx-spp/dipteryx-oleifera-depalacios2020.jpg",
+     "thumb": "dipteryx-spp/dipteryx-oleifera-depalacios2020-thumb.jpg",
+     "w": 447,
+     "h": 628,
+     "surface": "transverse (end grain)",
+     "optics": "phone + lens, given by the authors as 400x including digital zoom; no scale bar. Arrows: a white deposits in vessels, b lozenge-aliform and c confluent parenchyma. Published as D. panamensis",
+     "source": "de Palacios et al. 2020, Forests 11:1147, Figure 8D",
+     "credit": "de Palacios P., Esteban L.G., Gasson P., Garcia-Fernandez F., de Marco A., Garcia-Iruela A., Garcia-Esteban L., Gonzalez-de-Vega D. (2020), Forests 11(11):1147, Figure 8D. Cropped",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3390/f11111147"
+    }
+   ]
   },
   {
    "id": "paubrasilia-echinata",
@@ -19761,7 +19777,23 @@
      "source": "CITESwoodID (Thünen Institute)"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "species": "Pinus koraiensis",
+     "listed": true,
+     "file": "pinus-koraiensis/pinus-koraiensis-depalacios2020.jpg",
+     "thumb": "pinus-koraiensis/pinus-koraiensis-depalacios2020-thumb.jpg",
+     "w": 569,
+     "h": 965,
+     "surface": "transverse (end grain)",
+     "optics": "phone + 24x macro lens. Arrow: axial resin canal. A lens does not separate this species from other pines of section Strobus",
+     "source": "de Palacios et al. 2020, Forests 11:1147, Figure 2A",
+     "credit": "de Palacios P., Esteban L.G., Gasson P., Garcia-Fernandez F., de Marco A., Garcia-Iruela A., Garcia-Esteban L., Gonzalez-de-Vega D. (2020), Forests 11(11):1147, Figure 2A. Cropped",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "source_url": "https://doi.org/10.3390/f11111147"
+    }
+   ]
   },
   {
    "id": "quercus-mongolica",
@@ -20885,7 +20917,7 @@
  "counts": {
   "entries": 39,
   "species": 696,
-  "photos": 148,
-  "entries_with_photos": 33
+  "photos": 150,
+  "entries_with_photos": 35
  }
 }

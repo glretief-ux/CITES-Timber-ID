@@ -18,6 +18,9 @@ The annotation above decides which products need a document at all. Details, val
 
 ## End-grain view
 
+![Dipteryx oleifera end grain](../docs/photos/dipteryx-spp/dipteryx-oleifera-depalacios2020.jpg)  
+*Dipteryx oleifera* - transverse (end grain), phone + lens, given by the authors as 400x including digital zoom; no scale bar. Arrows: a white deposits in vessels, b lozenge-aliform and c confluent parenchyma. Published as D. panamensis. de Palacios et al. 2020, Forests 11:1147, Figure 8D, CC BY 4.0.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/dipteryx-spp.svg)
 
 ## Key diagnostic summary

@@ -53,6 +53,7 @@ Photographs are stored in `docs/photos/` and come only from sources whose licenc
 - **GOIMAI DataSet Phase I** (Montes et al. 2024, [doi:10.5281/zenodo.11092208](https://doi.org/10.5281/zenodo.11092208), CC BY-SA 4.0): end-grain images of 37 CITES timber species taken with a phone and 24x macro lens. `tools/fetch_photos.py` downloads the archives, keeps the sharpest images per species and writes web-sized copies with credits to `docs/photos/manifest.json`.
 - **Liu et al. 2024** ([doi:10.3389/fpls.2024.1368885](https://doi.org/10.3389/fpls.2024.1368885), CC BY 4.0): XyloTron end-grain photos of *Guibourtia* and *Pterocarpus* species, cut out of Figure 1 with `tools/crop_liu2024.py`.
 - **USDA APHIS CITES Timber Species Manual** (2024), photos by Alex Wiedenhoeft (USDA Forest Service; U.S. Government work): *Oreomunnea pterocarpa* and *Podocarpus parlatorei*, extracted with `tools/crop_usda.py`.
+- **de Palacios et al. 2020** ([doi:10.3390/f11111147](https://doi.org/10.3390/f11111147), CC BY 4.0): *Pinus koraiensis* and *Dipteryx oleifera*, cut out of Figures 2A and 8D with `tools/crop_depalacios2020.py`.
 - **Your own reference specimens:** put the file in `photos/<taxon-id>/` and add a row to `photos/manifest.csv`. These appear first on the profile.
 
 Copyright atlases (CITESwoodID, The Wood Database, InsideWood, Pl@ntWood) are linked from each profile, not copied. Timbers that still lack an open photograph show a schematic drawing and are listed on the [Sources](docs/about.html#credits) page.
