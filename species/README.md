@@ -1,6 +1,6 @@
 # CITES-listed timber taxa — index
 
-Generated from `tools/species_data.py`. CITES Appendices in force from 5 March 2026 (amendments adopted at CoP20, Samarkand, 24 Nov - 5 Dec 2025), checked against the Species+ export of 2026-10-22.
+Generated from `tools/species_data.py`. CITES Appendices in force from 5 March 2026 (amendments adopted at CoP20, Samarkand, 24 Nov - 5 Dec 2025), checked against the official Appendices and the Species+ export of 2026-10-22.
 
 | Appendix | Taxon | Family | Trade names | Annotation | Listed species | Open photos |
 |---|---|---|---|---|---|---|

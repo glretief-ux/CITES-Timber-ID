@@ -37,7 +37,7 @@ ANNOTATIONS = {
     "#11": "Logs, sawn wood, veneer sheets, plywood, powder and extracts (finished products containing extracts as ingredients are exempt).",
     "#12": "Logs, sawn wood, veneer sheets, plywood and extracts.",
     "#14": "All parts and derivatives except seeds/pollen, seedling cultures, fruits, leaves, exhausted agarwood powder and finished retail products (agarwood chips, oil, powder ARE covered).",
-    "#15": "All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products up to 10 kg wood of listed species per shipment; (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. from Mexico (covered by #6).",
+    "#15": "All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products with up to 10 kg of wood of each listed species per shipment (weights of different species are not added together); (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. originating in and exported from Mexico (covered by #6).",
     "#16": "Seeds, fruits and oils (Adansonia grandidieri) - not timber.",
     "#19": "Extracts (resins, gums, essential oils) and powder, except finished products packaged and ready for retail trade (Commiphora wightii, listed at CoP20) - not timber.",
     "#17": "Logs, sawn wood, veneer sheets, plywood and transformed wood (HS 44.09, e.g. decking, flooring strips).",
@@ -894,7 +894,7 @@ _extend("afzelia-spp", [_sp("Afzelia peturei", "", "Central Africa")])
 _extend("dipteryx-spp", [_sp(n, "", "Neotropics") for n in (
     "Dipteryx casiquiarensis", "Dipteryx charapilla", "Dipteryx lacunifera", "Dipteryx magnifica",
     "Dipteryx punctata", "Dipteryx tetraphylla", "Dipteryx trifoliolata")])
-_extend("cedrela-spp", [_sp("Cedrela angustifolia (= C. lilloi)", "Cedro", "Andes - App. III #5 (some countries)"),
+_extend("cedrela-spp", [_sp("Cedrela angustifolia (= C. lilloi)", "Cedro", "Andes"),
                         _sp("Cedrela oaxacensis", "Cedro", "Mexico"), _sp("Cedrela tonduzii", "Cedro dulce", "Central America")])
 
 # Listed trees and woody-stemmed plants with no timber profile (not normally traded as wood).
@@ -1049,7 +1049,7 @@ COVERAGE = {
     "#11":  ("YYYYNNYNNN", "Logs, sawn wood, veneer, plywood, powder and extracts. Finished products containing extracts as ingredients (e.g. fragrances) are not covered."),
     "#12":  ("YYYYNNYNNN", "Logs, sawn wood, veneer, plywood and extracts (essential oil). Finished products containing the extract as an ingredient are not covered. Powder alone is not named."),
     "#14":  ("YYYYYYPPPN", "All parts and derivatives of agarwood. Exempt: seeds, pollen, fruits, leaves, EXHAUSTED agarwood powder, and finished products packaged for retail trade - but wood chips, beads, prayer beads and carvings stay controlled."),
-    "#15":  ("YYYYYYYPNN", "All parts and derivatives. Exempt: finished products up to 10 kg of listed wood per shipment; finished musical instruments, parts and accessories; leaves, flowers, fruits, seeds. Dalbergia cochinchinensis follows #4 and Dalbergia from Mexico follows #6."),
+    "#15":  ("YYYYYYYPNN", "All parts and derivatives. Exempt: finished products with up to 10 kg of wood of each listed species per shipment (species weights are not added together); finished musical instruments, parts and accessories; leaves, flowers, fruits, seeds. Dalbergia cochinchinensis follows #4 and Dalbergia from Mexico follows #6."),
     "#17":  ("YYYYYNNNNN", "Logs, sawn wood, veneer sheets, plywood and transformed wood (HS 44.09)."),
 }
 

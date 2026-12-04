@@ -112,7 +112,7 @@ Appendix III timber taxa in this repository:
 - **Personal and household effects:** often exempt, but there are exceptions (notably Appendix I items and certain Appendix II items acquired abroad). Many countries apply their own thresholds.
 - **Artificially propagated plants:** Appendix I species artificially propagated for commercial purposes are treated as Appendix II.
 - **Scientific exchange:** non-commercial loans and exchanges between registered scientific institutions, with the authority's label.
-- **Annotation exemptions** (e.g. finished products ≤ 10 kg under #15, finished musical instruments, retail-packaged goods) — these remove the product from control, so no document is needed. Always read the full annotation on Species+.
+- **Annotation exemptions** (e.g. finished products with ≤ 10 kg of wood of each listed species per shipment under #15, finished musical instruments, retail-packaged goods) — these remove the product from control, so no document is needed. Always read the full annotation on Species+.
 
 ## 7. Stricter national measures (example: European Union)
 

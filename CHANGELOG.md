@@ -2,6 +2,9 @@
 
 ## 4 December 2026
 
+- Compared the data with the official Appendices PDF valid from 5 March 2026; added `tools/check_appendices.py` to repeat the check.
+- Clarified the #15 limit: 10 kg of wood of each listed species per shipment.
+- Removed an outdated Appendix III remark on *Cedrela angustifolia* (the genus is in Appendix II, Neotropical populations).
 - Re-checked Appendix and annotation of all 696 listed timber tree taxa against the Species+ export of 22 October 2026.
 - Corrected the "listed since" year of *Caryocar costaricense* (2002 to 1975).
 - Updated trade restriction wording for *Pterocarpus erinaceus* and for Madagascar *Dalbergia* and *Diospyros*.

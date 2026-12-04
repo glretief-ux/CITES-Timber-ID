@@ -6,7 +6,7 @@
   "date": "2026-10-22",
   "flora_taxa": 34363
  },
- "listing_basis": "CITES Appendices in force from 5 March 2026 (amendments adopted at CoP20, Samarkand, 24 Nov - 5 Dec 2025), checked against the Species+ export of 2026-10-22.",
+ "listing_basis": "CITES Appendices in force from 5 March 2026 (amendments adopted at CoP20, Samarkand, 24 Nov - 5 Dec 2025), checked against the official Appendices and the Species+ export of 2026-10-22.",
  "changes": [
   "Podocarpus parlatorei transferred from Appendix I to Appendix II with a zero export quota for wild-taken specimens for commercial purposes (in force 5 March 2026).",
   "Paubrasilia echinata (pernambuco) stays in Appendix II with a revised annotation #10 and a zero quota for wild-harvested specimens in commercial trade.",
@@ -61,7 +61,7 @@
    "official": "All parts and derivatives except: a) seeds and pollen; b) seedling or tissue cultures obtained in vitro transported in sterile containers; c) fruits; d) leaves; e) exhausted agarwood powder, including compressed powder in all shapes; and f) finished products packaged and ready for retail trade, this exemption does not apply to wood chips, beads, prayer beads and carvings."
   },
   "#15": {
-   "plain": "All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products up to 10 kg wood of listed species per shipment; (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. from Mexico (covered by #6).",
+   "plain": "All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products with up to 10 kg of wood of each listed species per shipment (weights of different species are not added together); (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. originating in and exported from Mexico (covered by #6).",
    "official": "All parts and derivatives, except: a) Leaves, flowers, pollen, fruits, and seeds; b) Finished products to a maximum weight of wood of the listed species of up to 10 kg per shipment; c) Finished musical instruments, finished musical instrument parts and finished musical instrument accessories; d) Parts and derivatives of Dalbergia cochinchinensis, which are covered by Annotation # 4; and e) Parts and derivatives of Dalbergia spp. originating and exported from Mexico, which are covered by Annotation # 6."
   },
   "#16": {
@@ -176,7 +176,7 @@
   },
   "#15": {
    "cells": "YYYYYYYPNN",
-   "note": "All parts and derivatives. Exempt: finished products up to 10 kg of listed wood per shipment; finished musical instruments, parts and accessories; leaves, flowers, fruits, seeds. Dalbergia cochinchinensis follows #4 and Dalbergia from Mexico follows #6."
+   "note": "All parts and derivatives. Exempt: finished products with up to 10 kg of wood of each listed species per shipment (species weights are not added together); finished musical instruments, parts and accessories; leaves, flowers, fruits, seeds. Dalbergia cochinchinensis follows #4 and Dalbergia from Mexico follows #6."
   },
   "#17": {
    "cells": "YYYYYNNNNN",
@@ -9171,7 +9171,7 @@
     {
      "name": "Cedrela angustifolia (= C. lilloi)",
      "trade": "Cedro",
-     "range": "Andes - App. III #5 (some countries)",
+     "range": "Andes",
      "notes": ""
     },
     {

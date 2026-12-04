@@ -470,7 +470,7 @@ def main():
         "version": VERSION, "checked": CHECKED,
         "checklist": {"source": meta.get("source"), "date": meta.get("date"), "flora_taxa": flora_n},
         "listing_basis": ("CITES Appendices in force from 5 March 2026 (amendments adopted at CoP20, Samarkand, "
-                          "24 Nov - 5 Dec 2025), checked against the Species+ export of %s." % meta.get("date")),
+                          "24 Nov - 5 Dec 2025), checked against the official Appendices and the Species+ export of %s." % meta.get("date")),
         "changes": [
             "Podocarpus parlatorei transferred from Appendix I to Appendix II with a zero export quota for wild-taken specimens for commercial purposes (in force 5 March 2026).",
             "Paubrasilia echinata (pernambuco) stays in Appendix II with a revised annotation #10 and a zero quota for wild-harvested specimens in commercial trade.",

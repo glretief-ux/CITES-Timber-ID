@@ -49,7 +49,7 @@ Each profile prints as a one-page sheet and has its own link to share.
 
 ## Listing basis
 
-CITES Appendices in force from **5 March 2026** (amendments adopted at CoP20, Samarkand, 24 Nov to 5 Dec 2025), checked on 4 December 2026 against the Species+ export of 22 October 2026. What was and was not verified is set out in [Data verification](guides/data-verification.md).
+CITES Appendices in force from **5 March 2026** (amendments adopted at CoP20, Samarkand, 24 Nov to 5 Dec 2025), checked on 4 December 2026 against the official Appendices PDF and the Species+ export of 22 October 2026. What was and was not verified is set out in [Data verification](guides/data-verification.md).
 
 Changes reflected:
 

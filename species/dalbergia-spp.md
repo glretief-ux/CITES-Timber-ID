@@ -3,7 +3,7 @@
 **Family:** Fabaceae  
 **Trade / common names:** Rosewoods, palisanders, blackwoods, hongmu (part)  
 **CITES Appendix:** **II**  
-**Annotation:** #15 — All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products up to 10 kg wood of listed species per shipment; (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. from Mexico (covered by #6).  
+**Annotation:** #15 — All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products with up to 10 kg of wood of each listed species per shipment (weights of different species are not added together); (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. originating in and exported from Mexico (covered by #6).  
 **Population covered:** All species except D. nigra (App. I). D. cochinchinensis = #4; Mexican populations = #6. Madagascar has a zero export quota for its populations (Notification 2025/133).  
 **First listed (approx. year in force):** 2017  
 **Native range:** Pantropical: Central & South America, Africa, Madagascar, South & Southeast Asia (c. 250-300 species).

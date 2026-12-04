@@ -3,7 +3,7 @@
 **Family:** Fabaceae  
 **Trade / common names:** Bubinga, kevazingo (rotary veneer), African rosewood, essingang  
 **CITES Appendix:** **II**  
-**Annotation:** #15 — All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products up to 10 kg wood of listed species per shipment; (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. from Mexico (covered by #6).  
+**Annotation:** #15 — All parts and derivatives except (a) leaves, flowers, pollen, fruits, seeds; (b) finished products with up to 10 kg of wood of each listed species per shipment (weights of different species are not added together); (c) finished musical instruments, parts and accessories; (d) D. cochinchinensis (covered by #4); (e) Dalbergia spp. originating in and exported from Mexico (covered by #6).  
 **Population covered:** All populations of the three species  
 **First listed (approx. year in force):** 2017  
 **Native range:** Central Africa: Cameroon, Gabon, Equatorial Guinea, Rep. Congo, DR Congo.
