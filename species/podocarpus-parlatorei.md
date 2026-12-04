@@ -18,6 +18,9 @@ The annotation above decides which products need a document at all. Details, val
 
 ## End-grain view
 
+![Podocarpus parlatorei end grain](../docs/photos/podocarpus-parlatorei/podocarpus-parlatorei-usda.jpg)  
+*Podocarpus parlatorei* - transverse (end grain), magnification not stated. USDA APHIS CITES Timber Species Manual, Figure E-17, U.S. Government work.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/podocarpus-parlatorei.svg)
 
 ## Key diagnostic summary

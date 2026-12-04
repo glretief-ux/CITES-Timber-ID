@@ -3172,5 +3172,39 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "source_url": "https://doi.org/10.3389/fpls.2024.1368885"
+ },
+ {
+  "taxon": "oreomunnea-pterocarpa",
+  "species": "Oreomunnea pterocarpa",
+  "listed": true,
+  "file": "oreomunnea-pterocarpa/oreomunnea-pterocarpa-usda.jpg",
+  "thumb": "oreomunnea-pterocarpa/oreomunnea-pterocarpa-usda-thumb.jpg",
+  "w": 450,
+  "h": 354,
+  "orig": "USDA:E-13",
+  "surface": "transverse (end grain)",
+  "optics": "magnification not stated. BAP = banded apotracheal parenchyma, V = vessels",
+  "source": "USDA APHIS CITES Timber Species Manual, Figure E-13",
+  "credit": "Photo by Alex Wiedenhoeft, USDA Forest Service, Forest Products Laboratory. USDA APHIS, CITES I-II-III Timber Species Manual (2024), Figure E-13. Cropped",
+  "licence": "U.S. Government work",
+  "licence_url": "https://www.usa.gov/government-works",
+  "source_url": "https://www.aphis.usda.gov/sites/default/files/cites.pdf"
+ },
+ {
+  "taxon": "podocarpus-parlatorei",
+  "species": "Podocarpus parlatorei",
+  "listed": true,
+  "file": "podocarpus-parlatorei/podocarpus-parlatorei-usda.jpg",
+  "thumb": "podocarpus-parlatorei/podocarpus-parlatorei-usda-thumb.jpg",
+  "w": 416,
+  "h": 416,
+  "orig": "USDA:E-17",
+  "surface": "transverse (end grain)",
+  "optics": "magnification not stated",
+  "source": "USDA APHIS CITES Timber Species Manual, Figure E-17",
+  "credit": "Photo by Alex Wiedenhoeft, USDA Forest Service, Forest Products Laboratory. USDA APHIS, CITES I-II-III Timber Species Manual (2024), Figure E-17. Cropped",
+  "licence": "U.S. Government work",
+  "licence_url": "https://www.usa.gov/government-works",
+  "source_url": "https://www.aphis.usda.gov/sites/default/files/cites.pdf"
  }
 ]

@@ -23,12 +23,12 @@ Generated from `tools/species_data.py`. CITES Appendices in force from 5 March 2
 | II | [*Guibourtia demeusei, G. pellegriniana, G. tessmannii*](guibourtia-bubinga.md) | Fabaceae | Bubinga, kevazingo (rotary veneer), African rosewood | #15 | 3 | 5 |
 | II | [*Handroanthus spp., Roseodendron spp., Tabebuia spp.*](ipe-handroanthus-tabebuia-roseodendron.md) | Bignoniaceae | Ipê, ipe, lapacho | #17 | 113 | 9 |
 | II | [*Khaya spp. (African populations)*](khaya-spp.md) | Meliaceae | African mahogany, acajou d'Afrique, khaya | #17 | 8 | 5 |
-| II | [*Oreomunnea pterocarpa*](oreomunnea-pterocarpa.md) | Juglandaceae | Gavilán, caribe | #4 | 1 | 0 |
+| II | [*Oreomunnea pterocarpa*](oreomunnea-pterocarpa.md) | Juglandaceae | Gavilán, caribe | #4 | 1 | 1 |
 | II | [*Osyris lanceolata*](osyris-lanceolata.md) | Santalaceae | East African sandalwood, African sandalwood | #2 | 1 | 0 |
 | II | [*Paubrasilia echinata (syn. Caesalpinia echinata)*](paubrasilia-echinata.md) | Fabaceae | Pernambuco, pau-brasil, Brazilwood | #10 | 1 | 4 |
 | II | [*Pericopsis elata*](pericopsis-elata.md) | Fabaceae | Afrormosia, assamela, kokrodua | #17 | 1 | 5 |
 | II | [*Platymiscium parviflorum (syn. Platymiscium pleiostachyum)*](platymiscium-pleiostachyum.md) | Fabaceae | Cristobal, Macacauba, Trebol | #4 | 1 | 4 |
-| II | [*Podocarpus parlatorei*](podocarpus-parlatorei.md) | Podocarpaceae | Parlatore's podocarp, pino del cerro | none | 1 | 0 |
+| II | [*Podocarpus parlatorei*](podocarpus-parlatorei.md) | Podocarpaceae | Parlatore's podocarp, pino del cerro | none | 1 | 1 |
 | II | [*Prunus africana*](prunus-africana.md) | Rosaceae | African cherry, pygeum, red stinkwood | #4 | 1 | 4 |
 | II | [*Pterocarpus erinaceus*](pterocarpus-erinaceus.md) | Fabaceae | Kosso, African rosewood, vène | #17 | 1 | 2 |
 | II | [*Pterocarpus santalinus*](pterocarpus-santalinus.md) | Fabaceae | Red sanders, red sandalwood, rakta chandana | #7 | 1 | 1 |

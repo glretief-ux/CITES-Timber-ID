@@ -18,6 +18,9 @@ The annotation above decides which products need a document at all. Details, val
 
 ## End-grain view
 
+![Oreomunnea pterocarpa end grain](../docs/photos/oreomunnea-pterocarpa/oreomunnea-pterocarpa-usda.jpg)  
+*Oreomunnea pterocarpa* - transverse (end grain), magnification not stated. BAP = banded apotracheal parenchyma, V = vessels. USDA APHIS CITES Timber Species Manual, Figure E-13, U.S. Government work.
+
 Schematic drawing (not a photograph): ![schematic](../docs/schematics/oreomunnea-pterocarpa.svg)
 
 ## Key diagnostic summary

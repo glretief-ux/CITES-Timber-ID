@@ -2163,7 +2163,23 @@
      "source": "CITESwoodID (Thünen Institute)"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "species": "Podocarpus parlatorei",
+     "listed": true,
+     "file": "podocarpus-parlatorei/podocarpus-parlatorei-usda.jpg",
+     "thumb": "podocarpus-parlatorei/podocarpus-parlatorei-usda-thumb.jpg",
+     "w": 416,
+     "h": 416,
+     "surface": "transverse (end grain)",
+     "optics": "magnification not stated",
+     "source": "USDA APHIS CITES Timber Species Manual, Figure E-17",
+     "credit": "Photo by Alex Wiedenhoeft, USDA Forest Service, Forest Products Laboratory. USDA APHIS, CITES I-II-III Timber Species Manual (2024), Figure E-17. Cropped",
+     "licence": "U.S. Government work",
+     "licence_url": "https://www.usa.gov/government-works",
+     "source_url": "https://www.aphis.usda.gov/sites/default/files/cites.pdf"
+    }
+   ]
   },
   {
    "id": "dalbergia-spp",
@@ -19141,7 +19157,23 @@
     }
    ],
    "photo_links": [],
-   "photos": []
+   "photos": [
+    {
+     "species": "Oreomunnea pterocarpa",
+     "listed": true,
+     "file": "oreomunnea-pterocarpa/oreomunnea-pterocarpa-usda.jpg",
+     "thumb": "oreomunnea-pterocarpa/oreomunnea-pterocarpa-usda-thumb.jpg",
+     "w": 450,
+     "h": 354,
+     "surface": "transverse (end grain)",
+     "optics": "magnification not stated. BAP = banded apotracheal parenchyma, V = vessels",
+     "source": "USDA APHIS CITES Timber Species Manual, Figure E-13",
+     "credit": "Photo by Alex Wiedenhoeft, USDA Forest Service, Forest Products Laboratory. USDA APHIS, CITES I-II-III Timber Species Manual (2024), Figure E-13. Cropped",
+     "licence": "U.S. Government work",
+     "licence_url": "https://www.usa.gov/government-works",
+     "source_url": "https://www.aphis.usda.gov/sites/default/files/cites.pdf"
+    }
+   ]
   },
   {
    "id": "taxus-spp",
@@ -20853,7 +20885,7 @@
  "counts": {
   "entries": 39,
   "species": 696,
-  "photos": 146,
-  "entries_with_photos": 31
+  "photos": 148,
+  "entries_with_photos": 33
  }
 }
