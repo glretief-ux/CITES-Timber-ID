@@ -47,6 +47,10 @@
 
 Each profile prints as a one-page sheet and has its own link to share.
 
+## Training course
+
+An interactive, bilingual (English and French) course for officers, built on this data and these photographs: [open the course](https://glretief-ux.github.io/CITES-Timber-ID/docs/course/). 16 lessons, 3 scenarios, a 24-question final assessment (pass mark 17) and a certificate. English only: `docs/course/en/`; French only: `docs/course/fr/`. Add `?t=trainer@example.org` to a link to copy results to a trainer.
+
 ## Listing basis
 
 CITES Appendices in force from **5 March 2026** (amendments adopted at CoP20, Samarkand, 24 Nov to 5 Dec 2025), checked on 4 December 2026 against the official Appendices PDF and the Species+ export of 22 October 2026. What was and was not verified is set out in [Data verification](guides/data-verification.md).
