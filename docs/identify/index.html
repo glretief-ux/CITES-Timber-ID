@@ -11,35 +11,37 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Timber ID">
+<script src="../assets/boot.js"></script>
 <link rel="stylesheet" href="../assets/app.css">
 <style>
 #idw{max-width:760px}
-#idw .status{padding:10px 14px;border-radius:6px;margin-bottom:12px;font-size:14px;background:#fff;border:1px solid var(--line);color:var(--ink)}
-#idw .status.ok{background:#e9f3ee;border-color:#a9d9bd}
+#idw .status{padding:10px 14px;border-radius:6px;margin-bottom:12px;font-size:16px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+#idw .status.ok{background:var(--okb);border-color:#a9d9bd}
 #idw .status.warn,#idw .card.warn{background:var(--a2b);border:1px solid #ecc88f}
-#idw label.pick{display:block;border:2px dashed #9fb3ac;border-radius:6px;padding:22px 14px;text-align:center;cursor:pointer;background:#fff;margin-bottom:10px}
-#idw label.pick strong{color:var(--brand);font:600 18px var(--head)}
+#idw label.pick{display:block;border:2px dashed #9fb3ac;border-radius:6px;padding:22px 14px;text-align:center;cursor:pointer;background:var(--card);margin-bottom:10px}
+#idw label.pick strong{color:var(--brand-t);font:600 21px var(--head)}
 #idw input[type=file]{display:none}
 #thumbs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 #thumbs img{width:72px;height:72px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
-#idw button{font:600 16px var(--head);border:0;border-radius:6px;padding:13px 18px;background:var(--brand);color:#fff;width:100%;cursor:pointer}
+#idw button{font:600 19px var(--head);border:0;border-radius:10px;padding:15px 18px;background:linear-gradient(#17796a,var(--brand));color:#fff;width:100%;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 0 var(--edge-d),var(--cast)}
+#idw button:active:not(:disabled){transform:translateY(4px);box-shadow:none}
 #idw button:disabled{opacity:.4;cursor:default}
-#idw button.secondary{background:#fff;color:var(--brand);border:1px solid var(--brand);margin-top:4px}
-#idw details{margin:10px 0;color:var(--mute);font-size:14px}
-#idw details summary{cursor:pointer;color:var(--brand);font-weight:600}
+#idw button.secondary{background:var(--card);color:var(--brand-t);box-shadow:inset 0 0 0 1px #d2ddd9,0 4px 0 #a3b6af,var(--cast);margin-top:10px}
+#idw details{margin:10px 0;color:var(--mute);font-size:16px}
+#idw details summary{cursor:pointer;color:var(--brand-t);font-weight:600}
 #idw details input{font:inherit;width:110px;padding:6px 8px;border:1px solid var(--line);border-radius:6px}
 #idw .card{margin-bottom:12px}
 #idw .card h2{font-size:18px;margin-bottom:10px}
 #idw .verdict .vlabel{font:600 22px var(--head)}
-#idw .verdict .vnums{color:var(--mute);font-size:14px;margin-top:4px}
+#idw .verdict .vnums{color:var(--mute);font-size:16px;margin-top:4px}
 #idw .verdict.listed{background:var(--a1b);border-color:var(--a1)}#idw .verdict.listed .vlabel{color:var(--a1)}
-#idw .verdict.notlisted{background:#e9f3ee;border-color:var(--no)}#idw .verdict.notlisted .vlabel{color:var(--no)}
+#idw .verdict.notlisted{background:var(--okb);border-color:var(--no)}#idw .verdict.notlisted .vlabel{color:var(--no)}
 #idw .verdict.inconclusive{background:var(--a2b);border-color:var(--a2)}#idw .verdict.inconclusive .vlabel{color:var(--a2)}
 #idw .row{margin:11px 0}#idw .rowhead{display:flex;justify-content:space-between;gap:8px}
 #idw .name{font-style:italic;font-weight:600}
-#idw .track{height:8px;background:#e3e8e5;border-radius:99px;overflow:hidden;margin-top:4px}#idw .fill{height:100%;background:var(--brand)}
-#idw .sub,#idw .fine{color:var(--mute);font-size:13px;margin-top:3px}
-#progress{color:var(--mute);font-size:14px;min-height:1.2em;margin:8px 0}
+#idw .track{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:4px}#idw .fill{height:100%;background:var(--brand)}
+#idw .sub,#idw .fine{color:var(--mute);font-size:15px;margin-top:3px}
+#progress{color:var(--mute);font-size:16px;min-height:1.2em;margin:8px 0}
 </style>
 </head>
 <body data-page="identify">
@@ -48,7 +50,7 @@
   <p>An experiment in recognising African timbers from a digital-microscope photo of the end grain. The model installed is a demonstration trained on four specimens. Its answers are not results.</p>
 </div></section>
 <main id="main" class="wrap"><div id="idw">
-  <div class="alert red"><b>Do not use for casework.</b> This page shows how photo identification will work once a model has been trained and tested on verified specimens. For a real consignment use the <a href="../key.html">10x key</a> and the <a href="../index.html">species profiles</a>. Photos are analysed in your browser and are not uploaded.</div>
+  <div class="alert red"><b>Do not use for casework.</b> This page shows how photo identification will work once a model has been trained and tested on verified specimens. For a real consignment use <a href="../key.html">Identify</a> and the <a href="../index.html">species profiles</a>. Photos are analysed in your browser and are not uploaded.</div>
   <div id="status" class="status">Loading model...</div>
   <label class="pick" for="file"><strong>Choose photos</strong><br><span class="fine">One or several clean snapshots of the same sample from a digital microscope, not screenshots.</span></label>
   <input id="file" type="file" accept="image/*" multiple>
@@ -64,6 +66,7 @@
   <p class="small muted" id="modelinfo"></p>
   <p class="small muted">Scope: CITES-listed African timbers and common unlisted look-alikes. Training pipeline and imaging protocol: <a href="https://github.com/glretief-ux/CITES-Timber-ID/tree/main/wood-id">wood-id folder in the repository</a>.</p>
 </div></main>
+<script src="../assets/i18n.js" data-base="../"></script>
 <script src="../assets/common.js" data-base="../"></script>
 <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
 <script src="core.js"></script>

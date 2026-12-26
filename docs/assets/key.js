@@ -46,7 +46,7 @@
       jump.className = "btn kjump" + (ks.length ? " on" : ""); jump.textContent = "Show " + rows.length + " candidate" + (rows.length === 1 ? "" : "s") + " \u2193";
       $("#kout").innerHTML = rows.map(r => '<a class="tcard" href="index.html#t/' + r.t.id + '">' + thumb(r.t) + '<span><b class="sci">' + esc(r.t.scientific_name.split("(")[0]) + "</b>" +
         '<span class="cn">' + esc(r.t.common_names.slice(0, 3).join(", ")) + "</span>" + chip(r.t.appendix) + (ks.length ? ' <span class="chip ' + (r.miss.length ? "nl" : "ann") + '">' + (r.miss.length ? "Differs: " + esc(r.miss[0].toLowerCase()) : "Fits all " + ks.length) + "</span>" : "") +
-        '<span class="cn" style="margin-top:6px;color:var(--ink)">' + esc(r.t.key_diagnostic.length > 190 ? r.t.key_diagnostic.slice(0, 187) + "..." : r.t.key_diagnostic) + "</span></span></a>").join("") ||
+        '<span class="cn clamp" style="margin-top:6px;color:var(--ink)">' + esc(r.t.key_diagnostic) + "</span></span></a>").join("") ||
         '<div class="card">No listed timber fits that combination. Untick the feature you are least sure of. The wood may also be an unlisted species.</div>';
     }
     $("#kf").addEventListener("change", render);

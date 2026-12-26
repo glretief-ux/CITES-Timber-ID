@@ -1,0 +1,228 @@
+// Sentences with a changing part. Longer patterns win.
+{a} and ¤ more || {a} et ¤ de plus || {a} y ¤ más
+{a}... || {a}... || {a}...
+End grain of {a} || Bois de bout de {a} || Testa de {a}
+Reference end grain of {a} || Bois de bout de référence : {a} || Testa de referencia: {a}
+Drawing of the end grain of {a} || Dessin du bois de bout de {a} || Dibujo de la testa de {a}
+{a} | CITES Timber ID || {a} | CITES Timber ID || {a} | CITES Timber ID
+is covered by this entry: Appendix {a}, {b}. Native to {c}. || est couvert par cette fiche : Annexe {a}, {b}. Présent naturellement : {c}. || está cubierta por esta ficha: Apéndice {a}, {b}. Nativa de: {c}.
+is covered by this entry: Appendix {a}, {b}. || est couvert par cette fiche : Annexe {a}, {b}. || está cubierta por esta ficha: Apéndice {a}, {b}.
+is covered by this entry: Appendix {a}, no annotation. {b}. Native to {c}. || est couvert par cette fiche : Annexe {a}, sans annotation. {b}. Présent naturellement : {c}. || está cubierta por esta ficha: Apéndice {a}, sin anotación. {b}. Nativa de: {c}.
+is covered by this entry: Appendix {a}, annotation #{d}. {b}. Native to {c}. || est couvert par cette fiche : Annexe {a}, annotation #{d}. {b}. Présent naturellement : {c}. || está cubierta por esta ficha: Apéndice {a}, anotación #{d}. {b}. Nativa de: {c}.
+¤ old scientific names (synonyms) || ¤ anciens noms scientifiques (synonymes) || ¤ nombres científicos antiguos (sinónimos)
+Photo ¤ of ¤ || Photo ¤ sur ¤ || Foto ¤ de ¤
+Every listed species under this entry (¤) || Toutes les espèces inscrites sous cette fiche (¤) || Todas las especies incluidas en esta ficha (¤)
+, {a} ({b}). No annotation: {c} || , {a} ({b}). Sans annotation : {c} || , {a} ({b}). Sin anotación: {c}
+, {a} ({b}). Annotation {d}: {c} || , {a} ({b}). Annotation {d} : {c} || , {a} ({b}). Anotación {d}: {c}
+Annotation {a}: || Annotation {a} : || Anotación {a}:
+Annotation {a} || Annotation {a} || Anotación {a}
+annotation {a} || annotation {a} || anotación {a}
+¤ listed taxa || ¤ taxons inscrits || ¤ taxones incluidos
+¤ listed taxon || ¤ taxon inscrit || ¤ taxón incluido
+trade name, {a} || nom commercial, {a} || nombre comercial, {a}
+common name, {a} || nom commun, {a} || nombre común, {a}
+old name of {a} || ancien nom de {a} || nombre antiguo de {a}
+Question ¤ of ¤ || Question ¤ sur ¤ || Pregunta ¤ de ¤
+. Resized from the original. ¤ / ¤ || . Taille réduite par rapport à l'original. ¤ / ¤ || . Tamaño reducido respecto al original. ¤ / ¤
+Tap a photo to enlarge and zoom. Photos show the transverse (end-grain) surface. {a}. || Touchez une photo pour l'agrandir. Les photos montrent la section transversale (bois de bout). {a}. || Toque una foto para ampliarla. Las fotos muestran la sección transversal (testa). {a}.
+Show all ¤ names with native distribution || Afficher les ¤ noms avec la répartition naturelle || Mostrar los ¤ nombres con su distribución natural
+, App. {a}, {b} || , Ann. {a}, {b} || , Ap. {a}, {b}
+¤ shown || ¤ affichés || ¤ mostrados
+Appendix {a} || Annexe {a} || Apéndice {a}
+Appendix {a}: || Annexe {a} : || Apéndice {a}:
+Appendix {a}, no timber profile || Annexe {a}, sans fiche bois || Apéndice {a}, sin ficha de madera
+Appendix {a}, no timber profile, {b} || Annexe {a}, sans fiche bois, {b} || Apéndice {a}, sin ficha de madera, {b}
+, Appendix {a} || , Annexe {a} || , Apéndice {a}
+~¤-¤ kg/m3 || ~¤-¤ kg/m3 || ~¤-¤ kg/m3
+~¤ kg/m3 || ~¤ kg/m3 || ~¤ kg/m3
+~¤-¤ kg/m3 ({a}) || ~¤-¤ kg/m3 ({a}) || ~¤-¤ kg/m3 ({a})
+~¤ kg/m3 ({a}) || ~¤ kg/m3 ({a}) || ~¤ kg/m3 ({a})
+English || Anglais || Inglés
+English: || Anglais : || Inglés:
+Spanish || Espagnol || Español
+Spanish: || Espagnol : || Español:
+French || Français || Francés
+French: || Français : || Francés:
+is covered by this entry: Appendix {a}, {b}. || est couvert par cette fiche : Annexe {a}, {b}. || está cubierta por esta ficha: Apéndice {a}, {b}.
+Native to || Présent naturellement : || Nativa de:
+no annotation || sans annotation || sin anotación
+of ¤ entries. || des ¤ fiches. || de las ¤ fichas.
+¤ in Appendix {a} || ¤ à l'Annexe {a} || ¤ en el Apéndice {a}
+¤ CITES-listed timber taxa occur naturally here || ¤ taxons de bois inscrits à la CITES sont présents naturellement ici || ¤ taxones de madera incluidos en la CITES son nativos de aquí
+¤ CITES-listed plants occur naturally here || ¤ plantes inscrites à la CITES sont présentes naturellement ici || ¤ plantas incluidas en la CITES son nativas de aquí
+¤ CITES-listed animals occur naturally here || ¤ animaux inscrits à la CITES sont présents naturellement ici || ¤ animales incluidos en la CITES son nativos de aquí
+Species+ export of ¤-¤-¤. || Export Species+ du ¤-¤-¤. || Exportación de Species+ del ¤-¤-¤.
+Resized from the original. || Taille réduite par rapport à l'original. || Tamaño reducido respecto al original.
+Tap a photo to enlarge and zoom. Photos show the transverse (end-grain) surface. || Touchez une photo pour l'agrandir. Les photos montrent la section transversale (bois de bout). || Toque una foto para ampliarla. Las fotos muestran la sección transversal (testa).
+Every part and derivative is controlled, including finished products. || Toutes les parties et tous les produits sont contrôlés, y compris les produits finis. || Todas las partes y derivados están controlados, incluidos los productos acabados.
+not normally traded as timber, no end-grain profile. || normalement pas commercialisé comme bois, sans fiche de bois de bout. || normalmente no se comercia como madera, sin ficha de testa.
+Trees || Arbres || Árboles
+Palms || Palmiers || Palmeras
+Spiny-forest trees (Didiereaceae) || Arbres du fourré épineux (Didiereaceae) || Árboles del bosque espinoso (Didiereaceae)
+Other tree-like plants || Autres plantes arborescentes || Otras plantas arborescentes
+Trees (¤) || Arbres (¤) || Árboles (¤)
+Palms (¤) || Palmiers (¤) || Palmeras (¤)
+Spiny-forest trees (Didiereaceae) (¤) || Arbres du fourré épineux (Didiereaceae) (¤) || Árboles del bosque espinoso (Didiereaceae) (¤)
+Other tree-like plants (¤) || Autres plantes arborescentes (¤) || Otras plantas arborescentes (¤)
+tree ferns (Cyatheaceae) || fougères arborescentes (Cyatheaceae) || helechos arborescentes (Cyatheaceae)
+succulent Euphorbia || Euphorbia succulentes || Euphorbia suculentas
+{a} (¤) || {a} (¤) || {a} (¤)
+{a} ({b}) || {a} ({b}) || {a} ({b})
+{a} ... || {a} ... || {a} ...
+No timber listing found for "{a}" || Aucune inscription de bois trouvée pour « {a} » || No se encontró ninguna madera incluida para «{a}»
+No CITES-listed plant found for "{a}" || Aucune plante inscrite à la CITES trouvée pour « {a} » || No se encontró ninguna planta incluida en la CITES para «{a}»
+No CITES-listed animal found for "{a}" || Aucun animal inscrit à la CITES trouvé pour « {a} » || No se encontró ningún animal incluido en la CITES para «{a}»
+Taxa called "{a}" || Taxons appelés « {a} » || Taxones llamados «{a}»
+Names containing "{a}" || Noms contenant « {a} » || Nombres que contienen «{a}»
+Search for "{a}" || Chercher « {a} » || Buscar «{a}»
+Family {a} || Famille {a} || Familia {a}
+Order {a} || Ordre {a} || Orden {a}
+Class {a} || Classe {a} || Clase {a}
+Listed by {a} || Inscrit par {a} || Incluido por {a}
+{a}: what to check || {a} : que vérifier || {a}: qué comprobar
+genus, ¤ taxa || genre, ¤ taxons || género, ¤ taxones
+family, ¤ taxa || famille, ¤ taxons || familia, ¤ taxones
+order, ¤ taxa || ordre, ¤ taxons || orden, ¤ taxones
+class, ¤ taxa || classe, ¤ taxons || clase, ¤ taxones
+species || espèce || especie
+subspecies || sous-espèce || subespecie
+variety || variété || variedad
+. Trade names are not reliable: several woods share one name. || . Les noms commerciaux ne sont pas fiables : plusieurs bois portent le même nom. || . Los nombres comerciales no son fiables: varias maderas comparten el mismo.
+is a trade or common name used for this timber || est un nom commercial ou commun utilisé pour ce bois || es un nombre comercial o común usado para esta madera
+is a trade or common name used for this timber. Trade names are not reliable: several woods share one name. || est un nom commercial ou commun utilisé pour ce bois. Les noms commerciaux ne sont pas fiables : plusieurs bois portent le même nom. || es un nombre comercial o común usado para esta madera. Los nombres comerciales no son fiables: varias maderas comparten el mismo.
+is an old name. The accepted name is || est un ancien nom. Le nom accepté est || es un nombre antiguo. El nombre aceptado es
+Loading... || Chargement... || Cargando...
+Loading the full CITES plant checklist... || Chargement de la liste CITES complète des plantes... || Cargando la lista CITES completa de plantas...
+Loading the full CITES animal checklist... || Chargement de la liste CITES complète des animaux... || Cargando la lista CITES completa de animales...
+No entry matches these filters. || Aucune fiche ne correspond à ces filtres. || Ninguna ficha coincide con estos filtros.
+Link copied || Lien copié || Enlace copiado
+★ Saved || ★ Enregistré || ★ Guardado
+¤ of ¤ entries || ¤ fiches sur ¤ || ¤ de ¤ fichas
+¤ photo || ¤ photo || ¤ foto
+¤ photos || ¤ photos || ¤ fotos
+Adding ¤ photo... || Ajout de ¤ photo... || Añadiendo ¤ foto...
+Adding ¤ photos... || Ajout de ¤ photos... || Añadiendo ¤ fotos...
+Opening photo... || Ouverture de la photo... || Abriendo la foto...
+Photographs (¤) || Photographies (¤) || Fotografías (¤)
+Made with CITES Timber ID on {a} || Créé avec CITES Timber ID le {a} || Creado con CITES Timber ID el {a}
+Reference: {a} || Référence : {a} || Referencia: {a}
+Compared with reference for {a} || Comparé à la référence de {a} || Comparada con la referencia de {a}
+{a} (¤ pages, ¤ KB) || {a} (¤ pages, ¤ Ko) || {a} (¤ páginas, ¤ KB)
+{a} (¤ page, ¤ KB) || {a} (¤ page, ¤ Ko) || {a} (¤ página, ¤ KB)
+Save or share PDF || Enregistrer ou partager le PDF || Guardar o compartir PDF
+Sharing did not work on this device. Use Download PDF. || Le partage n'a pas fonctionné sur cet appareil. Utilisez Télécharger le PDF. || No se pudo compartir en este dispositivo. Use Descargar PDF.
+Remove this photo from the record? || Retirer cette photo du dossier ? || ¿Quitar esta foto del registro?
+Delete this record and its photos from this device? This cannot be undone. || Supprimer ce dossier et ses photos de cet appareil ? Cette action est définitive. || ¿Eliminar este registro y sus fotos de este dispositivo? No se puede deshacer.
+Delete all ¤ records and their photos from this device? This cannot be undone. || Supprimer les ¤ dossiers et leurs photos de cet appareil ? Cette action est définitive. || ¿Eliminar los ¤ registros y sus fotos de este dispositivo? No se puede deshacer.
+A photo from Photo compare is waiting. || Une photo venant de Comparer est en attente. || Hay una foto de Comparar en espera.
+Open a record below to add it, or start a new record. || Ouvrez un dossier ci-dessous pour l'ajouter, ou créez-en un. || Abra un registro de abajo para añadirla, o inicie uno nuevo.
+Discard photo || Abandonner la photo || Descartar foto
+No reference number || Sans numéro de référence || Sin número de referencia
+Could not save. The device may be out of space. Create the PDF now. || Échec de l'enregistrement. L'appareil manque peut-être d'espace. Créez le PDF maintenant. || No se pudo guardar. Quizá no quede espacio. Cree el PDF ahora.
+Not saved: create the PDF before you leave this page. || Non enregistré : créez le PDF avant de quitter cette page. || No guardado: cree el PDF antes de salir de esta página.
+This browser will not store records (private browsing?). Create the PDF before you leave this page. || Ce navigateur ne conserve pas les dossiers (navigation privée ?). Créez le PDF avant de quitter cette page. || Este navegador no guarda registros (¿navegación privada?). Cree el PDF antes de salir de esta página.
+This entry carries more than one annotation. Choose the exact species. || Cette fiche porte plusieurs annotations. Choisissez l'espèce exacte. || Esta ficha tiene más de una anotación. Elija la especie exacta.
+Depends on the conditions || Selon les conditions || Depende de las condiciones
+Annotation note || Note d'annotation || Nota de la anotación
+Listing || Inscription || Inclusión
+Date || Date || Fecha
+Choose... || Choisir... || Elegir...
+Offline copy || Copie hors ligne || Copia sin conexión
+Back || Retour || Atrás
+In Safari, tap || Dans Safari, touchez || En Safari, toque
+Share || Partager || Compartir
+(the square with an arrow), then || (le carré avec une flèche), puis || (el cuadrado con una flecha), luego
+Add to Home Screen || Sur l'écran d'accueil || Añadir a pantalla de inicio
+, then || , puis || , luego
+Add || Ajouter || Añadir
+. Open || . Ouvrez || . Abra
+from the new icon and save the offline copy there. || depuis la nouvelle icône et enregistrez-y la copie hors ligne. || desde el icono nuevo y guarde ahí la copia sin conexión.
+Offline copy complete: ¤ files saved. || Copie hors ligne complète : ¤ fichiers enregistrés. || Copia sin conexión completa: ¤ archivos guardados.
+¤ of ¤ files saved. || ¤ fichiers sur ¤ enregistrés. || ¤ de ¤ archivos guardados.
+Check for new files || Vérifier les nouveaux fichiers || Buscar archivos nuevos
+Finish offline copy || Terminer la copie hors ligne || Terminar la copia
+Saving ¤ of ¤... || Enregistrement ¤ sur ¤... || Guardando ¤ de ¤...
+Done. ¤ files saved: the app now works without a connection. || Terminé. ¤ fichiers enregistrés : l'appli fonctionne maintenant sans connexion. || Listo. ¤ archivos guardados: la app ya funciona sin conexión.
+¤ files could not be saved. Check the connection and free space, then try again. || ¤ fichiers n'ont pas pu être enregistrés. Vérifiez la connexion et l'espace libre, puis réessayez. || No se pudieron guardar ¤ archivos. Compruebe la conexión y el espacio libre, e inténtelo de nuevo.
+Could not save. Check the connection and try again. || Échec de l'enregistrement. Vérifiez la connexion et réessayez. || No se pudo guardar. Compruebe la conexión e inténtelo de nuevo.
+Connect once to prepare the offline copy. || Connectez-vous une fois pour préparer la copie hors ligne. || Conéctese una vez para preparar la copia sin conexión.
+Listening. Say one wood name. || J'écoute. Dites un nom de bois. || Escuchando. Diga un nombre de madera.
+Stop listening || Arrêter l'écoute || Dejar de escuchar
+I did not hear anything. Tap the microphone and try again. || Je n'ai rien entendu. Touchez le micro et réessayez. || No he oído nada. Toque el micrófono e inténtelo de nuevo.
+Voice search needs a connection on this device. Type the name instead. || La recherche vocale exige une connexion sur cet appareil. Tapez plutôt le nom. || La búsqueda por voz necesita conexión en este dispositivo. Escriba el nombre.
+The microphone is blocked here. Allow it for this app in the device settings. You can also tap the search box and use the microphone key on the keyboard. || Le micro est bloqué ici. Autorisez-le pour cette appli dans les réglages de l'appareil. Vous pouvez aussi toucher la zone de recherche et utiliser la touche micro du clavier. || El micrófono está bloqueado aquí. Permítalo para esta app en los ajustes del dispositivo. También puede tocar el buscador y usar la tecla de micrófono del teclado.
+Voice search does not work here. You can also tap the search box and use the microphone key on the keyboard. || La recherche vocale ne fonctionne pas ici. Vous pouvez aussi toucher la zone de recherche et utiliser la touche micro du clavier. || La búsqueda por voz no funciona aquí. También puede tocar el buscador y usar la tecla de micrófono del teclado.
+Listening... speak now. || J'écoute... parlez maintenant. || Escuchando... hable ahora.
+Reading answers aloud || Lecture à voix haute activée || Leyendo en voz alta
+Voice input is not supported in this browser. You can still type. || La saisie vocale n'est pas prise en charge par ce navigateur. Vous pouvez toujours taper. || Este navegador no admite entrada de voz. Puede escribir.
+The microphone is blocked. Allow it for this site in your browser settings, or type your question. || Le micro est bloqué. Autorisez-le pour ce site dans les réglages du navigateur, ou tapez votre question. || El micrófono está bloqueado. Permítalo para este sitio en los ajustes del navegador o escriba su pregunta.
+Voice input did not work. You can type instead. || La saisie vocale n'a pas fonctionné. Vous pouvez taper. || La entrada de voz no funcionó. Puede escribir.
+Knock knock... || Toc toc... || Toc, toc...
+Zzz... || Zzz... || Zzz...
+Yay! || Youpi ! || ¡Yupi!
+Writing my report... || J'écris mon rapport... || Escribiendo mi informe...
+Nobody needs me... || Personne n'a besoin de moi... || Nadie me necesita...
+Wheee! || Youhou ! || ¡Yujuu!
+Hi! Ask me anything. || Bonjour ! Demandez-moi. || ¡Hola! Pregúnteme.
+Your score || Votre score || Su puntuación
+No listed timber taxa are recorded as native to this country. Wood declared as originating here from a listed species deserves a closer look: it may be a re-export, plantation-grown, or mis-declared. || Aucun taxon de bois inscrit n'est signalé comme présent naturellement dans ce pays. Un bois d'une espèce inscrite déclaré originaire d'ici mérite un examen : il peut s'agir d'une réexportation, d'une plantation ou d'une fausse déclaration. || No consta ningún taxón de madera incluido como nativo de este país. Una madera de especie incluida declarada como originaria de aquí merece un examen: puede ser reexportación, de plantación o una declaración falsa.
+none || aucune || ninguna
+aliform || aliforme || aliforme
+confluent || confluent || confluente
+banded || en bandes || en bandas
+marginal || marginal || marginal
+vasicentric || vasicentrique || vasicéntrico
+scanty || rare || escaso
+reticulate || réticulé || reticulado
+walnut || noyer || nogal
+timber profile || fiche bois || ficha de madera
+Annotation || Annotation || Anotación
+annotation || annotation || anotación
+All || Tous || Todos
+HS ¤.¤ || SH ¤.¤ || SA ¤.¤
+HS ¤ || SH ¤ || SA ¤
+HS ¤, ¤ || SH ¤, ¤ || SA ¤, ¤
+HS ¤, ¤, ¤ || SH ¤, ¤, ¤ || SA ¤, ¤, ¤
+HS ¤, ¤ and others || SH ¤, ¤ et autres || SA ¤, ¤ y otros
+transverse (end grain) || section transversale (bois de bout) || sección transversal (testa)
+transverse (cross-section) || section transversale || sección transversal
+(look-alike, not CITES-listed) || (sosie, non inscrit à la CITES) || (madera parecida, no incluida en la CITES)
+all parts || toutes parties || todas las partes
+none (all parts) || aucune (toutes parties) || ninguna (todas las partes)
+CITES Appendices in force from ¤ March ¤ || Annexes CITES en vigueur depuis le ¤ mars ¤ || Apéndices CITES en vigor desde el ¤ de marzo de ¤
+Populations of the Neotropics || Populations des Néotropiques || Poblaciones del Neotrópico
+Populations of the Neotropics.Listing adopted at CoP18 in August 2019 with entry into effect delayed by 12 months || Populations des Néotropiques. Inscription adoptée à la CoP18 en août 2019, entrée en vigueur différée de 12 mois || Poblaciones del Neotrópico. Inclusión adoptada en la CoP18 en agosto de 2019, con entrada en vigor aplazada 12 meses
+African populations || Populations d'Afrique || Poblaciones de África
+Populations of Madagascar || Populations de Madagascar || Poblaciones de Madagascar
+Except for the species listed in Appendix I || Sauf les espèces inscrites à l'Annexe I || Salvo las especies incluidas en el Apéndice I
+Zero export quota for wild-taken specimens for commercial purposes || Quota d'exportation zéro pour les spécimens prélevés dans la nature à des fins commerciales || Cupo de exportación cero para especímenes silvestres con fines comerciales
+Drag the lens. Photo: || Faites glisser la loupe. Photo : || Arrastre la lupa. Foto:
+Enlarged, not to 10x scale. || Agrandie, pas à l'échelle 10x. || Ampliada, no a escala 10x.
+Differs: {a} || Diffère : {a} || Difiere: {a}
+Country || Pays || País
+Reset || Réinitialiser || Restablecer
+Bosnia || Bosnie || Bosnia
+(look-alike, not CITES-listed). || (sosie, non inscrit à la CITES). || (madera parecida, no incluida en la CITES).
+// Official notes on timber species (translations for convenience)
+Populations of the Neotropics.Listing adopted at CoP¤ in August ¤ with entry into effect delayed by ¤ months.Originally listed as Cedrela lilloi, which was lumped into Cedrela angustifolia in ¤, following taxonomic changes adopted at CoP¤ || Populations des Néotropiques. Inscription adoptée à la CoP¤ en août ¤, entrée en vigueur différée de ¤ mois. Inscrit à l'origine sous Cedrela lilloi, réuni à Cedrela angustifolia en ¤ après les changements taxonomiques adoptés à la CoP¤ || Poblaciones del Neotrópico. Inclusión adoptada en la CoP¤ en agosto de ¤, con entrada en vigor aplazada ¤ meses. Incluida originalmente como Cedrela lilloi, unida a Cedrela angustifolia en ¤ tras los cambios taxonómicos adoptados en la CoP¤
+Listing adopted at CoP¤ in November ¤ with entry into effect delayed by ¤ months || Inscription adoptée à la CoP¤ en novembre ¤, entrée en vigueur différée de ¤ mois || Inclusión adoptada en la CoP¤ en noviembre de ¤, con entrada en vigor aplazada ¤ meses
+Included in Diospyros spp || Inclus dans Diospyros spp || Incluida en Diospyros spp
+Populations of Madagascar.Originally listed as Diospyros ferrea, from which Diospyros madagascariensis was split in ¤, following taxonomic changes adopted at CoP¤ || Populations de Madagascar. Inscrit à l'origine sous Diospyros ferrea, dont Diospyros madagascariensis a été séparé en ¤ après les changements taxonomiques adoptés à la CoP¤ || Poblaciones de Madagascar. Incluida originalmente como Diospyros ferrea, de la que se separó Diospyros madagascariensis en ¤ tras los cambios taxonómicos adoptados en la CoP¤
+Populations of Madagascar.Originally listed as Diospyros sphaerosepala and Diospyros mangabensis, which were lumped into Diospyros sphaerosepala in ¤, following taxonomic changes adopted at CoP¤ || Populations de Madagascar. Inscrit à l'origine sous Diospyros sphaerosepala et Diospyros mangabensis, réunis sous Diospyros sphaerosepala en ¤ après les changements taxonomiques adoptés à la CoP¤ || Poblaciones de Madagascar. Incluida originalmente como Diospyros sphaerosepala y Diospyros mangabensis, unidas en Diospyros sphaerosepala en ¤ tras los cambios taxonómicos adoptados en la CoP¤
+Populations of Burundi, Ethiopia, Kenya, Rwanda, Uganda and the United Republic of Tanzania || Populations du Burundi, d'Éthiopie, du Kenya, du Rwanda, d'Ouganda et de la République-Unie de Tanzanie || Poblaciones de Burundi, Etiopía, Kenia, Ruanda, Uganda y la República Unida de Tanzania
+Includes infraspecific taxa of this species || Comprend les taxons infraspécifiques de cette espèce || Incluye los taxones infraespecíficos de esta especie
+Includes infraspecific taxa of this species. Artificially propagated hybrids and cultivars of Taxus cuspidata, live, in pots or other small containers, each consignment being accompanied by a label or document stating the name of the taxon or taxa and the text "artificially propagated", are not subject to the provisions of the Convention || Comprend les taxons infraspécifiques de cette espèce. Les hybrides et cultivars de Taxus cuspidata reproduits artificiellement, vivants, en pots ou autres petits conteneurs, chaque envoi étant accompagné d'une étiquette ou d'un document indiquant le nom du ou des taxons et la mention « artificially propagated », ne sont pas soumis aux dispositions de la Convention || Incluye los taxones infraespecíficos de esta especie. Los híbridos y cultivares de Taxus cuspidata reproducidos artificialmente, vivos, en macetas u otros contenedores pequeños, si cada envío va acompañado de una etiqueta o documento con el nombre del taxón o taxones y el texto «artificially propagated», no están sujetos a las disposiciones de la Convención
+Transformed wood || Bois transformé || Madera transformada
+Zoom in || Agrandir || Ampliar
+Zoom out || Réduire || Reducir
+Languages || Langues || Idiomas
+French and Spanish are working translations of the English text and have not been reviewed by a native-speaking CITES specialist. If wording matters, use the official CITES texts in English, French or Spanish. Official notes on animals and on plants outside the timber profiles are shown in English. || Les versions française et espagnole sont des traductions de travail du texte anglais et n'ont pas été relues par un spécialiste CITES de langue maternelle. Si la formulation compte, utilisez les textes officiels de la CITES en anglais, français ou espagnol. Les notes officielles sur les animaux et sur les plantes hors fiches bois sont affichées en anglais. || Las versiones en francés y español son traducciones de trabajo del texto inglés y no han sido revisadas por un especialista CITES nativo. Si importa la redacción, use los textos oficiales de la CITES en inglés, francés o español. Las notas oficiales sobre animales y sobre plantas sin ficha de madera se muestran en inglés.
+All populations || Toutes les populations || Todas las poblaciones
+Commercial trade || Commerce || Comercio con fines comerciales
+Artificially propagated || Reproduit artificiellement || Reproducido artificialmente
+CITES documents? || Documents CITES ? || ¿Documentos CITES?
+Finished products || Produits finis || Productos acabados
+Finished musical instruments || Instruments de musique finis || Instrumentos musicales acabados
+Annotation matrix || Tableau des annotations || Tabla de anotaciones
+Print list || Imprimer la liste || Imprimir lista
+Fits all ¤ || Critères remplis : ¤ || Rasgos cumplidos: ¤

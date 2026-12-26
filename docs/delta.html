@@ -10,6 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Timber ID">
+<script src="assets/boot.js"></script>
 <link rel="stylesheet" href="assets/app.css">
 <title>DELTA keys | CITES Timber ID</title>
 </head>
@@ -18,9 +19,9 @@
   <h1>DELTA keys for CITES timbers</h1>
   <p>Direct links to the CITESwoodID descriptions on DELTA-Intkey: each page has the 10x end-grain photograph, the full description and the features used in the identification key.</p>
   <div class="actions" style="margin-top:14px">
-    <a class="btn" id="bkey" style="background:#fff;color:var(--brand-d);border-color:#fff" target="_blank" rel="noopener" href="https://www.delta-intkey.com/citeswood/en/ident.htm">Open the interactive key</a>
-    <a class="btn" style="background:transparent;border-color:#fff" target="_blank" rel="noopener" href="https://www.delta-intkey.com/citeswood/en/index.htm">All DELTA descriptions</a>
-    <a class="btn" style="background:transparent;border-color:#fff" target="_blank" rel="noopener" href="https://www.delta-intkey.com/citeswood/en/www/chars.htm">Character list and notes</a>
+    <a class="btn go" id="bkey" target="_blank" rel="noopener" href="https://www.delta-intkey.com/citeswood/en/ident.htm">Open the interactive key</a>
+    <a class="btn ghost" target="_blank" rel="noopener" href="https://www.delta-intkey.com/citeswood/en/index.htm">All DELTA descriptions</a>
+    <a class="btn ghost" target="_blank" rel="noopener" href="https://www.delta-intkey.com/citeswood/en/www/chars.htm">Character list and notes</a>
   </div>
 </div></section>
 <main id="main" class="wrap">
@@ -34,6 +35,7 @@
   </section>
   <p class="small muted">CITESwoodID: Richter H.G., Gembruch K., Koch G. (2014 onwards), Th&uuml;nen Institute, version 4 April 2023. The photographs on DELTA are copyright of the Th&uuml;nen Institute and may not be redistributed without its permission, so this site links to them instead of copying them.</p>
 </main>
+<script src="assets/i18n.js"></script>
 <script src="assets/common.js"></script>
 <script>
 TID.loadTimber().then(function (D) {

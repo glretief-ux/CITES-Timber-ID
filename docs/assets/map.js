@@ -30,8 +30,8 @@
     load(scope).then(d => {
       const rows = (d.by.get(country) || []).slice().sort((a, b) => a.name.localeCompare(b.name));
       const apps = {}; rows.forEach(r => apps[r.app] = (apps[r.app] || 0) + 1);
-      let h = '<article class="card"><h2>' + esc(country) + '</h2><p class="muted" style="margin:4px 0 10px">' + rows.length.toLocaleString("en") + " CITES-listed " + WHAT[scope] + " occur naturally here" +
-        (rows.length ? ": " + Object.keys(apps).sort().map(a => apps[a] + " in Appendix " + a).join(", ") : "") + ". Species+ export of " + esc(d.date) + ".</p>";
+      let h = '<article class="card"><h2>' + esc(country) + '</h2><p class="muted" style="margin:4px 0 10px">' + "<span>" + rows.length.toLocaleString("en") + " CITES-listed " + WHAT[scope] + " occur naturally here</span>" +
+        (rows.length ? ": " + Object.keys(apps).sort().map(a => "<span>" + apps[a] + " in Appendix " + a + "</span>").join(", ") : "") + ". <span>Species+ export of " + esc(d.date) + ".</span></p>";
       if (!rows.length) h += '<div class="alert grey">No listed ' + WHAT[scope] + " are recorded as native to this country. Wood declared as originating here from a listed species deserves a closer look: it may be a re-export, plantation-grown, or mis-declared.</div>";
       else {
         h += '<div class="filters"><input id="rf" placeholder="Filter by name or family" style="font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;flex:1;min-width:180px;max-width:340px"><select id="ra"><option value="">Any Appendix</option>' + Object.keys(apps).sort().map(a => '<option value="' + a + '">Appendix ' + a + "</option>").join("") + '</select><button class="btn ghost sm" id="rp">Print list</button><span class="count" id="rc"></span></div>' +

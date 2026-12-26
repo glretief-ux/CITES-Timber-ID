@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a322e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Timber ID">
+<script src="assets/boot.js"></script>
+<link rel="stylesheet" href="assets/app.css">
+<title>Lens trainer | CITES Timber ID</title>
+</head>
+<body data-page="trainer">
+<section class="hero small"><div class="wrap">
+  <h1>Name the timber</h1>
+  <p>Practise reading end grain. You see a real photograph through the lens and choose the timber it shows. After each answer you see what to look for.</p>
+</div></section>
+<main id="main" class="wrap">
+  <form class="card tset" id="tset">
+    <fieldset><legend>Timbers from</legend><div class="opts">
+      <label><input type="radio" name="reg" value="" checked><span>All regions</span></label>
+      <label><input type="radio" name="reg" value="Africa"><span>Africa and Madagascar</span></label>
+      <label><input type="radio" name="reg" value="Americas"><span>Americas</span></label>
+      <label><input type="radio" name="reg" value="Asia"><span>Asia and Pacific</span></label>
+    </div></fieldset>
+    <fieldset><legend>Difficulty</legend><div class="opts">
+      <label><input type="radio" name="lev" value="easy" checked><span>Basic<small>The four choices look clearly different</small></span></label>
+      <label><input type="radio" name="lev" value="hard"><span>Harder<small>Look-alike timbers among the choices</small></span></label>
+    </div></fieldset>
+    <button class="btn go" id="tgo" type="submit">Start 10 questions</button>
+    <p class="small muted" id="tbest" style="margin:18px 0 0"></p>
+    <p class="small muted" style="margin:8px 0 0">Practice only. In a real inspection a photograph is never enough: use the density, colour, smell and side face too, and confirm with a laboratory.</p>
+  </form>
+  <div id="tplay" hidden>
+    <div class="tbar" id="tbar"></div>
+    <div class="train">
+      <div><button class="tlens" id="tlens" type="button" aria-label="Photograph under the lens. Tap to enlarge."><span><img id="timg" alt="End grain of the timber in question"></span></button><p class="tiny muted tcred" id="tcred"></p></div>
+      <div><h2 class="tq" id="tq" tabindex="-1">Which timber is this?</h2><div class="tans" id="tans"></div><div class="tfb" id="tfb" aria-live="polite"></div></div>
+    </div>
+  </div>
+  <section class="card tend" id="tend" hidden></section>
+</main>
+<script src="assets/i18n.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/trainer.js"></script>
+<script data-goatcounter="https://gertberi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="byte-config.js"></script>
+<script src="byte.js"></script>
+</body>
+</html>

@@ -1,11 +1,12 @@
 /* Offline support. App files and data: network first, cache as fallback. Photos, drawings, fonts: cache first.
    Two caches: the app shell is replaced on each version; the offline library (photos, checklists) is kept. */
-const V = "timberid-v15", LIB = "timberid-library";
-const CORE = ["./", "index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html", "compare.html", "record.html",
+const V = "timberid-v17", LIB = "timberid-library";
+const CORE = ["./", "index.html", "key.html", "check.html", "field.html", "about.html", "map.html", "delta.html", "compare.html", "record.html", "trainer.html",
   "identify/index.html", "identify/app.js", "identify/core.js",
-  "manifest.webmanifest", "assets/app.css", "assets/common.js", "assets/pwa.js", "assets/lookup.js", "assets/key.js", "assets/features.js", "assets/check.js",
+  "manifest.webmanifest", "assets/app.css", "assets/common.js", "assets/pwa.js", "assets/lookup.js", "assets/loupe.js", "assets/trainer.js", "assets/boot.js", "assets/i18n.js", "assets/i18n/fr.json", "assets/i18n/es.json", "assets/key.js", "assets/features.js", "assets/check.js",
   "assets/photos.js", "assets/compare.js", "assets/record.js", "assets/pdf.js",
   "assets/map.js", "assets/world.json", "assets/icon.svg", "assets/icon-192.png", "assets/apple-touch-icon.png",
+  ...["key", "check", "compare", "map", "record", "course", "field", "delta", "photoid", "sources", "trainer"].map(n => "assets/art/" + n + ".webp"),
   "data/timber.json", "byte.js", "byte-config.js",
   ...["sans-latin-400-normal", "sans-latin-ext-400-normal", "sans-latin-600-normal", "sans-latin-ext-600-normal", "sans-latin-400-italic",
       "sans-condensed-latin-500-normal", "sans-condensed-latin-600-normal"].map(n => "assets/fonts/ibm-plex-" + n + ".woff2")];

@@ -12,43 +12,54 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Timber ID">
+<script src="assets/boot.js"></script>
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body data-page="lookup">
-<section class="hero">
-  <div class="wrap">
-    <h1>Is this wood CITES-listed?</h1>
-    <p>Type the name on the documents, or the name you suspect. Every listed tree species is covered, with end-grain photographs, what the listing controls and the documents to ask for.</p>
-    <div class="starts">
-      <button class="start" type="button" id="sname"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span><b>Check a name</b><small>Is the name on the documents listed?</small></span></button>
-      <a class="start" href="key.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.6"/><path d="M12 2.5v4M21.5 12h-4"/></svg><span><b>Identify the wood</b><small>Match what you see on the end grain</small></span></a>
-      <a class="start" href="check.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5M9 14l2.2 2.2L15.5 12"/></svg><span><b>Check documents</b><small>Which CITES papers the goods need</small></span></a>
+<section class="hero home">
+  <div class="wrap homegrid">
+    <div class="ask">
+      <h1>Is this wood <span>CITES-listed?</span></h1>
+      <p>Type the name on the documents, or the name you suspect. You get the listing, end-grain photographs, look-alikes and the documents to ask for.</p>
+      <div class="scope" role="tablist" aria-label="What to search">
+        <button role="tab" data-scope="timber" aria-selected="true">Timber</button>
+        <button role="tab" data-scope="flora" aria-selected="false">All plants</button>
+        <button role="tab" data-scope="fauna" aria-selected="false">All animals</button>
+      </div>
+      <div class="searchbox">
+        <input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Species name" aria-controls="sugg">
+        <button type="button" class="micbtn" id="mic" hidden aria-label="Speak the name" title="Speak the name"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5V6a3.5 3.5 0 0 0-7 0v5.5A3.5 3.5 0 0 0 12 15zm6-3.5a6 6 0 0 1-12 0H4.5a7.5 7.5 0 0 0 6.75 7.46V22h1.5v-3.04a7.5 7.5 0 0 0 6.75-7.46z"/></svg></button>
+        <button class="btn go" id="go">Look up</button>
+        <div class="sugg" id="sugg" role="listbox"></div>
+      </div>
+      <div class="heard" id="heard" aria-live="polite"></div>
+      <div class="try" id="try">Try <button>kosso</button><button>bubinga</button><button>Dalbergia latifolia</button><button>ipê</button><button>agarwood</button><button>merbau</button></div>
     </div>
-    <div class="starts two">
-      <a class="start" href="compare.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="8.5" height="14" rx="1.5"/><rect x="13" y="5" width="8.5" height="14" rx="1.5"/></svg><span><b>Compare a photo</b></span></a>
-      <a class="start" href="record.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h14v17H5z"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b>Inspection record</b></span></a>
-    </div>
-    <div class="scope" role="tablist" aria-label="What to search">
-      <button role="tab" data-scope="timber" aria-selected="true">Timber <span>full profiles</span></button>
-      <button role="tab" data-scope="flora" aria-selected="false">All plants <span>34,363 taxa</span></button>
-      <button role="tab" data-scope="fauna" aria-selected="false">All animals <span>6,678 taxa</span></button>
-    </div>
-    <div class="searchbox">
-      <input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Species name" aria-controls="sugg">
-      <button class="btn" id="go">Look up</button>
-      <div class="sugg" id="sugg" role="listbox"></div>
-    </div>
-    <div class="try" id="try">Try: <button>kosso</button><button>bubinga</button><button>Dalbergia latifolia</button><button>ipê</button><button>agarwood</button><button>merbau</button></div>
+    <figure class="bench" id="bench" aria-label="End grain with a movable lens">
+      <div class="grain" id="grain"><img id="grainimg" alt=""></div>
+      <div class="loupe" id="loupe" role="slider" tabindex="0" aria-label="Lens position. Use the arrow keys to move it." aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="handle"></span><span class="ring"><span class="glass" id="glass"></span></span></div>
+      <figcaption id="benchcap"></figcaption>
+    </figure>
   </div>
 </section>
 <main id="main" class="wrap">
   <div id="out" class="block" aria-live="polite"></div>
+  <nav class="keys" id="keys" aria-label="Tools">
+    <a class="key" href="key.html"><img src="assets/art/key.webp" alt="" width="320" height="320"><span><b>Identify the wood</b><small>Match what you see on the end grain</small></span></a>
+    <a class="key" href="check.html"><img src="assets/art/check.webp" alt="" width="320" height="320"><span><b>Check documents</b><small>Which CITES papers the goods need</small></span></a>
+    <a class="key" href="compare.html"><img src="assets/art/compare.webp" alt="" width="320" height="320"><span><b>Compare a photo</b><small>Your photo beside the reference</small></span></a>
+    <a class="key" href="map.html"><img src="assets/art/map.webp" alt="" width="320" height="320"><span><b>Country map</b><small>Listed species native to a country</small></span></a>
+    <a class="key" href="record.html"><img src="assets/art/record.webp" alt="" width="320" height="320"><span><b>Inspection record</b><small>Notes, photos and a PDF report</small></span></a>
+    <a class="key" href="field.html"><img src="assets/art/field.webp" alt="" width="320" height="320"><span><b>Field procedure</b><small>Red flags, sampling and custody</small></span></a>
+    <a class="key" href="trainer.html"><img src="assets/art/trainer.webp" alt="" width="320" height="320"><span><b>Lens trainer</b><small>Name the timber from its end grain</small></span></a>
+    <a class="key" href="course/index.html"><img src="assets/art/course.webp" alt="" width="320" height="320"><span><b>Training course</b><small>16 lessons in English and French</small></span></a>
+  </nav>
   <section id="mine" class="mine" aria-label="Favourites and recently viewed"></section>
   <section id="browse" class="block">
-    <h2 style="margin-bottom:6px">Listed timbers</h2>
+    <h2>Listed timbers</h2>
     <p class="small muted" id="stat" style="margin:0 0 12px"></p>
     <div class="filters">
-      <select id="fapp" aria-label="Appendix"><option value="">Any Appendix</option><option value="I">Appendix I</option><option value="II">Appendix II</option><option value="III">Appendix III</option></select>
+      <div class="seg" id="fapp" role="group" aria-label="Appendix"></div>
       <select id="freg" aria-label="Region of origin"><option value="">Any region</option><option value="Africa">Africa and Madagascar</option><option value="Americas">Americas</option><option value="Asia">Asia and Pacific</option></select>
       <select id="fwood" aria-label="Wood type"><option value="">Hardwood or softwood</option><option value="hardwood">Hardwood (has pores)</option><option value="softwood">Softwood (no pores)</option></select>
       <select id="fphoto" aria-label="Photographs"><option value="">With or without photos</option><option value="y">Has 10x or close-up photos</option><option value="n">No close-up photo yet</option></select>
@@ -63,8 +74,10 @@
   <div class="lb-bar"><div class="cap" id="lbcap"></div><button id="lbprev" aria-label="Previous photo">&#8592;</button><button id="lbnext" aria-label="Next photo">&#8594;</button><button id="lbzoom">Zoom</button><button id="lbclose">Close</button></div>
   <div class="lb-stage" id="lbstage"><img id="lbimg" alt=""></div>
 </div>
+<script src="assets/i18n.js"></script>
 <script src="assets/common.js"></script>
 <script src="assets/lookup.js"></script>
+<script src="assets/loupe.js"></script>
 <script data-goatcounter="https://gertberi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="byte-config.js"></script>
 <script src="byte.js"></script>

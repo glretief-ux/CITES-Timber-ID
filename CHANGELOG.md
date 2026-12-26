@@ -1,5 +1,15 @@
 # Changelog
 
+## 26 December 2026
+
+- New look: raised 3D keys with rendered artwork, larger text and a header that stays in view. Data and listings unchanged.
+- Home page: end-grain photograph with a movable lens, search first, tool keys below, Appendix filter with counts.
+- Night mode, remembered on the device. Wood photographs keep their true colours.
+- French and Spanish: every screen, timber profile, country name, the PDF record and Byte. Working translations; see Sources.
+- Lens trainer: name the timber from a real end-grain photograph, 10 questions, two levels, by region.
+- Voice search: say a wood name; names are matched by sound.
+- Menu shortened to six sections plus More; the training course is now linked from the app.
+
 ## 4 December 2026
 
 - Compared the data with the official Appendices PDF valid from 5 March 2026; added `tools/check_appendices.py` to repeat the check.

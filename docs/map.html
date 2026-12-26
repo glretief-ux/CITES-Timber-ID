@@ -10,6 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Timber ID">
+<script src="assets/boot.js"></script>
 <link rel="stylesheet" href="assets/app.css">
 <title>Country map | CITES Timber ID</title>
 </head>
@@ -22,7 +23,7 @@
     <button role="tab" data-scope="flora" aria-selected="false">All plants</button>
     <button role="tab" data-scope="fauna" aria-selected="false">All animals</button>
   </div>
-  <div class="searchbox"><select id="csel" aria-label="Country" style="flex:1;min-width:0;font:400 17px var(--body);padding:11px 12px;border:2px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)"><option value="">Choose a country</option></select></div>
+  <div class="searchbox"><select id="csel" aria-label="Country" style="flex:1;min-width:0;font:400 17px var(--body);padding:11px 12px;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)"><option value="">Choose a country</option></select></div>
 </div></section>
 <main id="main" class="wrap">
   <section class="card block" style="padding:10px">
@@ -32,6 +33,7 @@
   </section>
   <div id="res" aria-live="polite"><div class="card muted">No country selected yet.</div></div>
 </main>
+<script src="assets/i18n.js"></script>
 <script src="assets/common.js"></script>
 <script src="assets/map.js"></script>
 <script data-goatcounter="https://gertberi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

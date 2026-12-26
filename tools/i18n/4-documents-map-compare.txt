@@ -1,0 +1,301 @@
+// English || French || Spanish
+★ Favourites || ★ Favoris || ★ Favoritos
+Any plant, e.g. Aloe ferox or orchid || Une plante, p. ex. Aloe ferox ou orchidée || Una planta, p. ej. Aloe ferox u orquídea
+All CITES wood species, genus by genus || Toutes les espèces de bois CITES, genre par genre || Todas las especies de madera CITES, género por género
+listed timber tree taxa in || taxons de bois inscrits dans || taxones de árboles madereros incluidos en
+genera, plus || genres, plus || géneros, más
+other listed trees and woody plants in || autres arbres et plantes ligneuses inscrits dans || otros árboles y plantas leñosas incluidos en
+genera. Tap a genus to open every species. || genres. Touchez un genre pour voir toutes ses espèces. || géneros. Toque un género para ver todas sus especies.
+Filter by genus or species || Filtrer par genre ou espèce || Filtrar por género o especie
+Any Appendix || Toutes les Annexes || Cualquier Apéndice
+Listing type || Type d'inscription || Tipo de inclusión
+Any listing type || Tous les types d'inscription || Cualquier tipo de inclusión
+Whole genus listings || Genres entiers || Géneros enteros
+Named species only || Espèces nommées seulement || Solo especies nombradas
+¤ taxa in ¤ genera || ¤ taxons dans ¤ genres || ¤ taxones en ¤ géneros
+Timber genera || Genres de bois || Géneros madereros
+Only the species named here are listed through this entry. Other species of the genus are not covered by it. || Seules les espèces nommées ici sont inscrites par cette fiche. Les autres espèces du genre ne sont pas couvertes. || Solo las especies nombradas aquí están incluidas mediante esta ficha. Las demás especies del género no están cubiertas.
+Annotation: || Annotation : || Anotación:
+none (all parts). || aucune (toutes parties). || ninguna (todas las partes).
+Timber profile: || Fiche bois : || Ficha de madera:
+Species || Espèce || Especie
+Whole genus, with limits || Genre entier, avec limites || Género entero, con límites
+Every species of the genus is covered, including newly described names that may not appear below. || Toutes les espèces du genre sont couvertes, y compris les noms nouvellement décrits qui peuvent manquer ci-dessous. || Todas las especies del género están cubiertas, incluidos los nombres recién descritos que quizá no aparezcan abajo.
+Limits: || Limites : || Límites:
+Whole genus || Genre entier || Género entero
+Whole family listing || Famille entière || Familia entera
+Covered through a family listing. Check the listing note for the genera included. || Couvert par une inscription de famille. Consultez la note d'inscription pour les genres concernés. || Cubierto por la inclusión de la familia. Consulte la nota de inclusión para ver los géneros afectados.
+Names from the Species+ export of ¤-¤-¤. Tree ferns, cycads, cacti and succulent plants are not counted as wood here: search them above. || Noms issus de l'export Species+ du ¤-¤-¤. Les fougères arborescentes, cycas, cactus et succulentes ne sont pas comptés ici comme bois : cherchez-les ci-dessus. || Nombres de la exportación de Species+ del ¤-¤-¤. Los helechos arborescentes, cícadas, cactus y suculentas no se cuentan aquí como madera: búsquelos arriba.
+Download the timber species list (CSV) || Télécharger la liste des espèces de bois (CSV) || Descargar la lista de especies madereras (CSV)
+All CITES-listed plants || Toutes les plantes inscrites à la CITES || Todas las plantas incluidas en la CITES
+¤ listed taxa from the Species+ export of ¤-¤-¤. Search by scientific name, genus, family, order, old name, or a common name in English, Spanish or French. || ¤ taxons inscrits d'après l'export Species+ du ¤-¤-¤. Cherchez par nom scientifique, genre, famille, ordre, ancien nom ou nom commun en anglais, espagnol ou français. || ¤ taxones incluidos según la exportación de Species+ del ¤-¤-¤. Busque por nombre científico, género, familia, orden, nombre antiguo o nombre común en inglés, español o francés.
+Timber has full profiles with end-grain photos: switch to || Les bois ont des fiches complètes avec photos du bois de bout : passez à || Las maderas tienen fichas completas con fotos de la testa: cambie a
+Listing notes || Notes d'inscription || Notas de inclusión
+Traded as: || Commercialisé sous forme de : || Se comercia como:
+Family || Famille || Familia
+Showing the first ¤. Type more of the name to narrow the list. || Affichage des ¤ premiers. Tapez une plus grande partie du nom pour réduire la liste. || Se muestran los primeros ¤. Escriba más letras del nombre para acortar la lista.
+Not in the Species+ export of ¤-¤-¤ under that scientific name, old name or common name. Check the spelling, try the genus alone, or search the live database. || Absent de l'export Species+ du ¤-¤-¤ sous ce nom scientifique, ancien nom ou nom commun. Vérifiez l'orthographe, essayez le genre seul, ou consultez la base en ligne. || No figura en la exportación de Species+ del ¤-¤-¤ con ese nombre científico, antiguo o común. Revise la ortografía, pruebe solo con el género o busque en la base de datos en línea.
+Any animal, e.g. Varanus or pangolin || Un animal, p. ex. Varanus ou pangolin || Un animal, p. ej. Varanus o pangolín
+All CITES-listed animals || Tous les animaux inscrits à la CITES || Todos los animales incluidos en la CITES
+No annotation: every specimen, part and derivative is controlled, alive or dead. || Sans annotation : tout spécimen, partie ou produit est contrôlé, vivant ou mort. || Sin anotación: todo espécimen, parte o derivado está controlado, vivo o muerto.
+Genus || Genre || Género
+is a common name for this taxon. Common names are not reliable: check the scientific name on the documents. || est un nom commun de ce taxon. Les noms communs ne sont pas fiables : vérifiez le nom scientifique sur les documents. || es un nombre común de este taxón. Los nombres comunes no son fiables: compruebe el nombre científico en los documentos.
+Hm? What is that? || Hm ? Qu'est-ce que c'est ? || ¿Eh? ¿Qué es eso?
+Open the timber profile || Ouvrir la fiche bois || Abrir la ficha de madera
+What do you see under the lens? || Que voyez-vous sous la loupe ? || ¿Qué ve bajo la lupa?
+Cut the end grain clean, wet it, look through a ¤x lens and tick only what you are sure of. The list narrows to the listed timbers that fit. The pictures are simplified drawings to show what each choice means, not photographs. || Coupez proprement le bois de bout, mouillez-le, regardez avec une loupe ¤x et ne cochez que ce dont vous êtes sûr. La liste se réduit aux bois inscrits qui correspondent. Les images sont des dessins simplifiés qui expliquent chaque choix, pas des photographies. || Corte limpia la testa, mójela, mire con una lupa ¤x y marque solo aquello de lo que esté seguro. La lista se reduce a las maderas incluidas que encajan. Las imágenes son dibujos simplificados para explicar cada opción, no fotografías.
+Features seen || Caractères observés || Rasgos observados
+Candidates || Candidats || Candidatas
+Clear all || Tout effacer || Borrar todo
+A match means "consistent with", never "identified as". Unlisted look-alikes share these features: open each profile and read the look-alikes before you decide. || Une correspondance signifie « compatible avec », jamais « identifié comme ». Des sosies non inscrits partagent ces caractères : ouvrez chaque fiche et lisez les sosies avant de décider. || Una coincidencia significa «compatible con», nunca «identificada como». Hay maderas parecidas no incluidas con los mismos rasgos: abra cada ficha y lea las maderas parecidas antes de decidir.
+What each feature looks like || À quoi ressemble chaque caractère || Cómo es cada rasgo
+Pores (vessels) visible? || Pores (vaisseaux) visibles ? || ¿Poros (vasos) visibles?
+Yes: hardwood || Oui : feuillu || Sí: frondosa
+No: softwood || Non : résineux || No: conífera
+No pores, but broad rays || Pas de pores, mais larges rayons || Sin poros, pero radios anchos
+Pore pattern across a growth ring || Répartition des pores dans le cerne || Patrón de poros en el anillo
+Even size throughout (diffuse) || Taille égale partout (diffuse) || Tamaño uniforme (difusa)
+Larger at ring start, fading (semi-ring) || Plus grands au début du cerne, diminuant (semi-poreuse) || Mayores al inicio del anillo y decreciendo (semianular)
+Band of large pores, then small (ring) || Bande de grands pores, puis petits (zone poreuse) || Banda de poros grandes y luego pequeños (anular)
+Small: only with the lens || Petits : seulement à la loupe || Pequeños: solo con lupa
+Medium: just visible || Moyens : tout juste visibles || Medianos: apenas visibles
+Large: clear to the naked eye || Grands : nets à l'œil nu || Grandes: claros a simple vista
+How many pores || Nombre de pores || Cuántos poros
+Few || Peu || Pocos
+Moderate || Modéré || Moderados
+Many || Beaucoup || Muchos
+(any that apply) || (tout ce qui s'applique) || (todas las que correspondan)
+Yellow || Jaune || Amarillo
+White or chalky || Blanc ou crayeux || Blanco o calizo
+Dark gum, red to black || Gomme foncée, rouge à noire || Goma oscura, roja a negra
+Shiny froth (tyloses) || Mousse brillante (thylles) || Espuma brillante (tílides)
+Pale tissue around or between pores || Tissu clair autour des pores ou entre eux || Tejido claro alrededor o entre los poros
+Halo round each pore || Halo autour de chaque pore || Halo alrededor de cada poro
+Halo with wings (eye shape) || Halo avec ailes (forme d'œil) || Halo con alas (forma de ojo)
+Wings joining pores || Ailes reliant les pores || Alas que unen poros
+Wavy bands, independent of pores || Bandes ondulées, indépendantes des pores || Bandas onduladas, independientes de los poros
+Single line at ring boundary || Une seule ligne en limite de cerne || Una sola línea en el límite del anillo
+Fine net with the rays || Fin réseau avec les rayons || Red fina con los radios
+None seen || Aucun visible || Ninguno visible
+Fine: barely visible || Fins : à peine visibles || Finos: apenas visibles
+Medium || Moyens || Medios
+Broad: obvious || Larges : évidents || Anchos: evidentes
+Ripple marks on the side face || Plans ligneux étagés sur la face latérale || Estratificación en la cara lateral
+Yes || Oui || Sí
+No || Non || No
+Resin canals (softwoods) || Canaux résinifères (résineux) || Canales resiníferos (coníferas)
+Heartwood colour || Couleur du bois de cœur || Color del duramen
+Pale, cream, straw || Pâle, crème, paille || Pálido, crema, paja
+Brown || Brun || Marrón
+Red or orange || Rouge ou orange || Rojo o naranja
+Purple or violet || Violet || Morado o violeta
+Black or black streaks || Noir ou veiné de noir || Negro o con vetas negras
+Olive or greenish || Olive ou verdâtre || Oliva o verdoso
+Weight in the hand || Poids dans la main || Peso en la mano
+Very heavy: a chip sinks || Très lourd : un copeau coule || Muy pesada: una astilla se hunde
+Light || Léger || Ligera
+Smell on a fresh cut || Odeur à la coupe fraîche || Olor en el corte fresco
+Distinct || Nette || Claro
+None || Aucune || Ninguno
+Show ¤ candidates ↓ || Voir les ¤ candidats ↓ || Ver las ¤ candidatas ↓
+All ¤ listed timbers || Les ¤ bois inscrits || Las ¤ maderas incluidas
+¤ full matches, ¤ one feature off || ¤ correspondances complètes, ¤ à un caractère près || ¤ coincidencias completas, ¤ con un rasgo distinto
+¤ full match, ¤ one feature off || ¤ correspondance complète, ¤ à un caractère près || ¤ coincidencia completa, ¤ con un rasgo distinto
+No listed timber fits that combination. Untick the feature you are least sure of. The wood may also be an unlisted species. || Aucun bois inscrit ne correspond à cette combinaison. Décochez le caractère dont vous êtes le moins sûr. Il peut aussi s'agir d'une espèce non inscrite. || Ninguna madera incluida encaja con esa combinación. Desmarque el rasgo del que esté menos seguro. También puede ser una especie no incluida.
+Does this consignment need CITES documents? || Cet envoi a-t-il besoin de documents CITES ? || ¿Este envío necesita documentos CITES?
+Pick the timber and the form it is shipped in. The answer follows the annotation in force and tells you which document to ask for. || Choisissez le bois et la forme sous laquelle il est expédié. La réponse suit l'annotation en vigueur et indique le document à demander. || Elija la madera y la forma en que se envía. La respuesta sigue la anotación en vigor y le indica qué documento pedir.
+On this page || Sur cette page || En esta página
+Five checks || Cinq vérifications || Cinco comprobaciones
+Documents by Appendix || Documents par Annexe || Documentos por Apéndice
+Check the permit || Vérifier le permis || Comprobar el permiso
+Source and purpose codes || Codes de source et de but || Códigos de origen y finalidad
+Worked examples || Exemples concrets || Ejemplos resueltos
+Exemptions || Exemptions || Exenciones
+¤. Which timber? || ¤. Quel bois ? || ¤. ¿Qué madera?
+Start typing a scientific or trade name || Commencez à taper un nom scientifique ou commercial || Empiece a escribir un nombre científico o comercial
+Use the name on the documents first, then repeat with the name you suspect. || Utilisez d'abord le nom figurant sur les documents, puis recommencez avec le nom que vous soupçonnez. || Use primero el nombre de los documentos y repita después con el nombre que sospecha.
+¤. In what form? || ¤. Sous quelle forme ? || ¤. ¿En qué forma?
+Pick a timber and a product form || Choisissez un bois et une forme de produit || Elija una madera y una forma de producto
+The result appears here. || Le résultat s'affiche ici. || El resultado aparece aquí.
+Five checks, in this order || Cinq vérifications, dans cet ordre || Cinco comprobaciones, en este orden
+Is the wood a listed taxon? Compare the declared name with what the end grain shows. A declared look-alike is the commonest disguise. || Le bois est-il un taxon inscrit ? Comparez le nom déclaré avec ce que montre le bois de bout. Déclarer un sosie est le déguisement le plus courant. || ¿La madera es un taxón incluido? Compare el nombre declarado con lo que muestra la testa. Declarar una madera parecida es el disfraz más común.
+Population || Population || Población
+Does the listing cover wood from this origin? || L'inscription couvre-t-elle le bois de cette origine ? || ¿La inclusión cubre la madera de este origen?
+: Africa only. || : Afrique seulement. || : solo África.
+: Neotropics only. || : Néotropiques seulement. || : solo Neotrópico.
+: Madagascar only. Appendix III: every origin needs a document, but which one depends on the country. || : Madagascar seulement. Annexe III : toute origine exige un document, mais lequel dépend du pays. || : solo Madagascar. Apéndice III: todo origen necesita un documento, pero cuál depende del país.
+Product form || Forme du produit || Forma del producto
+What is physically in the container, by HS heading? Logs, sawn wood, veneer, plywood, transformed wood, chips, extracts or finished goods. || Que contient réellement le conteneur, par position SH ? Grumes, bois sciés, placage, contreplaqué, bois transformé, copeaux, extraits ou produits finis. || ¿Qué hay físicamente en el contenedor, por partida del SA? Trozas, madera aserrada, chapa, contrachapado, madera transformada, astillas, extractos o productos acabados.
+Annotation || Annotation || Anotación
+Does the annotation cover that form? No annotation means everything is covered. || L'annotation couvre-t-elle cette forme ? Sans annotation, tout est couvert. || ¿La anotación cubre esa forma? Sin anotación, todo está cubierto.
+Is the right permit or certificate present, genuine, in date, and does it match species, quantity, origin and consignee? || Le bon permis ou certificat est-il présent, authentique, valide, et correspond-il à l'espèce, à la quantité, à l'origine et au destinataire ? || ¿Está el permiso o certificado correcto, es auténtico, está vigente y coincide con la especie, cantidad, origen y destinatario?
+Situation || Situation || Situación
+Export || Exportation || Exportación
+Export permit. An import permit must already have been issued. || Permis d'exportation. Un permis d'importation doit déjà avoir été délivré. || Permiso de exportación. Debe haberse expedido ya un permiso de importación.
+Export permit || Permis d'exportation || Permiso de exportación
+Export permit if exported from the country that listed the species. Otherwise a certificate of origin. || Permis d'exportation si l'envoi part du pays qui a inscrit l'espèce. Sinon, certificat d'origine. || Permiso de exportación si sale del país que incluyó la especie. Si no, certificado de origen.
+Import || Importation || Importación
+Import permit plus the export permit or re-export certificate || Permis d'importation plus permis d'exportation ou certificat de réexportation || Permiso de importación más el permiso de exportación o certificado de reexportación
+Export permit or re-export certificate. CITES itself asks for no import permit. || Permis d'exportation ou certificat de réexportation. La CITES elle-même ne demande pas de permis d'importation. || Permiso de exportación o certificado de reexportación. La CITES en sí no pide permiso de importación.
+Export permit (listing country) or certificate of origin (any other country) || Permis d'exportation (pays ayant inscrit l'espèce) ou certificat d'origine (tout autre pays) || Permiso de exportación (país que la incluyó) o certificado de origen (cualquier otro país)
+Re-export || Réexportation || Reexportación
+Re-export certificate || Certificat de réexportation || Certificado de reexportación
+Not allowed: the import must not be primarily commercial || Interdit : l'importation ne doit pas être principalement commerciale || No permitido: la importación no debe ser primordialmente comercial
+Allowed with documents || Autorisé avec documents || Permitido con documentos
+Who certifies || Qui certifie || Quién certifica
+Scientific and Management Authority of the exporting country, and the Scientific Authority of the importing country || Autorité scientifique et organe de gestion du pays exportateur, et autorité scientifique du pays importateur || Autoridad Científica y Autoridad Administrativa del país exportador, y Autoridad Científica del país importador
+Scientific Authority (non-detriment) and Management Authority (legal origin) of the exporting country || Autorité scientifique (commerce non préjudiciable) et organe de gestion (origine légale) du pays exportateur || Autoridad Científica (extracción no perjudicial) y Autoridad Administrativa (origen legal) del país exportador
+Management Authority only (legal acquisition) || Organe de gestion seulement (acquisition légale) || Solo la Autoridad Administrativa (adquisición legal)
+National law can be stricter. || Le droit national peut être plus strict. || La ley nacional puede ser más estricta.
+The EU, for example, requires an import permit for Appendix II (Annex B) timber and an import notification for Appendix III (Annex C). Timber-legality laws apply on top of CITES. || L'UE, par exemple, exige un permis d'importation pour les bois de l'Annexe II (annexe B) et une notification d'importation pour l'Annexe III (annexe C). Les lois sur la légalité du bois s'ajoutent à la CITES. || La UE, por ejemplo, exige permiso de importación para las maderas del Apéndice II (Anexo B) y notificación de importación para el Apéndice III (Anexo C). Las leyes de legalidad de la madera se suman a la CITES.
+Check the permit in front of you || Vérifier le permis que vous avez devant vous || Comprobar el permiso que tiene delante
+Original document, or a copy clearly marked as a copy where a copy is allowed || Document original, ou copie clairement marquée comme telle lorsqu'une copie est admise || Documento original, o copia claramente marcada como copia cuando se admita
+Issuing Management Authority is real: name, stamp and layout match known specimens; security stamp and unique control number present || L'organe de gestion émetteur est réel : nom, cachet et présentation conformes aux modèles connus ; timbre de sécurité et numéro de contrôle unique présents || La Autoridad Administrativa emisora es real: nombre, sello y formato coinciden con modelos conocidos; hay estampilla de seguridad y número de control único
+Issued within the last six months and not expired (import permits: up to twelve months) || Délivré dans les six derniers mois et non expiré (permis d'importation : jusqu'à douze mois) || Expedido en los últimos seis meses y no caducado (permisos de importación: hasta doce meses)
+Scientific name and Appendix match the goods and the customs declaration. A permit for a look-alike species is a red flag. || Le nom scientifique et l'Annexe correspondent aux marchandises et à la déclaration en douane. Un permis pour une espèce sosie est un signal d'alerte. || El nombre científico y el Apéndice coinciden con la mercancía y la declaración de aduana. Un permiso para una especie parecida es una señal de alerta.
+Quantity and units (m³, kg, pieces) match the load; nothing above the permitted amount; part-shipments endorsed || Quantité et unités (m³, kg, pièces) conformes au chargement ; rien au-delà de la quantité autorisée ; envois partiels visés || Cantidad y unidades (m³, kg, piezas) coinciden con la carga; nada por encima de lo permitido; envíos parciales diligenciados
+Country of origin, exporter and consignee match the transport documents. A re-export certificate must refer to the original export permit. || Pays d'origine, exportateur et destinataire conformes aux documents de transport. Un certificat de réexportation doit mentionner le permis d'exportation d'origine. || País de origen, exportador y destinatario coinciden con los documentos de transporte. Un certificado de reexportación debe citar el permiso de exportación original.
+Source and purpose codes are plausible for the goods || Les codes de source et de but sont plausibles pour les marchandises || Los códigos de origen y finalidad son verosímiles para la mercancía
+The product description matches a form the annotation covers || La description du produit correspond à une forme couverte par l'annotation || La descripción del producto corresponde a una forma cubierta por la anotación
+Not already used: a cancelled permit cannot cover a second consignment || Pas déjà utilisé : un permis annulé ne peut couvrir un second envoi || No utilizado antes: un permiso cancelado no puede cubrir un segundo envío
+No alterations or erasures unless stamped and signed by the issuing authority || Aucune modification ni rature, sauf cachet et signature de l'autorité émettrice || Sin alteraciones ni tachaduras, salvo selladas y firmadas por la autoridad emisora
+Electronic permit verified in the issuing country's system or with its Management Authority, not from a printout alone || Permis électronique vérifié dans le système du pays émetteur ou auprès de son organe de gestion, pas sur simple impression || Permiso electrónico verificado en el sistema del país emisor o con su Autoridad Administrativa, no solo en una impresión
+Any export quota for the species and year has not been exceeded (quota number on the permit) || Le quota d'exportation de l'espèce pour l'année n'est pas dépassé (numéro de quota sur le permis) || No se ha superado el cupo de exportación de la especie para el año (número de cupo en el permiso)
+If something does not match: || Si quelque chose ne correspond pas : || Si algo no coincide:
+hold the goods, photograph the permit and markings, take wood samples ( || retenez les marchandises, photographiez le permis et les marques, prélevez des échantillons de bois ( || retenga la mercancía, fotografíe el permiso y las marcas, tome muestras de madera (
+how || comment || cómo
+) and ask your national CITES Management Authority to verify with the issuing country. Contacts for every Party: || ) et demandez à votre organe de gestion CITES national de vérifier auprès du pays émetteur. Contacts de chaque Partie : || ) y pida a su Autoridad Administrativa CITES nacional que lo verifique con el país emisor. Contactos de cada Parte:
+CITES national authorities directory || annuaire des autorités CITES nationales || directorio de autoridades nacionales CITES
+Source and purpose codes on timber permits || Codes de source et de but sur les permis de bois || Códigos de origen y finalidad en los permisos de madera
+Code || Code || Código
+Meaning || Signification || Significado
+What to look for || Ce qu'il faut vérifier || Qué comprobar
+Taken from the wild || Prélevé dans la nature || Extraído del medio silvestre
+Normal for natural-forest timber. Zero quotas apply to wild || Normal pour le bois de forêt naturelle. Des quotas zéro s'appliquent au || Normal en madera de bosque natural. Se aplican cupos cero a
+in commercial trade, and to || sauvage dans le commerce, et aux || silvestre en el comercio comercial, y a
+exports from Madagascar. || exportés de Madagascar. || exportadas de Madagascar.
+A plantation claim. Ask where the plantation is and whether the species grows there. || Déclaration de plantation. Demandez où se trouve la plantation et si l'espèce y pousse. || Declaración de plantación. Pregunte dónde está la plantación y si la especie crece allí.
+Rare for timber. Verify with the authority. || Rare pour le bois. Vérifiez auprès de l'autorité. || Raro en madera. Verifique con la autoridad.
+Needs a pre-Convention certificate and evidence of the acquisition date. || Exige un certificat pré-Convention et la preuve de la date d'acquisition. || Necesita certificado preconvención y prueba de la fecha de adquisición.
+Confiscated or seized || Confisqué ou saisi || Confiscado o decomisado
+Legal disposal of seized goods. || Écoulement légal de marchandises saisies. || Disposición legal de mercancía decomisada.
+Source unknown || Source inconnue || Origen desconocido
+Unusual. Must be justified. || Inhabituel. Doit être justifié. || Inusual. Debe justificarse.
+Purpose: commercial || But : commercial || Finalidad: comercial
+Expected for ordinary trade. Not acceptable for an Appendix I import. || Attendu pour le commerce ordinaire. Inacceptable pour une importation de l'Annexe I. || Esperable en el comercio ordinario. No aceptable para una importación del Apéndice I.
+Scientific, educational, personal, law enforcement || Scientifique, éducatif, personnel, application de la loi || Científica, educativa, personal, aplicación de la ley
+Quantity must fit the purpose. || La quantité doit correspondre au but. || La cantidad debe ajustarse a la finalidad.
+Which product forms each annotation controls, and the timbers that carry it. Built from the listing data in this reference. || Formes de produits contrôlées par chaque annotation, et bois concernés. Établi à partir des données d'inscription de cette référence. || Qué formas de producto controla cada anotación y a qué maderas se aplica. Elaborado con los datos de inclusión de esta referencia.
+controlled || contrôlé || controlado
+Dep. || Selon || Dep.
+depends on conditions || selon les conditions || depende de las condiciones
+not controlled by CITES || non contrôlé par la CITES || no controlado por la CITES
+Consignment || Envoi || Envío
+Listing || Inscription || Inclusión
+Container of ipê decking boards (HS ¤) from Brazil || Conteneur de lames de terrasse en ipé (SH ¤) du Brésil || Contenedor de tarimas de ipé (SA ¤) de Brasil
+Yes. || Oui. || Sí.
+Transformed wood is covered. || Le bois transformé est couvert. || La madera transformada está cubierta.
+Bubinga dining table, ¤ kg of wood, one shipment || Table en bubinga, ¤ kg de bois, un seul envoi || Mesa de comedor de bubinga, ¤ kg de madera, un envío
+Finished product above ¤ kg. || Produit fini de plus de ¤ kg. || Producto acabado de más de ¤ kg.
+One bubinga bowl, ¤ kg, sent alone || Un bol en bubinga, ¤ kg, envoyé seul || Un cuenco de bubinga, ¤ kg, enviado solo
+No. || Non. || No.
+Finished product of ¤ kg or less per shipment. || Produit fini de ¤ kg ou moins par envoi. || Producto acabado de ¤ kg o menos por envío.
+Kosso logs or squared logs from West Africa || Grumes ou grumes équarries de kosso d'Afrique de l'Ouest || Trozas o trozas escuadradas de kosso de África occidental
+Yes, || Oui, || Sí,
+and recommendations to suspend commercial trade apply to several range States (others have zero export quotas). Check the current suspensions and verify any permit with the issuing authority. || et des recommandations de suspension du commerce s'appliquent à plusieurs États de l'aire (d'autres ont un quota d'exportation zéro). Consultez les suspensions en cours et vérifiez tout permis auprès de l'autorité émettrice. || y se aplican recomendaciones de suspender el comercio a varios Estados del área (otros tienen cupo de exportación cero). Consulte las suspensiones vigentes y verifique todo permiso con la autoridad emisora.
+Finished mahogany chairs from Peru || Chaises finies en acajou du Pérou || Sillas acabadas de caoba de Perú
+#¤ covers logs, sawn wood, veneer and plywood only. || #¤ ne couvre que les grumes, bois sciés, placages et contreplaqués. || #¤ solo cubre trozas, madera aserrada, chapa y contrachapado.
+Red sanders chips or powder declared as "dye wood" || Copeaux ou poudre de santal rouge déclarés « bois de teinture » || Astillas o polvo de sándalo rojo declarados como «madera tintórea»
+Chips, powder and extracts are covered. || Copeaux, poudre et extraits sont couverts. || Las astillas, el polvo y los extractos están cubiertos.
+Sawn African mahogany from a plantation in Brazil || Acajou d'Afrique scié provenant d'une plantation au Brésil || Caoba africana aserrada de una plantación en Brasil
+No, || Non, || No,
+if the origin is proven. The listing covers African populations only, so the origin claim is the thing to test. || si l'origine est prouvée. L'inscription ne couvre que les populations d'Afrique : c'est donc l'origine déclarée qu'il faut vérifier. || si se demuestra el origen. La inclusión solo cubre poblaciones africanas, así que lo que hay que comprobar es el origen declarado.
+Sawn Mongolian oak from Russia || Chêne de Mongolie scié de Russie || Roble de Mongolia aserrado de Rusia
+Russian export permit. || Permis d'exportation russe. || Permiso de exportación ruso.
+Violin bows in a dealer's commercial shipment || Archets de violon dans l'envoi commercial d'un marchand || Arcos de violín en el envío comercial de un comerciante
+Only non-commercial movement of finished instruments is exempt. || Seul le mouvement non commercial d'instruments finis est exempté. || Solo está exento el movimiento no comercial de instrumentos acabados.
+Agarwood chips and oil in bulk || Copeaux et huile de bois d'agar en vrac || Astillas y aceite de agar a granel
+Chips and bulk oil are covered. || Les copeaux et l'huile en vrac sont couverts. || Las astillas y el aceite a granel están cubiertos.
+Exemptions: verify, never assume || Exemptions : vérifiez, ne supposez jamais || Exenciones: verifique, nunca suponga
+Transit and transhipment || Transit et transbordement || Tránsito y transbordo
+under customs control need no CITES documents. Check that the goods really stay under control. || sous contrôle douanier : aucun document CITES n'est exigé. Vérifiez que les marchandises restent bien sous contrôle. || bajo control aduanero no necesitan documentos CITES. Compruebe que la mercancía sigue realmente bajo control.
+Pre-Convention specimens || Spécimens pré-Convention || Especímenes preconvención
+need a pre-Convention certificate from the exporting or re-exporting Management Authority. || : il faut un certificat pré-Convention de l'organe de gestion du pays d'exportation ou de réexportation. || necesitan un certificado preconvención de la Autoridad Administrativa del país exportador o reexportador.
+Personal and household effects || Objets personnels et à usage domestique || Artículos personales y bienes del hogar
+are often exempt, with exceptions for Appendix I and for items acquired abroad. Countries set their own thresholds. || : souvent exemptés, sauf pour l'Annexe I et les objets acquis à l'étranger. Chaque pays fixe ses propres seuils. || suelen estar exentos, con excepciones para el Apéndice I y los artículos adquiridos en el extranjero. Cada país fija sus propios umbrales.
+Scientific exchange || Échanges scientifiques || Intercambio científico
+between registered institutions travels under the authority's label. || entre institutions enregistrées : ils circulent sous l'étiquette de l'autorité. || entre instituciones registradas: viaja con la etiqueta de la autoridad.
+(¤ kg of each listed species per shipment under #¤, finished musical instruments, retail-packaged products) take the product out of control altogether. Read the full text on Species+. || (¤ kg de chaque espèce inscrite par envoi pour #¤, instruments de musique finis, produits conditionnés pour la vente au détail) font sortir le produit du contrôle. Lisez le texte complet sur Species+. || (¤ kg de cada especie incluida por envío en #¤, instrumentos musicales acabados, productos envasados para la venta al por menor) dejan el producto fuera del control. Lea el texto completo en Species+.
+Based on Articles III to VII of the Convention and Resolution Conf. ¤ (Rev.) on permits and certificates. Screening guidance, not legal advice. || D'après les articles III à VII de la Convention et la résolution Conf. ¤ (Rev.) sur les permis et certificats. Aide au dépistage, pas un avis juridique. || Basado en los artículos III a VII de la Convención y la Resolución Conf. ¤ (Rev.) sobre permisos y certificados. Orientación para el cribado, no asesoramiento jurídico.
+Sawn wood || Bois sciés || Madera aserrada
+Wood chips || Copeaux || Astillas
+Powder || Poudre || Polvo
+¤, ¤ and others || ¤, ¤ et autres || ¤, ¤ y otros
+Seeds || Graines || Semillas
+Timbers || Bois || Maderas
+No annotation || Sans annotation || Sin anotación
+Open profile and end-grain photos || Ouvrir la fiche et les photos du bois de bout || Abrir la ficha y las fotos de la testa
+Now pick the product form || Choisissez maintenant la forme du produit || Elija ahora la forma del producto
+CITES documents required || Documents CITES exigés || Se exigen documentos CITES
+Ask for: || Demandez : || Pida:
+commercial trade is prohibited. Expect only pre-Convention, scientific or other non-commercial movements, each with both permits. || le commerce est interdit. N'attendez que des mouvements pré-Convention, scientifiques ou autres non commerciaux, chacun avec les deux permis. || el comercio con fines comerciales está prohibido. Espere solo movimientos preconvención, científicos u otros no comerciales, cada uno con ambos permisos.
+Take samples || Prélever des échantillons || Tomar muestras
+Print this result || Imprimer ce résultat || Imprimir este resultado
+Not controlled by CITES in this form || Non contrôlé par la CITES sous cette forme || No controlado por la CITES en esta forma
+to annotation #¤: all parts and derivatives. || à l'annotation #¤ : toutes les parties et tous les produits. || a la anotación #¤: todas las partes y derivados.
+originating in and exported from Mexico follows annotation #¤ (logs, sawn wood, veneer, plywood only). || originaire et exporté du Mexique suit l'annotation #¤ (grumes, bois sciés, placage, contreplaqué seulement). || originaria y exportada de México sigue la anotación #¤ (solo trozas, madera aserrada, chapa, contrachapado).
+Before you release: || Avant de libérer : || Antes de liberar:
+confirm the goods really are in this form and not mis-described (squared logs declared as "furniture parts", sawn wood as "transformed"). National timber-legality and export-ban laws may still apply. || confirmez que les marchandises sont bien sous cette forme et correctement décrites (grumes équarries déclarées « pièces de meubles », bois sciés déclarés « transformés »). Les lois nationales sur la légalité du bois et les interdictions d'exportation peuvent s'appliquer. || confirme que la mercancía está realmente en esta forma y bien descrita (trozas escuadradas declaradas como «partes de muebles», madera aserrada como «transformada»). Pueden aplicarse leyes nacionales de legalidad de la madera y prohibiciones de exportación.
+Depends on the conditions below || Selon les conditions ci-dessous || Depende de las condiciones siguientes
+Choose the exact species || Choisissez l'espèce exacte || Elija la especie exacta
+This entry carries more than one annotation (S. macrophylla #¤ (Neotropical populations); S. humilis #¤; S. mahagoni #¤). Pick the species from the list. || Cette fiche porte plusieurs annotations (S. macrophylla #¤ (populations néotropicales) ; S. humilis #¤ ; S. mahagoni #¤). Choisissez l'espèce dans la liste. || Esta ficha tiene más de una anotación (S. macrophylla #¤ (poblaciones neotropicales); S. humilis #¤; S. mahagoni #¤). Elija la especie de la lista.
+Not a listed timber name in this reference. Choose a name from the list, or look it up first. || Ce n'est pas un nom de bois inscrit dans cette référence. Choisissez un nom dans la liste, ou faites d'abord une recherche. || No es un nombre de madera incluida en esta referencia. Elija un nombre de la lista o búsquelo antes.
+What is CITES-listed in this country? || Qu'est-ce qui est inscrit à la CITES dans ce pays ? || ¿Qué está incluido en la CITES en este país?
+Tap a country on the map or pick it from the list. You get every listed species that grows there naturally, so you know what could legitimately originate from it. Pinch or use + and − to zoom; drag to move. || Touchez un pays sur la carte ou choisissez-le dans la liste. Vous obtenez toutes les espèces inscrites qui y poussent naturellement, donc ce qui peut légitimement en provenir. Pincez ou utilisez + et − pour zoomer ; faites glisser pour déplacer. || Toque un país en el mapa o elíjalo en la lista. Verá todas las especies incluidas que crecen allí de forma natural, es decir, lo que puede proceder legítimamente de él. Pellizque o use + y − para ampliar; arrastre para mover.
+Choose a country || Choisir un pays || Elija un país
+No country selected yet. || Aucun pays sélectionné. || Ningún país seleccionado.
+C. African Rep. || Rép. centrafr. || Rep. Centroafr.
+DR Congo || RD Congo || RD Congo
+UAE || ÉAU || EAU
+UK || R.-U. || R. U.
+USA || É.-U. || EE. UU.
+Listed timber taxa native to the country: || Taxons de bois inscrits présents naturellement dans le pays : || Taxones de madera incluidos nativos del país:
+Dots are small states and islands. || Les points sont de petits États et des îles. || Los puntos son Estados pequeños e islas.
+Filter by name or family || Filtrer par nom ou famille || Filtrar por nombre o familia
+Only this country || Seulement dans ce pays || Solo en este país
+Native distribution as recorded on Species+. A species can also be grown or re-exported elsewhere, and some listings cover only certain populations: open the species to check. || Répartition naturelle selon Species+. Une espèce peut aussi être cultivée ou réexportée ailleurs, et certaines inscriptions ne couvrent que certaines populations : ouvrez l'espèce pour vérifier. || Distribución natural según Species+. Una especie también puede cultivarse o reexportarse en otro lugar, y algunas inclusiones solo cubren ciertas poblaciones: abra la especie para comprobarlo.
+Idea! || Une idée ! || ¡Idea!
+Listed plants native to the country: || Plantes inscrites présentes naturellement dans le pays : || Plantas incluidas nativas del país:
+Showing the first ¤. Use the filter to narrow the list. || Affichage des ¤ premiers. Utilisez le filtre pour réduire la liste. || Se muestran los primeros ¤. Use el filtro para acortar la lista.
+Listed animals native to the country: || Animaux inscrits présents naturellement dans le pays : || Animales incluidos nativos del país:
+Compare your end-grain photo || Comparer votre photo du bois de bout || Compare su foto de la testa
+Put your photo beside the reference photos. This is a visual aid only: it does not identify the wood. Your photo is not uploaded. || Placez votre photo à côté des photos de référence. C'est une simple aide visuelle : elle n'identifie pas le bois. Votre photo n'est pas envoyée. || Ponga su foto junto a las fotos de referencia. Es solo una ayuda visual: no identifica la madera. Su foto no se sube a ningún sitio.
+Timber to compare with || Bois à comparer || Madera con la que comparar
+Pinch or use + and − to zoom, drag to move, and turn each picture until the rays run the same way. Magnification differs between photos, so zoom until the pores look a similar size, and check the stated scale. || Pincez ou utilisez + et − pour zoomer, faites glisser pour déplacer, et tournez chaque image jusqu'à ce que les rayons aillent dans le même sens. Le grossissement varie : zoomez jusqu'à ce que les pores aient une taille proche, et vérifiez l'échelle indiquée. || Pellizque o use + y − para ampliar, arrastre para mover y gire cada imagen hasta que los radios vayan en la misma dirección. El aumento varía entre fotos: amplíe hasta que los poros tengan un tamaño parecido y compruebe la escala indicada.
+Your photo || Votre photo || Su foto
+Your end-grain photograph || Votre photo du bois de bout || Su fotografía de la testa
+Cut the end grain clean, wet it, and photograph it through your lens. || Coupez proprement le bois de bout, mouillez-le et photographiez-le à travers votre loupe. || Corte limpia la testa, mójela y fotografíela a través de la lupa.
+Turn left || Tourner à gauche || Girar a la izquierda
+Turn right || Tourner à droite || Girar a la derecha
+Take photo || Prendre une photo || Hacer foto
+Choose photo || Choisir une photo || Elegir foto
+Add to inspection record || Ajouter au dossier d'inspection || Añadir al registro de inspección
+A photo taken from this button may not be saved in your photo library. For evidence, take it with the Camera app first, then choose it here and keep the original. || Une photo prise avec ce bouton peut ne pas être enregistrée dans votre photothèque. Pour une preuve, prenez-la d'abord avec l'appareil photo, puis choisissez-la ici et gardez l'original. || Una foto hecha con este botón puede no guardarse en su fototeca. Como prueba, hágala primero con la app Cámara, elíjala aquí y conserve el original.
+Reference || Référence || Referencia
+← Previous || ← Précédente || ← Anterior
+Next → || Suivante → || Siguiente →
+What to look for: || Ce qu'il faut chercher : || Qué buscar:
+Porosity: || Porosité : || Porosidad:
+Rays: || Rayons : || Radios:
+Ripple marks: || Plans ligneux étagés : || Estratificación:
+Heartwood: || Bois de cœur : || Duramen:
+Look-alikes to rule out: || Sosies à écarter : || Maderas parecidas que hay que descartar:
+Open full profile || Ouvrir la fiche complète || Abrir ficha completa
+Pore size: || Taille des pores : || Tamaño de los poros:
+Pore contents: || Contenu des pores : || Contenido de los poros:
+Parenchyma: || Parenchyme : || Parénquima:
+Drawing || Dessin || Dibujo
+This is a drawing, not a photograph. || Ceci est un dessin, pas une photographie. || Esto es un dibujo, no una fotografía.
+No ¤x photo that may legally be copied here has been found for this timber. || Aucune photo ¤x pouvant être légalement copiée ici n'a été trouvée pour ce bois. || No se ha encontrado para esta madera ninguna foto ¤x que pueda copiarse aquí legalmente.
+See the published photo on DELTA || Voir la photo publiée sur DELTA || Ver la foto publicada en DELTA
+(needs a connection). || (connexion nécessaire). || (necesita conexión).

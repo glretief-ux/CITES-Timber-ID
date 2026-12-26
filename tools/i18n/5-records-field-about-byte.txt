@@ -1,0 +1,389 @@
+// English || French || Spanish
+Inspection records || Dossiers d'inspection || Registros de inspección
+Note the species, photos, document checks and action taken, then export a PDF. Records stay on this device and are not uploaded. || Notez l'espèce, les photos, les vérifications de documents et les mesures prises, puis exportez un PDF. Les dossiers restent sur cet appareil et ne sont pas envoyés. || Anote la especie, las fotos, las comprobaciones de documentos y las medidas tomadas, y exporte un PDF. Los registros se quedan en este dispositivo y no se suben.
+New inspection record || Nouveau dossier d'inspection || Nuevo registro de inspección
+No records yet. || Aucun dossier. || Todavía no hay registros.
+Records are stored only in this browser on this device. They are not encrypted by this app or backed up, and clearing browser data deletes them. Export a PDF to keep a copy. || Les dossiers sont conservés uniquement dans ce navigateur, sur cet appareil. L'appli ne les chiffre pas et ne les sauvegarde pas ; effacer les données du navigateur les supprime. Exportez un PDF pour garder une copie. || Los registros se guardan solo en este navegador y en este dispositivo. La app no los cifra ni hace copia de seguridad, y borrar los datos del navegador los elimina. Exporte un PDF para conservar una copia.
+← All records || ← Tous les dossiers || ← Todos los registros
+Saved on this device || Enregistré sur cet appareil || Guardado en este dispositivo
+Inspection || Inspection || Inspección
+Case or reference number || Numéro de dossier ou de référence || Número de caso o referencia
+Date and time || Date et heure || Fecha y hora
+Place || Lieu || Lugar
+Officer || Agent || Agente
+Agency or unit || Service ou unité || Organismo o unidad
+Consignment as declared || Envoi tel que déclaré || Envío según lo declarado
+Name on the documents || Nom figurant sur les documents || Nombre en los documentos
+HS code declared || Code SH déclaré || Código SA declarado
+Quantity and units || Quantité et unités || Cantidad y unidades
+Country of origin declared || Pays d'origine déclaré || País de origen declarado
+Exporter || Exportateur || Exportador
+Importer or consignee || Importateur ou destinataire || Importador o destinatario
+Container, vehicle and seal numbers || Numéros de conteneur, véhicule et scellés || Números de contenedor, vehículo y precintos
+Species and CITES status || Espèce et statut CITES || Especie y situación CITES
+Species suspected or confirmed || Espèce suspectée ou confirmée || Especie sospechada o confirmada
+Enter a species and a product form to see what the listing controls. || Saisissez une espèce et une forme de produit pour voir ce que l'inscription contrôle. || Indique una especie y una forma de producto para ver qué controla la inclusión.
+What you saw (end-grain features, colour, smell, weight) || Ce que vous avez vu (bois de bout, couleur, odeur, poids) || Lo que vio (rasgos de la testa, color, olor, peso)
+Document checks || Vérification des documents || Comprobación de documentos
+Permit or certificate number || Numéro de permis ou de certificat || Número de permiso o certificado
+Issuing country || Pays émetteur || País emisor
+Date issued || Date de délivrance || Fecha de expedición
+Date of expiry || Date d'expiration || Fecha de caducidad
+Not checked || Non vérifié || Sin comprobar
+OK || OK || OK
+Problem || Problème || Problema
+Not applicable || Sans objet || No aplicable
+Issuing Management Authority is real: name, stamp, security stamp and control number || L'organe de gestion émetteur est réel : nom, cachet, timbre de sécurité et numéro de contrôle || La Autoridad Administrativa emisora es real: nombre, sello, estampilla de seguridad y número de control
+Scientific name and Appendix match the goods and the customs declaration || Le nom scientifique et l'Annexe correspondent aux marchandises et à la déclaration en douane || El nombre científico y el Apéndice coinciden con la mercancía y la declaración de aduana
+Quantity and units match the load || Quantité et unités conformes au chargement || Cantidad y unidades coinciden con la carga
+Country of origin, exporter and consignee match the transport documents || Pays d'origine, exportateur et destinataire conformes aux documents de transport || País de origen, exportador y destinatario coinciden con los documentos de transporte
+Product description matches a form the annotation covers || La description du produit correspond à une forme couverte par l'annotation || La descripción del producto corresponde a una forma cubierta por la anotación
+Permit not already used or cancelled || Permis non déjà utilisé ni annulé || Permiso no utilizado ni cancelado
+No unstamped alterations or erasures || Aucune modification ni rature sans cachet || Sin alteraciones ni tachaduras sin sellar
+Electronic permit verified with the issuing country || Permis électronique vérifié auprès du pays émetteur || Permiso electrónico verificado con el país emisor
+Any export quota for the species and year not exceeded || Quota d'exportation de l'espèce pour l'année non dépassé || Cupo de exportación de la especie para el año no superado
+Remarks on the documents || Remarques sur les documents || Observaciones sobre los documentos
+The record keeps a reduced copy. Keep your original photos as evidence: photos taken from this button may not be saved in your photo library. || Le dossier garde une copie réduite. Conservez vos photos originales comme preuves : les photos prises avec ce bouton peuvent ne pas être enregistrées dans votre photothèque. || El registro guarda una copia reducida. Conserve las fotos originales como prueba: las hechas con este botón pueden no guardarse en su fototeca.
+Choose photos || Choisir des photos || Elegir fotos
+Samples and action || Échantillons et mesures || Muestras y medidas
+Samples taken (sample and seal numbers) || Échantillons prélevés (numéros d'échantillon et de scellé) || Muestras tomadas (números de muestra y precinto)
+Action taken || Mesure prise || Medida tomada
+Released || Libéré || Liberado
+Held pending verification || Retenu en attente de vérification || Retenido a la espera de verificación
+Samples sent to a laboratory || Échantillons envoyés à un laboratoire || Muestras enviadas a un laboratorio
+Referred for investigation || Transmis pour enquête || Remitido para investigación
+Seized or detained || Saisi ou retenu || Decomisado o retenido
+Notes || Notes || Notas
+The PDF holds everything above, with the photos. Check it before you send it, and follow your agency's rules for case information. || Le PDF contient tout ce qui précède, avec les photos. Vérifiez-le avant de l'envoyer et respectez les règles de votre service sur les informations de dossier. || El PDF contiene todo lo anterior, con las fotos. Revíselo antes de enviarlo y siga las normas de su organismo sobre información de casos.
+Create PDF || Créer le PDF || Crear PDF
+Delete this record || Supprimer ce dossier || Eliminar este registro
+Now choose the product form. || Choisissez maintenant la forme du produit. || Elija ahora la forma del producto.
+Saved on this device at ¤:¤ || Enregistré sur cet appareil à ¤:¤ || Guardado en este dispositivo a las ¤:¤
+Photo ¤ || Photo ¤ || Foto ¤
+Caption: what and where || Légende : quoi et où || Pie de foto: qué y dónde
+Caption for photo ¤ || Légende de la photo ¤ || Pie de la foto ¤
+Remove photo ¤ || Retirer la photo ¤ || Quitar la foto ¤
+Timber inspection record || Dossier d'inspection de bois || Registro de inspección de madera
+Species recorded || Espèce notée || Especie anotada
+Screening result || Résultat du dépistage || Resultado del cribado
+Documents to ask for || Documents à demander || Documentos que hay que pedir
+Population covered || Population couverte || Población cubierta
+Checked ¤ December ¤. Confirm on speciesplus.net. || Vérifié le ¤ décembre ¤. Confirmez sur speciesplus.net. || Comprobado el ¤ de diciembre de ¤. Confirme en speciesplus.net.
+Listing data || Données d'inscription || Datos de inclusión
+What was seen || Observations || Lo que se vio
+Remarks || Remarques || Observaciones
+Samples || Échantillons || Muestras
+added || ajoutée le || añadida el
+file || fichier || archivo
+Signature || Signature || Firma
+Officer: ______________________________ Date: ______________ || Agent : ______________________________ Date : ______________ || Agente: ______________________________ Fecha: ______________
+Screening record, not evidence of species. A hand lens usually reaches genus or group. Confirm with a laboratory and the live CITES listing before enforcement action. || Dossier de dépistage, pas une preuve de l'espèce. Une loupe permet en général d'atteindre le genre ou le groupe. Confirmez avec un laboratoire et l'inscription CITES en vigueur avant toute mesure. || Registro de cribado, no prueba de la especie. Una lupa suele llegar al género o al grupo. Confirme con un laboratorio y el listado CITES vigente antes de actuar.
+Page || Page || Página
+of || sur || de
+PDF ready: || PDF prêt : || PDF listo:
+Download PDF || Télécharger le PDF || Descargar PDF
+Not a listed timber name in this reference. Choose a name from the list, or || Ce n'est pas un nom de bois inscrit dans cette référence. Choisissez un nom dans la liste, ou || No es un nombre de madera incluida en esta referencia. Elija un nombre de la lista o
+look it up || faites une recherche || búsquelo
+. It is still recorded as typed. || . Il est tout de même enregistré tel que saisi. || . Se guarda igualmente tal como se escribió.
+Looking for something? || Vous cherchez quelque chose ? || ¿Busca algo?
+Name not matched to a listed timber in this reference. || Nom ne correspondant à aucun bois inscrit de cette référence. || El nombre no corresponde a ninguna madera incluida de esta referencia.
+No species yet || Pas encore d'espèce || Sin especie todavía
+Delete all records || Supprimer tous les dossiers || Eliminar todos los registros
+Inspecting suspect timber || Inspecter un bois suspect || Inspeccionar madera sospechosa
+From the first look at the load to a sealed sample on its way to the laboratory. The aim is a defensible reason to hold or release, not a species name. || Du premier regard sur le chargement à l'échantillon scellé en route pour le laboratoire. Le but est d'avoir une raison défendable de retenir ou de libérer, pas un nom d'espèce. || Desde el primer vistazo a la carga hasta una muestra precintada camino del laboratorio. El objetivo es tener una razón defendible para retener o liberar, no un nombre de especie.
+Red flags || Signaux d'alerte || Señales de alerta
+Kit || Matériel || Equipo
+Procedure || Procédure || Procedimiento
+Quick tests || Tests rapides || Pruebas rápidas
+Sampling and custody || Échantillons et garde || Muestras y custodia
+What a laboratory can tell you || Ce qu'un laboratoire peut vous dire || Qué puede decirle un laboratorio
+Feature glossary || Glossaire des caractères || Glosario de rasgos
+Adding reference photos || Ajouter des photos de référence || Añadir fotos de referencia
+Red flags before you cut anything || Signaux d'alerte avant toute coupe || Señales de alerta antes de cortar nada
+On paper || Sur le papier || En los papeles
+Declared as an unlisted look-alike of a listed timber: merbau for doussié, "African padauk" from Asia, sapele or andiroba for mahogany, "other tropical wood" || Déclaré comme sosie non inscrit d'un bois inscrit : merbau pour doussié, « padouk d'Afrique » venant d'Asie, sapelli ou andiroba pour acajou, « autre bois tropical » || Declarada como madera parecida no incluida: merbau por doussié, «padauk africano» de Asia, sapelli o andiroba por caoba, «otra madera tropical»
+Genus only, a trade name only, or a scientific name that does not exist || Genre seul, nom commercial seul, ou nom scientifique inexistant || Solo el género, solo un nombre comercial o un nombre científico que no existe
+HS heading that sidesteps the annotation: squared logs as "furniture parts", sawn boards as HS ¤, logs as "poles" || Position SH qui contourne l'annotation : grumes équarries en « pièces de meubles », planches sciées en SH ¤, grumes en « poteaux » || Partida del SA que esquiva la anotación: trozas escuadradas como «partes de muebles», tablas aserradas como SA ¤, trozas como «postes»
+Origin outside the natural range, or routed through a country that does not grow the species || Origine hors de l'aire naturelle, ou passage par un pays où l'espèce ne pousse pas || Origen fuera del área natural, o ruta por un país donde la especie no crece
+Declared value far below the market price of the species; weight that does not fit the declared wood's density || Valeur déclarée très inférieure au prix du marché ; poids incompatible avec la densité du bois déclaré || Valor declarado muy por debajo del precio de mercado; peso que no encaja con la densidad de la madera declarada
+Permit number reused, expired, or issued for a different product, quantity or consignee || Numéro de permis réutilisé, expiré, ou délivré pour un autre produit, une autre quantité ou un autre destinataire || Número de permiso reutilizado, caducado o expedido para otro producto, cantidad o destinatario
+In the load || Dans le chargement || En la carga
+High-value dark or red heartwood hidden behind a facing layer of ordinary timber || Bois de cœur foncé ou rouge de grande valeur caché derrière une couche de bois ordinaire || Duramen oscuro o rojo de gran valor oculto tras una capa de madera corriente
+Mixed species under one description; markings, paint codes or log tags removed or over-painted || Espèces mélangées sous une seule description ; marques, codes de peinture ou étiquettes retirés ou recouverts || Especies mezcladas con una sola descripción; marcas, códigos de pintura o etiquetas retirados o repintados
+Logs squared or roughly "processed" to claim a finished-product exemption || Grumes équarries ou grossièrement « transformées » pour prétendre à l'exemption des produits finis || Trozas escuadradas o «procesadas» de forma tosca para acogerse a la exención de producto acabado
+Wood that sinks, smells sweet or spicy, bleeds colour when wet, or shows oily black streaks || Bois qui coule, sent le doux ou l'épice, déteint une fois mouillé, ou montre des veines noires grasses || Madera que se hunde, huele dulce o a especias, destiñe al mojarse o muestra vetas negras aceitosas
+Fresh sawdust of a different colour from the declared wood || Sciure fraîche d'une autre couleur que le bois déclaré || Serrín fresco de color distinto al de la madera declarada
+Containers from ports and exporters named in earlier seizures or CITES alerts || Conteneurs venant de ports et d'exportateurs cités dans des saisies antérieures ou des alertes CITES || Contenedores de puertos y exportadores citados en decomisos anteriores o alertas CITES
+¤x hand lens, ideally lit, or a phone with a clip-on macro lens || Loupe ¤x, si possible éclairée, ou téléphone avec objectif macro à clip || Lupa ¤x, mejor con luz, o teléfono con lente macro de pinza
+New single-edge razor blades or a snap-off knife || Lames de rasoir neuves à un tranchant ou cutter || Cuchillas nuevas de un filo o cúter
+Water spray bottle and a small brush || Vaporisateur d'eau et petite brosse || Pulverizador de agua y cepillo pequeño
+Millimetre scale for photographs || Échelle millimétrique pour les photos || Escala milimétrica para las fotos
+Sample bags, labels, marker, evidence seals || Sachets, étiquettes, marqueur, scellés || Bolsas para muestras, etiquetas, rotulador, precintos
+Gloves and dust mask: rosewood, cocobolo and ipê dust sensitise skin and lungs || Gants et masque antipoussière : les poussières de palissandre, cocobolo et ipé sensibilisent la peau et les poumons || Guantes y mascarilla antipolvo: el polvo de palisandro, cocobolo e ipé sensibiliza la piel y los pulmones
+Optional: ¤ nm UV torch, ¤% ammonia or sodium hydroxide, clear cup for water tests || En option : lampe UV ¤ nm, ammoniaque ou soude à ¤ %, gobelet transparent pour les tests à l'eau || Opcional: linterna UV de ¤ nm, amoníaco o hidróxido de sodio al ¤ %, vaso transparente para pruebas de agua
+This reference saved on your phone (it works offline after one visit) || Cette référence enregistrée sur votre téléphone (elle fonctionne hors ligne après une visite) || Esta referencia guardada en el teléfono (funciona sin conexión tras una visita)
+Record the load as found || Consigner le chargement tel que trouvé || Registrar la carga tal como se encuentra
+Photograph the container or stack, seals, markings, tags and every document before anything moves. Note date, time, place, officer, declared species, HS code, origin and permit numbers. || Photographiez le conteneur ou la pile, les scellés, marques, étiquettes et tous les documents avant de déplacer quoi que ce soit. Notez date, heure, lieu, agent, espèce déclarée, code SH, origine et numéros de permis. || Fotografíe el contenedor o la pila, los precintos, marcas, etiquetas y todos los documentos antes de mover nada. Anote fecha, hora, lugar, agente, especie declarada, código SA, origen y números de permiso.
+Choose the spot || Choisir l'endroit || Elegir el punto
+Use the end grain: the cut end of a log, plank or block. Pick sound heartwood. Avoid sapwood, stain, paint, decay and cracks. On finished goods use a hidden edge and record any mark you make. || Utilisez le bois de bout : l'extrémité coupée d'une grume, planche ou pièce. Choisissez du bois de cœur sain. Évitez aubier, taches, peinture, pourriture et fentes. Sur un produit fini, utilisez une arête cachée et notez toute marque faite. || Use la testa: el extremo cortado de una troza, tabla o bloque. Elija duramen sano. Evite albura, manchas, pintura, pudrición y grietas. En productos acabados use un borde oculto y anote cualquier marca que haga.
+Cut a clean surface || Couper une surface nette || Cortar una superficie limpia
+Hold the blade low and make one smooth slicing cut across about one square centimetre. Repeat until the surface shines. Sawn and sanded surfaces hide the pores. Then wet it lightly. || Tenez la lame à plat et faites une seule coupe lisse sur environ un centimètre carré. Recommencez jusqu'à ce que la surface brille. Le sciage et le ponçage cachent les pores. Mouillez ensuite légèrement. || Mantenga la hoja baja y haga un corte suave en un centímetro cuadrado aproximadamente. Repita hasta que la superficie brille. Las superficies aserradas o lijadas ocultan los poros. Después moje ligeramente.
+Read the end grain in a fixed order || Lire le bois de bout dans un ordre fixe || Leer la testa en un orden fijo
+Pores present or not. Pore pattern across the ring. Pore size and number. Pore contents. Pale tissue around the pores. Rays. Then turn to the side face for ripple marks. In softwoods look for resin canals. Use the same words as the || Présence ou non de pores. Répartition dans le cerne. Taille et nombre. Contenu. Tissu clair autour des pores. Rayons. Puis passez à la face latérale pour les plans ligneux étagés. Chez les résineux, cherchez les canaux résinifères. Employez les mêmes mots que la || Poros presentes o no. Patrón en el anillo. Tamaño y número. Contenido. Tejido claro alrededor de los poros. Radios. Después mire la cara lateral para ver la estratificación. En coníferas busque canales resiníferos. Use las mismas palabras que la
+¤x key || clé ¤x || clave ¤x
+Note what the hand tells you || Noter ce que dit la main || Anotar lo que dice la mano
+Heartwood and sapwood colour, weight, smell of the fresh cut, oily feel. || Couleur du cœur et de l'aubier, poids, odeur de la coupe fraîche, toucher gras. || Color de duramen y albura, peso, olor del corte fresco, tacto aceitoso.
+Run the features through the || Passer les caractères dans la || Pasar los rasgos por la
+key || clé || clave
+, open the candidate profiles and compare with the photographs. Read the look-alikes for each candidate. || , ouvrez les fiches des candidats et comparez avec les photos. Lisez les sosies de chaque candidat. || , abra las fichas de las candidatas y compare con las fotografías. Lea las maderas parecidas de cada una.
+Decide || Décider || Decidir
+Features fit a listed timber and documents are missing or do not match: hold and send samples. Features do not fit the declared species: treat as mis-declaration. Check the || Les caractères correspondent à un bois inscrit et les documents manquent ou ne concordent pas : retenez et envoyez des échantillons. Les caractères ne correspondent pas à l'espèce déclarée : traitez comme fausse déclaration. Consultez la || Los rasgos encajan con una madera incluida y faltan documentos o no coinciden: retenga y envíe muestras. Los rasgos no encajan con la especie declarada: trátelo como declaración falsa. Consulte la
+before you conclude that a document is required. || avant de conclure qu'un document est exigé. || antes de concluir que hace falta un documento.
+Photograph and sample || Photographier et échantillonner || Fotografiar y tomar muestras
+Photograph the cut surface dry and wet with the scale in view, then take samples as set out below. || Photographiez la surface coupée sèche puis mouillée avec l'échelle visible, puis prélevez comme indiqué ci-dessous. || Fotografíe la superficie cortada en seco y mojada con la escala a la vista, y tome muestras como se indica abajo.
+Test || Test || Prueba
+How || Comment || Cómo
+A positive result points to || Un résultat positif oriente vers || Un resultado positivo apunta a
+Lapachol || Lapachol || Lapachol
+One drop of ¤% ammonia or sodium hydroxide on yellow pore deposits || Une goutte d'ammoniaque ou de soude à ¤ % sur les dépôts jaunes des pores || Una gota de amoníaco o hidróxido de sodio al ¤ % sobre los depósitos amarillos de los poros
+Turns deep red: || Vire au rouge foncé : || Se vuelve rojo intenso:
+(ipê) || (ipé) || (ipé)
+Water colour || Couleur de l'eau || Color del agua
+Shavings in clear water for five minutes || Copeaux dans de l'eau claire pendant cinq minutes || Virutas en agua clara durante cinco minutos
+Red or orange water: || Eau rouge ou orange : || Agua roja o naranja:
+and other dye woods || et autres bois de teinture || y otras maderas tintóreas
+Float || Flottaison || Flotación
+Small heartwood chip in water || Petit copeau de bois de cœur dans l'eau || Astilla pequeña de duramen en agua
+Sinks: density above 1,000 kg/m³, such as red sanders, African blackwood, || Coule : densité supérieure à 1 000 kg/m³, comme le santal rouge, l'ébène du Mozambique, || Se hunde: densidad superior a 1000 kg/m³, como sándalo rojo, granadillo africano,
+, ipê, cumaru || , ipé, cumaru || , ipé, cumarú
+UV light || Lumière UV || Luz UV
+¤ nm torch on a fresh cut or on the water extract || Lampe ¤ nm sur une coupe fraîche ou sur l'extrait aqueux || Linterna de ¤ nm sobre un corte fresco o el extracto acuoso
+Separates some look-alikes. Compare only against a known reference. || Sépare certains sosies. Ne comparez qu'à une référence connue. || Separa algunas maderas parecidas. Compare solo con una referencia conocida.
+Smoulder || Combustion lente || Combustión lenta
+Glowing sliver, outdoors || Éclat incandescent, à l'extérieur || Astilla incandescente, al aire libre
+Strong sweet incense: agarwood ( || Encens fort et doux : bois d'agar ( || Incienso fuerte y dulce: madera de agar (
+These tests support a suspicion. None of them identifies a species. || Ces tests étayent un soupçon. Aucun n'identifie une espèce. || Estas pruebas apoyan una sospecha. Ninguna identifica una especie.
+Sampling and chain of custody || Échantillonnage et chaîne de possession || Toma de muestras y cadena de custodia
+What to take || Que prélever || Qué tomar
+Wood anatomy: || Anatomie du bois : || Anatomía de la madera:
+a heartwood block about ¤ x ¤ x ¤ cm, or a sliver ¤ cm long || un bloc de bois de cœur d'environ ¤ x ¤ x ¤ cm, ou un éclat de ¤ cm de long || un bloque de duramen de unos ¤ x ¤ x ¤ cm, o una astilla de ¤ cm de largo
+DNA: || ADN : || ADN:
+clean heartwood shavings drilled into a new bag, away from treated or weathered surfaces. Change blade and gloves between samples. || copeaux propres de bois de cœur percés dans un sachet neuf, loin des surfaces traitées ou altérées. Changez de lame et de gants entre deux échantillons. || virutas limpias de duramen taladradas en una bolsa nueva, lejos de superficies tratadas o expuestas. Cambie de cuchilla y guantes entre muestras.
+Mass spectrometry or infrared: || Spectrométrie de masse ou infrarouge : || Espectrometría de masas o infrarrojo:
+matchstick-sized heartwood splinters || éclats de bois de cœur de la taille d'une allumette || astillas de duramen del tamaño de una cerilla
+Sample enough pieces to represent the load: every distinct colour, size class and marking, and pieces from the middle of the stack as well as the outside || Échantillonnez assez de pièces pour représenter le chargement : chaque couleur, classe de taille et marque distincte, et des pièces du milieu de la pile comme de l'extérieur || Tome suficientes piezas para representar la carga: cada color, tamaño y marca distintos, y piezas del centro de la pila además del exterior
+Keep a duplicate of every sample || Gardez un double de chaque échantillon || Guarde un duplicado de cada muestra
+Custody || Garde || Custodia
+One bag per sample, sealed, with case number, sample number, date, place and officer || Un sachet par échantillon, scellé, avec numéro de dossier, numéro d'échantillon, date, lieu et agent || Una bolsa por muestra, precintada, con número de caso, número de muestra, fecha, lugar y agente
+Mark the sampled piece with the same number and photograph it in place || Marquez la pièce échantillonnée du même numéro et photographiez-la en place || Marque la pieza muestreada con el mismo número y fotografíela en su sitio
+Log every transfer: who, when, why, seal number intact || Consignez chaque transfert : qui, quand, pourquoi, numéro de scellé intact || Registre cada traspaso: quién, cuándo, por qué, número de precinto intacto
+Store dry and cool. Never use plastic for wet wood going to DNA analysis: use paper || Conservez au sec et au frais. Jamais de plastique pour du bois humide destiné à l'ADN : utilisez du papier || Guarde en lugar seco y fresco. Nunca use plástico para madera húmeda destinada a ADN: use papel
+Tell the laboratory the declared species and the suspected species, and ask which question they can answer || Indiquez au laboratoire l'espèce déclarée et l'espèce soupçonnée, et demandez à quelle question il peut répondre || Indique al laboratorio la especie declarada y la sospechada, y pregunte a qué cuestión puede responder
+Method || Méthode || Método
+Usually answers || Répond en général à || Suele responder a
+Limits || Limites || Límites
+Wood anatomy (microscope) || Anatomie du bois (microscope) || Anatomía de la madera (microscopio)
+Genus, sometimes a species group || Genre, parfois un groupe d'espèces || Género, a veces un grupo de especies
+Rarely separates species within || Sépare rarement les espèces de || Rara vez separa especies dentro de
+DART-TOF mass spectrometry || Spectrométrie de masse DART-TOF || Espectrometría de masas DART-TOF
+Species within a genus, where reference spectra exist || Espèces d'un genre, si des spectres de référence existent || Especies de un género, si hay espectros de referencia
+Needs heartwood and a reference library for the species || Exige du bois de cœur et une bibliothèque de référence pour l'espèce || Necesita duramen y una biblioteca de referencia para la especie
+DNA barcoding and genetic markers || Code-barres ADN et marqueurs génétiques || Códigos de barras de ADN y marcadores genéticos
+Species, and for some timbers the region of origin || Espèce et, pour certains bois, région d'origine || Especie y, en algunas maderas, región de origen
+DNA is degraded in old, heated or treated wood || L'ADN est dégradé dans le bois ancien, chauffé ou traité || El ADN está degradado en madera vieja, calentada o tratada
+Stable isotopes || Isotopes stables || Isótopos estables
+Whether the declared region of harvest is plausible || Si la région de récolte déclarée est plausible || Si la región de extracción declarada es verosímil
+Needs reference maps for that species || Exige des cartes de référence pour l'espèce || Necesita mapas de referencia de esa especie
+Near-infrared spectroscopy || Spectroscopie proche infrarouge || Espectroscopía de infrarrojo cercano
+Fast screening between known species || Tri rapide entre espèces connues || Cribado rápido entre especies conocidas
+Depends on calibration with verified samples || Dépend d'un étalonnage avec des échantillons vérifiés || Depende de la calibración con muestras verificadas
+Finding a laboratory: || Trouver un laboratoire : || Encontrar un laboratorio:
+. Identification manuals and keys: || . Manuels et clés d'identification : || . Manuales y claves de identificación:
+CITES timber identification repository || Répertoire CITES d'identification des bois || Repositorio CITES de identificación de maderas
+. Forensic standards: UNODC || . Normes médico-légales : ONUDC || . Normas forenses: UNODC
+What each term looks like on end grain at ¤x. The links open a drawing of a listed timber that shows it well. || À quoi ressemble chaque terme sur le bois de bout au ¤x. Les liens ouvrent le dessin d'un bois inscrit qui le montre bien. || Cómo se ve cada término en la testa a ¤x. Los enlaces abren el dibujo de una madera incluida que lo muestra bien.
+Feature || Caractère || Rasgo
+What you see || Ce que vous voyez || Lo que se ve
+Example || Exemple || Ejemplo
+Softwood || Résineux || Conífera
+No pores. A uniform mass of tiny cells with growth rings and very fine rays. || Pas de pores. Une masse uniforme de minuscules cellules, avec cernes et rayons très fins. || Sin poros. Masa uniforme de células diminutas con anillos de crecimiento y radios muy finos.
+Scattered small dots, mostly in the darker latewood. Pines, spruces, larches and Douglas fir only. || Petits points épars, surtout dans le bois final plus foncé. Pins, épicéas, mélèzes et douglas seulement. || Puntitos dispersos, sobre todo en la madera tardía más oscura. Solo pinos, píceas, alerces y abeto de Douglas.
+Vesselless hardwood || Feuillu sans vaisseaux || Frondosa sin vasos
+No pores, but rays wider than any softwood's. || Pas de pores, mais des rayons plus larges que ceux de tout résineux. || Sin poros, pero con radios más anchos que los de cualquier conífera.
+Diffuse porous || Pores diffus || Porosidad difusa
+Pores about the same size across the whole growth ring. || Pores à peu près de même taille dans tout le cerne. || Poros de tamaño parecido en todo el anillo.
+Semi-ring porous || Semi-poreux || Porosidad semianular
+Pores larger at the start of the ring, shrinking gradually. || Pores plus grands au début du cerne, diminuant peu à peu. || Poros mayores al inicio del anillo, que disminuyen poco a poco.
+Ring porous || Zone poreuse || Porosidad anular
+A band of large pores at the start of the ring, then an abrupt change to small ones. || Une bande de grands pores au début du cerne, puis un passage brusque à de petits. || Una banda de poros grandes al inicio del anillo y luego un cambio brusco a pequeños.
+Radial multiples || Files radiales || Múltiples radiales
+Pores in short chains of two to five, pointing along the rays. || Pores en courtes files de deux à cinq, dans le sens des rayons. || Poros en cadenas cortas de dos a cinco, en la dirección de los radios.
+Tyloses || Thylles || Tílides
+Pores plugged with shiny froth. || Pores bouchés par une mousse brillante. || Poros taponados con espuma brillante.
+White oaks || Chênes blancs || Robles blancos
+Deposits || Dépôts || Depósitos
+Coloured material in pores: yellow (ipê, || Matière colorée dans les pores : jaune (ipé, || Material coloreado en los poros: amarillo (ipé,
+), white ( || ), blanc ( || ), blanco (
+, iroko), dark gum (rosewoods, mahoganies). || , iroko), gomme foncée (palissandres, acajous). || , iroko), goma oscura (palisandros, caobas).
+Vasicentric parenchyma || Parenchyme vasicentrique || Parénquima vasicéntrico
+A pale halo right round the pore. || Un halo clair tout autour du pore. || Un halo claro alrededor del poro.
+Aliform parenchyma || Parenchyme aliforme || Parénquima aliforme
+A halo with side wings, like an eye or lozenge. || Un halo à ailes latérales, en œil ou en losange. || Un halo con alas laterales, como un ojo o un rombo.
+Confluent parenchyma || Parenchyme confluent || Parénquima confluente
+Wings of neighbouring pores joined into short bands. || Ailes de pores voisins réunies en courtes bandes. || Alas de poros vecinos unidas en bandas cortas.
+Banded parenchyma || Parenchyme en bandes || Parénquima en bandas
+Continuous pale lines, often wavy, running across the rays independent of the pores. || Lignes claires continues, souvent ondulées, traversant les rayons indépendamment des pores. || Líneas claras continuas, a menudo onduladas, que cruzan los radios sin relación con los poros.
+Marginal parenchyma || Parenchyme marginal || Parénquima marginal
+A single pale line along the growth-ring boundary. || Une seule ligne claire le long de la limite du cerne. || Una sola línea clara a lo largo del límite del anillo.
+Reticulate parenchyma || Parenchyme réticulé || Parénquima reticulado
+Very fine short lines forming a net with the rays. || Lignes courtes et très fines formant un réseau avec les rayons. || Líneas cortas muy finas que forman una red con los radios.
+Lines running from pith to bark. Fine: barely visible. Broad: obvious bands, as in oak. || Lignes allant de la moelle à l'écorce. Fins : à peine visibles. Larges : bandes évidentes, comme chez le chêne. || Líneas que van de la médula a la corteza. Finos: apenas visibles. Anchos: bandas evidentes, como en el roble.
+Ripple marks || Plans ligneux étagés || Estratificación
+On the side (tangential) face: fine, evenly spaced horizontal lines, like a ruler. || Sur la face latérale (tangentielle) : fines lignes horizontales régulières, comme une règle graduée. || En la cara lateral (tangencial): líneas horizontales finas y regulares, como una regla.
+Rosewoods, || Palissandres, || Palisandros,
+, ipê, cumaru, || , ipé, cumaru, || , ipé, cumarú,
+Included phloem || Phloème inclus || Floema incluido
+Islands of soft dark tissue scattered through the wood. || Îlots de tissu tendre et foncé dispersés dans le bois. || Islas de tejido blando y oscuro dispersas en la madera.
+Adding your own reference photographs || Ajouter vos propres photos de référence || Añadir sus propias fotos de referencia
+Photographs from verified specimens (xylarium samples, laboratory-confirmed seizures) appear first on each profile. Only add images you own or that carry an open licence. || Les photos de spécimens vérifiés (échantillons de xylothèque, saisies confirmées en laboratoire) apparaissent en premier sur chaque fiche. N'ajoutez que des images qui vous appartiennent ou sous licence libre. || Las fotos de especímenes verificados (muestras de xiloteca, decomisos confirmados en laboratorio) aparecen primero en cada ficha. Añada solo imágenes propias o con licencia abierta.
+Cut or sand the end grain of confirmed heartwood. Field of view about ¤ to ¤ mm at ¤x. || Coupez ou poncez le bois de bout de bois de cœur confirmé. Champ d'environ ¤ à ¤ mm au ¤x. || Corte o lije la testa de duramen confirmado. Campo de visión de unos ¤ a ¤ mm a ¤x.
+Even light from a low angle, no glare. Take one dry and one wet. Include a millimetre scale. Keep the rays vertical. || Lumière uniforme et rasante, sans reflet. Une photo sèche et une mouillée. Incluez une échelle millimétrique. Gardez les rayons verticaux. || Luz uniforme desde un ángulo bajo, sin reflejos. Una foto en seco y otra mojada. Incluya una escala milimétrica. Mantenga los radios verticales.
+Upload the file to || Déposez le fichier dans || Suba el archivo a
+in the repository and add a row to || du dépôt et ajoutez une ligne à || en el repositorio y añada una fila a
+with magnification, specimen source and number, photographer and licence. || avec le grossissement, la source et le numéro du spécimen, le photographe et la licence. || con aumento, origen y número del espécimen, fotógrafo y licencia.
+The site rebuilds itself and shows the photograph on the profile. || Le site se reconstruit seul et affiche la photo sur la fiche. || El sitio se reconstruye solo y muestra la foto en la ficha.
+Open the photo folders in the repository || Ouvrir les dossiers de photos du dépôt || Abrir las carpetas de fotos del repositorio
+DELTA keys for CITES timbers || Clés DELTA pour les bois CITES || Claves DELTA para maderas CITES
+Direct links to the CITESwoodID descriptions on DELTA-Intkey: each page has the ¤x end-grain photograph, the full description and the features used in the identification key. || Liens directs vers les descriptions CITESwoodID sur DELTA-Intkey : chaque page contient la photo ¤x du bois de bout, la description complète et les caractères utilisés dans la clé. || Enlaces directos a las descripciones de CITESwoodID en DELTA-Intkey: cada página tiene la foto ¤x de la testa, la descripción completa y los rasgos usados en la clave.
+Open the interactive key || Ouvrir la clé interactive || Abrir la clave interactiva
+Character list and notes || Liste des caractères et notes || Lista de caracteres y notas
+Filter by scientific or trade name || Filtrer par nom scientifique ou commercial || Filtrar por nombre científico o comercial
+Listed timber || Bois inscrit || Madera incluida
+DELTA description (opens delta-intkey.com) || Description DELTA (ouvre delta-intkey.com) || Descripción DELTA (abre delta-intkey.com)
+Look-alikes that are not CITES-listed || Sosies non inscrits à la CITES || Maderas parecidas no incluidas en la CITES
+DELTA also describes the woods most often confused with listed timbers. Compare these when the declared name is one of them. || DELTA décrit aussi les bois le plus souvent confondus avec les bois inscrits. Comparez-les lorsque le nom déclaré est l'un d'eux. || DELTA también describe las maderas que más se confunden con las incluidas. Compárelas cuando el nombre declarado sea una de ellas.
+CITESwoodID: Richter H.G., Gembruch K., Koch G. (¤ onwards), Thünen Institute, version ¤ April ¤. The photographs on DELTA are copyright of the Thünen Institute and may not be redistributed without its permission, so this site links to them instead of copying them. || CITESwoodID : Richter H.G., Gembruch K., Koch G. (depuis ¤), Institut Thünen, version du ¤ avril ¤. Les photos de DELTA sont protégées par le droit d'auteur de l'Institut Thünen et ne peuvent être rediffusées sans son accord ; ce site renvoie donc vers elles sans les copier. || CITESwoodID: Richter H.G., Gembruch K., Koch G. (desde ¤), Instituto Thünen, versión del ¤ de abril de ¤. Las fotos de DELTA tienen derechos de autor del Instituto Thünen y no pueden redistribuirse sin su permiso, por lo que este sitio las enlaza sin copiarlas.
+No DELTA description. Use the || Pas de description DELTA. Utilisez la || Sin descripción DELTA. Use la
+interactive key || clé interactive || clave interactiva
+¤ of ¤ timbers || ¤ bois sur ¤ || ¤ de ¤ maderas
+Sources, limits and credits || Sources, limites et crédits || Fuentes, límites y créditos
+Where the listing data and photographs come from, how current they are, and what this reference cannot do. || D'où viennent les données d'inscription et les photos, leur date, et ce que cette référence ne peut pas faire. || De dónde vienen los datos de inclusión y las fotografías, qué fecha tienen y qué no puede hacer esta referencia.
+What this is || Ce que c'est || Qué es esto
+An independent, open reference that helps customs, police, forestry and border officers screen timber against the CITES Appendices. It is not an official publication of the CITES Secretariat or of any government, and it carries no agency's endorsement. || Une référence libre et indépendante qui aide douaniers, policiers, forestiers et gardes-frontières à dépister les bois au regard des Annexes CITES. Ce n'est pas une publication officielle du Secrétariat CITES ni d'un gouvernement, et aucun service ne la cautionne. || Una referencia abierta e independiente que ayuda a agentes de aduanas, policía, forestales y de fronteras a cribar maderas con los Apéndices de la CITES. No es una publicación oficial de la Secretaría CITES ni de ningún gobierno, y no cuenta con el respaldo de ningún organismo.
+Limits. || Limites. || Límites.
+End-grain features seen with a hand lens usually identify wood to genus or species group. They do not prove species. Listings, annotations, quotas and trade suspensions change. Before any enforcement action, confirm the listing on Species+ and have the wood identified by a qualified laboratory. || Les caractères du bois de bout vus à la loupe donnent en général le genre ou un groupe d'espèces. Ils ne prouvent pas l'espèce. Inscriptions, annotations, quotas et suspensions changent. Avant toute mesure, confirmez l'inscription sur Species+ et faites identifier le bois par un laboratoire qualifié. || Los rasgos de la testa vistos con lupa suelen identificar el género o un grupo de especies. No prueban la especie. Las inclusiones, anotaciones, cupos y suspensiones cambian. Antes de actuar, confirme la inclusión en Species+ y haga identificar la madera por un laboratorio cualificado.
+Changes since CoP¤ reflected here || Changements depuis la CoP¤ pris en compte || Cambios desde la CoP¤ recogidos aquí
+Other listed trees without a timber profile || Autres arbres inscrits sans fiche bois || Otros árboles incluidos sin ficha de madera
+Identification entries (CSV) || Fiches d'identification (CSV) || Fichas de identificación (CSV)
+Every listed tree species with annotation and distribution (CSV) || Toutes les espèces d'arbres inscrites avec annotation et répartition (CSV) || Todas las especies de árboles incluidas con anotación y distribución (CSV)
+Full data (JSON) || Données complètes (JSON) || Datos completos (JSON)
+Photograph credits || Crédits photo || Créditos fotográficos
+Photographs were resized and compressed from the originals. Adapted images are shared under the same licence as their source. || Les photos ont été réduites et compressées à partir des originaux. Les images adaptées sont partagées sous la même licence que leur source. || Las fotos se han reducido y comprimido a partir de los originales. Las imágenes adaptadas se comparten con la misma licencia que su fuente.
+The ¤D artwork on the buttons and page headers was made for this reference. Its wood surfaces are recoloured from GOIMAI photographs ( || Les illustrations ¤D des boutons et des en-têtes ont été créées pour cette référence. Leurs surfaces de bois sont recolorées à partir de photos GOIMAI ( || Las ilustraciones ¤D de los botones y encabezados se hicieron para esta referencia. Sus superficies de madera están recoloreadas a partir de fotos de GOIMAI (
+), so the artwork is shared under CC BY-SA ¤. It is illustration only: do not compare a sample with it. || ), elles sont donc partagées sous CC BY-SA ¤. Simple illustration : n'y comparez pas un échantillon. || ), por lo que se comparten con licencia CC BY-SA ¤. Es solo ilustración: no compare una muestra con ella.
+Timbers still without an open photograph || Bois encore sans photo libre || Maderas todavía sin foto abierta
+Most published end-grain atlases (CITESwoodID, The Wood Database, InsideWood, Pl@ntWood) are copyright. This reference links to them from each profile and does not copy them. || La plupart des atlas publiés de bois de bout (CITESwoodID, The Wood Database, InsideWood, Pl@ntWood) sont protégés par le droit d'auteur. Cette référence y renvoie depuis chaque fiche sans les copier. || La mayoría de los atlas publicados de testas (CITESwoodID, The Wood Database, InsideWood, Pl@ntWood) tienen derechos de autor. Esta referencia los enlaza desde cada ficha y no los copia.
+References || Références || Referencias
+(UNEP-WCMC and CITES Secretariat): listings, annotations, distributions || (UNEP-WCMC et Secrétariat CITES) : inscriptions, annotations, répartitions || (UNEP-WCMC y Secretaría CITES): inclusiones, anotaciones, distribuciones
+CITES Appendices I, II and III || Annexes CITES I, II et III || Apéndices I, II y III de la CITES
+text of the Convention || texte de la Convention || texto de la Convención
+Licence and use || Licence et utilisation || Licencia y uso
+Code: MIT. Text and data compiled for this reference: CC BY ¤. Photographs keep the licence shown beside each one. Typeface: IBM Plex Sans, SIL Open Font Licence. The site stores nothing about you; a cookie-free counter records page visits. || Code : MIT. Textes et données compilés pour cette référence : CC BY ¤. Les photos gardent la licence indiquée à côté de chacune. Police : IBM Plex Sans, SIL Open Font License. Le site ne conserve rien sur vous ; un compteur sans cookies enregistre les visites. || Código: MIT. Textos y datos compilados para esta referencia: CC BY ¤. Las fotos conservan la licencia indicada junto a cada una. Tipografía: IBM Plex Sans, SIL Open Font License. El sitio no guarda nada sobre usted; un contador sin cookies registra las visitas.
+Corrections and photographs of verified specimens are welcome through the || Corrections et photos de spécimens vérifiés sont bienvenues via le || Las correcciones y fotos de especímenes verificados son bienvenidas a través del
+repository || dépôt || repositorio
+CITES Appendices in force from ¤ March ¤ (amendments adopted at CoP¤, Samarkand, ¤ Nov - ¤ Dec ¤), checked against the official Appendices and the Species+ export of ¤-¤-¤. Checked ¤ December ¤. ¤ listed tree taxa are grouped into ¤ identification entries, because species within a genus usually cannot be told apart with a hand lens. || Annexes CITES en vigueur depuis le ¤ mars ¤ (amendements adoptés à la CoP¤, Samarcande, ¤ nov. - ¤ déc. ¤), vérifiées avec les Annexes officielles et l'export Species+ du ¤-¤-¤. Vérifié le ¤ décembre ¤. ¤ taxons d'arbres inscrits sont regroupés en ¤ fiches, car les espèces d'un genre ne se distinguent généralement pas à la loupe. || Apéndices de la CITES en vigor desde el ¤ de marzo de ¤ (enmiendas adoptadas en la CoP¤, Samarcanda, ¤ nov. - ¤ dic. ¤), comprobados con los Apéndices oficiales y la exportación de Species+ del ¤-¤-¤. Comprobado el ¤ de diciembre de ¤. ¤ taxones de árboles incluidos se agrupan en ¤ fichas, porque las especies de un género normalmente no se distinguen con lupa.
+Podocarpus parlatorei transferred from Appendix I to Appendix II with a zero export quota for wild-taken specimens for commercial purposes (in force ¤ March ¤). || Podocarpus parlatorei transféré de l'Annexe I à l'Annexe II avec un quota d'exportation zéro pour les spécimens prélevés dans la nature à des fins commerciales (en vigueur le ¤ mars ¤). || Podocarpus parlatorei transferida del Apéndice I al II con cupo de exportación cero para especímenes silvestres con fines comerciales (en vigor el ¤ de marzo de ¤).
+Paubrasilia echinata (pernambuco) stays in Appendix II with a revised annotation #¤ and a zero quota for wild-harvested specimens in commercial trade. || Paubrasilia echinata (pernambouc) reste à l'Annexe II avec une annotation #¤ révisée et un quota zéro pour les spécimens prélevés dans la nature faisant l'objet de commerce. || Paubrasilia echinata (pernambuco) sigue en el Apéndice II con la anotación #¤ revisada y cupo cero para especímenes silvestres en el comercio comercial.
+Proposals to remove Central African populations of Afzelia bipindensis and Pterocarpus soyauxii from Appendix II were rejected: both stay listed. || Les propositions de retirer de l'Annexe II les populations d'Afrique centrale d'Afzelia bipindensis et de Pterocarpus soyauxii ont été rejetées : les deux restent inscrites. || Las propuestas de retirar del Apéndice II las poblaciones de África central de Afzelia bipindensis y Pterocarpus soyauxii fueron rechazadas: ambas siguen incluidas.
+Commiphora wightii (guggul, a resin tree, not timber) added to Appendix II with annotation #¤. || Commiphora wightii (guggul, arbre à résine, pas un bois) ajouté à l'Annexe II avec l'annotation #¤. || Commiphora wightii (guggul, árbol de resina, no maderero) añadida al Apéndice II con la anotación #¤.
+Platymiscium pleiostachyum is now listed under the name Platymiscium parviflorum. || Platymiscium pleiostachyum est désormais inscrit sous le nom Platymiscium parviflorum. || Platymiscium pleiostachyum figura ahora con el nombre Platymiscium parviflorum.
+Balmea stormiae (App. I, Mexico/Central America - shrubby tree, not a timber) || Balmea stormiae (Ann. I, Mexique/Amérique centrale : arbuste, pas un bois) || Balmea stormiae (Ap. I, México/América Central: árbol arbustivo, no maderero)
+Tree ferns Cyatheaceae/Dicksoniaceae (App. II - trunks traded as fibre/horticultural) || Fougères arborescentes Cyatheaceae/Dicksoniaceae (Ann. II : troncs vendus comme fibre ou en horticulture) || Helechos arborescentes Cyatheaceae/Dicksoniaceae (Ap. II: troncos comercializados como fibra o en horticultura)
+Palms such as Dypsis decipiens (App. I), and other horticultural trees || Palmiers comme Dypsis decipiens (Ann. I) et autres arbres horticoles || Palmeras como Dypsis decipiens (Ap. I) y otros árboles hortícolas
+Commiphora wightii (guggul resin; App. II #¤, listed at CoP¤, in force ¤ March ¤) || Commiphora wightii (résine de guggul ; Ann. II #¤, inscrit à la CoP¤, en vigueur le ¤ mars ¤) || Commiphora wightii (resina de guggul; Ap. II #¤, incluida en la CoP¤, en vigor el ¤ de marzo de ¤)
+Adansonia grandidieri (Grandidier's baobab; App. II #¤ - seeds, fruits, oils) || Adansonia grandidieri (baobab de Grandidier ; Ann. II #¤ : graines, fruits, huiles) || Adansonia grandidieri (baobab de Grandidier; Ap. II #¤: semillas, frutos, aceites)
+Senna meridionalis (App. II, Madagascar) || Senna meridionalis (Ann. II, Madagascar) || Senna meridionalis (Ap. II, Madagascar)
+Jubaea chilensis (Chilean wine palm; App. I) || Jubaea chilensis (cocotier du Chili ; Ann. I) || Jubaea chilensis (palma chilena; Ap. I)
+Beaucarnea spp. (elephant-foot trees; App. II) || Beaucarnea spp. (arbres pied-d'éléphant ; Ann. II) || Beaucarnea spp. (patas de elefante; Ap. II)
+Boswellia (frankincense) does not appear in the CITES plant list used here (national or regional rules may still apply) || Boswellia (encens) ne figure pas dans la liste CITES des plantes utilisée ici (des règles nationales ou régionales peuvent s'appliquer) || Boswellia (incienso) no aparece en la lista CITES de plantas usada aquí (pueden aplicarse normas nacionales o regionales)
+end-grain photographs covering || photos du bois de bout couvrant || fotografías de testas que cubren
+Species shown || Espèce montrée || Especie mostrada
+Profile || Fiche || Ficha
+Credit || Crédit || Crédito
+Licence || Licence || Licencia
+source || source || fuente
+Photo identification trial || Essai d'identification par photo || Prueba de identificación por foto
+An experiment in recognising African timbers from a digital-microscope photo of the end grain. The model installed is a demonstration trained on four specimens. Its answers are not results. || Une expérience de reconnaissance de bois africains à partir d'une photo de bois de bout au microscope numérique. Le modèle installé est une démonstration entraînée sur quatre spécimens. Ses réponses ne sont pas des résultats. || Un experimento para reconocer maderas africanas a partir de una foto de la testa con microscopio digital. El modelo instalado es una demostración entrenada con cuatro especímenes. Sus respuestas no son resultados.
+Do not use for casework. || Ne pas utiliser pour une affaire. || No usar en casos reales.
+This page shows how photo identification will work once a model has been trained and tested on verified specimens. For a real consignment use || Cette page montre comment l'identification par photo fonctionnera une fois un modèle entraîné et testé sur des spécimens vérifiés. Pour un envoi réel, utilisez || Esta página muestra cómo funcionará la identificación por foto cuando se entrene y pruebe un modelo con especímenes verificados. Para un envío real use
+and the || et les || y las
+species profiles || fiches d'espèces || fichas de especies
+. Photos are analysed in your browser and are not uploaded. || . Les photos sont analysées dans votre navigateur et ne sont pas envoyées. || . Las fotos se analizan en su navegador y no se suben.
+One or several clean snapshots of the same sample from a digital microscope, not screenshots. || Un ou plusieurs clichés nets du même échantillon pris au microscope numérique, pas des captures d'écran. || Una o varias tomas limpias de la misma muestra con microscopio digital, no capturas de pantalla.
+Settings || Réglages || Ajustes
+Patch size in source pixels: || Taille des vignettes en pixels source : || Tamaño del recorte en píxeles de origen:
+Keep this the same as the value used when the model was trained. || Gardez la valeur utilisée lors de l'entraînement du modèle. || Mantenga el mismo valor usado al entrenar el modelo.
+Scope: CITES-listed African timbers and common unlisted look-alikes. Training pipeline and imaging protocol: || Portée : bois africains inscrits à la CITES et sosies courants non inscrits. Chaîne d'entraînement et protocole d'imagerie : || Alcance: maderas africanas incluidas en la CITES y parecidas comunes no incluidas. Proceso de entrenamiento y protocolo de imagen:
+wood-id folder in the repository || dossier wood-id du dépôt || carpeta wood-id del repositorio
+No trained model is installed yet (onnxruntime-web could not be loaded (offline?)). Collect images, train, then run export_onnx.py and build_web_assets.py. See README. || Aucun modèle entraîné n'est installé (onnxruntime-web n'a pas pu être chargé (hors ligne ?)). Collectez des images, entraînez, puis lancez export_onnx.py et build_web_assets.py. Voir README. || Aún no hay un modelo entrenado instalado (no se pudo cargar onnxruntime-web (¿sin conexión?)). Reúna imágenes, entrene y ejecute export_onnx.py y build_web_assets.py. Consulte README.
+Name the timber || Nommez le bois || Nombre la madera
+Practise reading end grain. You see a real photograph through the lens and choose the timber it shows. After each answer you see what to look for. || Entraînez-vous à lire le bois de bout. Vous voyez une vraie photo à travers la loupe et choisissez le bois qu'elle montre. Après chaque réponse, vous voyez ce qu'il faut chercher. || Practique la lectura de testas. Verá una foto real a través de la lupa y elegirá qué madera muestra. Tras cada respuesta verá en qué fijarse.
+Timbers from || Bois provenant de || Maderas de
+All regions || Toutes les régions || Todas las regiones
+Difficulty || Difficulté || Dificultad
+Basic || Base || Básico
+The four choices look clearly different || Les quatre choix sont nettement différents || Las cuatro opciones son claramente distintas
+Harder || Plus difficile || Más difícil
+Look-alike timbers among the choices || Des bois sosies parmi les choix || Con maderas parecidas entre las opciones
+Start ¤ questions || Commencer ¤ questions || Empezar ¤ preguntas
+Practice only. In a real inspection a photograph is never enough: use the density, colour, smell and side face too, and confirm with a laboratory. || Exercice seulement. Lors d'une vraie inspection, une photo ne suffit jamais : utilisez aussi la densité, la couleur, l'odeur et la face latérale, et confirmez avec un laboratoire. || Solo práctica. En una inspección real nunca basta una foto: use también la densidad, el color, el olor y la cara lateral, y confirme con un laboratorio.
+Photograph under the lens. Tap to enlarge. || Photo sous la loupe. Touchez pour agrandir. || Foto bajo la lupa. Toque para ampliar.
+Which timber is this? || Quel est ce bois ? || ¿Qué madera es esta?
+Tap the photo to enlarge it. || Touchez la photo pour l'agrandir. || Toque la foto para ampliarla.
+Photo: || Photo : || Foto:
+Not this one. || Ce n'est pas celui-ci. || No es esta.
+Next question || Question suivante || Siguiente pregunta
+Correct. || Exact. || Correcto.
+See your score || Voir votre score || Ver su puntuación
+Your score || Votre score || Su puntuación
+That is your best score with these settings. || C'est votre meilleur score avec ces réglages. || Es su mejor puntuación con estos ajustes.
+Another ¤ questions || ¤ autres questions || Otras ¤ preguntas
+Change settings || Changer les réglages || Cambiar ajustes
+Look at these again || À revoir || Repase estas
+Your best score with these settings: ¤ out of ¤ || Votre meilleur score avec ces réglages : ¤ sur ¤ || Su mejor puntuación con estos ajustes: ¤ de ¤
+Not saved yet. || Pas encore enregistrée. || Aún no guardada.
+Hi, I'm Byte! Ask me how to use this tool, or tap one of the questions below. || Bonjour, je suis Byte ! Demandez-moi comment utiliser cet outil, ou touchez une des questions ci-dessous. || ¡Hola, soy Byte! Pregúnteme cómo usar esta herramienta o toque una de las preguntas de abajo.
+, pick the timber, then take or choose your end-grain photo. Zoom and turn both pictures to compare them. It is a visual aid only and does not identify the wood. || , choisissez le bois, puis prenez ou choisissez votre photo du bois de bout. Zoomez et tournez les deux images pour les comparer. C'est une simple aide visuelle qui n'identifie pas le bois. || , elija la madera y después haga o elija su foto de la testa. Amplíe y gire ambas imágenes para compararlas. Es solo una ayuda visual y no identifica la madera.
+and start a new record. Add the species, document checks, photos and notes, then tap || et créez un nouveau dossier. Ajoutez l'espèce, les vérifications, les photos et les notes, puis touchez || e inicie un registro nuevo. Añada la especie, las comprobaciones, las fotos y las notas, y toque
+. Records stay on this device only, so export the PDF to keep a copy. || . Les dossiers restent sur cet appareil : exportez le PDF pour garder une copie. || . Los registros se quedan solo en este dispositivo: exporte el PDF para conservar una copia.
+Open a species and tap || Ouvrez une espèce et touchez || Abra una especie y toque
+Add to favourites || Ajouter aux favoris || Añadir a favoritos
+. Favourites and recently viewed species appear near the top of the Lookup page. They are kept on this device only. || . Les favoris et les espèces consultées apparaissent en haut de la page Recherche. Ils restent sur cet appareil. || . Los favoritos y las especies vistas aparecen cerca del inicio de la página Búsqueda. Se guardan solo en este dispositivo.
+Tap || Touchez || Toque
+at the top (on a phone, under || en haut (sur téléphone, sous || arriba (en el teléfono, en
+). It shows how to add Timber ID to your home screen, and || ). Vous verrez comment ajouter Timber ID à l'écran d'accueil, et || ). Muestra cómo añadir Timber ID a la pantalla de inicio, y
+stores the photos and checklists on your device for use without a connection. || enregistre les photos et les listes sur votre appareil pour une utilisation sans connexion. || guarda las fotos y las listas en su dispositivo para usarlas sin conexión.
+where do i start || par où commencer || por dónde empiezo
+Two ways in: || Deux façons de commencer : || Dos formas de empezar:
+: look at the end grain with a ¤x hand lens and tick what you see. The tool ranks the candidate species. || : regardez le bois de bout avec une loupe ¤x et cochez ce que vous voyez. L'outil classe les espèces candidates. || : mire la testa con una lupa ¤x y marque lo que ve. La herramienta ordena las especies candidatas.
+: type a scientific, common or trade name to see its CITES listing, annotation, ¤x features and look-alikes. || : tapez un nom scientifique, commun ou commercial pour voir l'inscription CITES, l'annotation, les caractères au ¤x et les sosies. || : escriba un nombre científico, común o comercial para ver la inclusión CITES, la anotación, los rasgos a ¤x y las maderas parecidas.
+Cut a clean end-grain surface, look at it through a ¤x hand lens and tick the features you see (pores, rays, parenchyma and so on). The key ranks the candidate species and shows how well each one matches. The feature glossary on the Field procedure page shows what each feature looks like. || Coupez une surface de bois de bout nette, regardez-la avec une loupe ¤x et cochez les caractères visibles (pores, rayons, parenchyme, etc.). La clé classe les espèces candidates et montre leur degré de correspondance. Le glossaire de la page Procédure de terrain montre à quoi ressemble chaque caractère. || Corte una superficie de testa limpia, mírela con una lupa ¤x y marque los rasgos que vea (poros, radios, parénquima, etc.). La clave ordena las especies candidatas y muestra cuánto encaja cada una. El glosario de la página Procedimiento de campo muestra cómo es cada rasgo.
+No: hand-lens anatomy usually identifies wood to genus or species group only. Treat the result as a lead, confirm with an accredited laboratory (wood anatomy, DNA, DART-TOF or NIR) and always check the live listing on Species+. || Non : l'anatomie vue à la loupe donne en général le genre ou un groupe d'espèces seulement. Traitez le résultat comme une piste, confirmez avec un laboratoire accrédité (anatomie du bois, ADN, DART-TOF ou NIR) et vérifiez toujours l'inscription en vigueur sur Species+. || No: la anatomía vista con lupa suele identificar solo el género o un grupo de especies. Trate el resultado como una pista, confirme con un laboratorio acreditado (anatomía de la madera, ADN, DART-TOF o NIR) y compruebe siempre el listado vigente en Species+.
+Type a scientific name, synonym or trade name in the search box. You get the CITES listing (Appendix I, II or III), the annotation, ¤x features, characteristics and look-alikes. The search also recognises any species of a listed genus and warns about non-listed look-alikes. || Tapez un nom scientifique, un synonyme ou un nom commercial dans la recherche. Vous obtenez l'inscription CITES (Annexe I, II ou III), l'annotation, les caractères au ¤x et les sosies. La recherche reconnaît aussi toute espèce d'un genre inscrit et signale les sosies non inscrits. || Escriba un nombre científico, sinónimo o comercial en el buscador. Verá la inclusión CITES (Apéndice I, II o III), la anotación, los rasgos a ¤x y las maderas parecidas. La búsqueda también reconoce cualquier especie de un género incluido y avisa de las parecidas no incluidas.
+Go to the search box || Aller à la recherche || Ir al buscador
+An annotation says which parts or products of a listed species are controlled (for example logs, sawn wood and veneer, but not finished musical instruments). The Documents page tells you whether a product form is controlled and has a matrix of products by annotation. || Une annotation indique quelles parties ou quels produits d'une espèce inscrite sont contrôlés (par exemple grumes, bois sciés et placage, mais pas les instruments de musique finis). La page Documents vous dit si une forme de produit est contrôlée et contient un tableau des produits par annotation. || Una anotación indica qué partes o productos de una especie incluida están controlados (por ejemplo trozas, madera aserrada y chapa, pero no instrumentos musicales acabados). La página Documentos le dice si una forma de producto está controlada y tiene una tabla de productos por anotación.
+Required documents depend on the Appendix: export permit and import permit for Appendix I, export permit or re-export certificate for Appendix II, and a certificate of origin or export permit for Appendix III. The Documents page has the five checks, a permit checklist and worked examples. || Les documents dépendent de l'Annexe : permis d'exportation et d'importation pour l'Annexe I, permis d'exportation ou certificat de réexportation pour l'Annexe II, certificat d'origine ou permis d'exportation pour l'Annexe III. La page Documents contient les cinq vérifications, une liste de contrôle du permis et des exemples. || Los documentos dependen del Apéndice: permiso de exportación y de importación para el Apéndice I, permiso de exportación o certificado de reexportación para el Apéndice II, y certificado de origen o permiso de exportación para el Apéndice III. La página Documentos tiene las cinco comprobaciones, una lista de control del permiso y ejemplos resueltos.
+On the Lookup page, switch to || Sur la page Recherche, passez à || En la página Búsqueda, cambie a
+or || ou || o
+. They search every CITES-listed animal and plant (about ¤ taxa) by scientific name, genus, family or order, and show Appendix, listing note, annotation and distribution. || . Vous cherchez parmi tous les animaux et plantes inscrits à la CITES (environ ¤ taxons) par nom scientifique, genre, famille ou ordre, avec Annexe, note, annotation et répartition. || . Busca en todos los animales y plantas incluidos en la CITES (unos ¤ taxones) por nombre científico, género, familia u orden, y muestra Apéndice, nota, anotación y distribución.
+Each timber profile shows real end-grain photographs where an openly licensed one exists; tap one to zoom. The Photo ID page (under More) is a trial with a demonstration model only, so do not rely on it. || Chaque fiche bois montre de vraies photos du bois de bout lorsqu'il en existe sous licence libre ; touchez-en une pour zoomer. La page Photo ID (sous Plus) est un essai avec un modèle de démonstration : ne vous y fiez pas. || Cada ficha de madera muestra fotos reales de la testa cuando existen con licencia abierta; toque una para ampliarla. La página Foto ID (en Más) es una prueba con un modelo de demostración: no se fíe de ella.
+The Field procedure page (under More) explains red flags, how to cut and read the end grain, quick tests, sampling and chain of custody. || La page Procédure de terrain (sous Plus) explique les signaux d'alerte, comment couper et lire le bois de bout, les tests rapides, l'échantillonnage et la chaîne de possession. || La página Procedimiento de campo (en Más) explica las señales de alerta, cómo cortar y leer la testa, las pruebas rápidas, la toma de muestras y la cadena de custodia.
+identify a wood || identifier un bois || identificar una madera
+final identification || identification définitive || identificación definitiva
+documents permit || documents et permis || documentos y permisos
+look up species || chercher une espèce || buscar una especie
+annotation || annotation || anotación
+You're welcome! Ask me anything else. || Avec plaisir ! Posez-moi une autre question. || ¡De nada! Pregúnteme lo que quiera.
+Hi! What would you like to know about CITES Timber ID? || Bonjour ! Que voulez-vous savoir sur CITES Timber ID ? || ¡Hola! ¿Qué quiere saber sobre CITES Timber ID?
+I'm Byte, the helper for CITES Timber ID. I'm not a live AI model: I answer from a built-in list of questions and I can jump to the right place on the page. || Je suis Byte, l'assistant de CITES Timber ID. Je ne suis pas une IA en direct : je réponds à partir d'une liste de questions et je peux vous amener au bon endroit de la page. || Soy Byte, el ayudante de CITES Timber ID. No soy un modelo de IA en directo: respondo a partir de una lista de preguntas y puedo llevarle al lugar adecuado de la página.
+I don't have an answer for that one yet. Try a shorter question, or tap one of the suggestions below. || Je n'ai pas encore de réponse à cette question. Essayez une question plus courte, ou touchez une des suggestions ci-dessous. || Todavía no tengo respuesta para eso. Pruebe con una pregunta más corta o toque una de las sugerencias de abajo.

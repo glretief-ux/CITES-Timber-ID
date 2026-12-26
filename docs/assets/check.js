@@ -15,11 +15,11 @@
       if (pi === undefined) { V.innerHTML = '<div class="verdict"><div class="big">Now pick the product form</div></div>'; return; }
       const code = codes[0], cv = D.coverage[code], s = cv.cells[+pi], p = D.products[+pi];
       let h = '<div class="verdict ' + s + '"><div class="big">' + (s === "Y" ? "CITES documents required" : s === "N" ? "Not controlled by CITES in this form" : "Depends on the conditions below") + "</div>" +
-        "<p><b class='sci'>" + esc(o.sp ? o.sp.name : t.scientific_name) + "</b>, " + esc(p.label.toLowerCase()) + " (" + esc(p.hs) + "). " + (code === "none" ? "No annotation" : "Annotation " + code) + ": " + esc(cv.note) + "</p>" + (extra ? "<p>" + extra + "</p>" : "");
+        "<p><b class='sci'>" + esc(o.sp ? o.sp.name : t.scientific_name) + "</b>, <span>" + esc(p.label.toLowerCase()) + "</span> (<span>" + esc(p.hs) + "</span>). <span>" + (code === "none" ? "No annotation:" : "Annotation " + code + ":") + "</span> <span>" + esc(cv.note.replace(/^No annotation: e/, "E")) + "</span>" + "</p>" + (extra ? "<p>" + extra + "</p>" : "");
       if (s !== "N") h += "<p><b>Ask for:</b> " + DOCS[app] + "</p>";
       if (app === "I") h += '<p><b>Appendix I:</b> commercial trade is prohibited. Expect only pre-Convention, scientific or other non-commercial movements, each with both permits.</p>';
       if (s === "N") h += "<p><b>Before you release:</b> confirm the goods really are in this form and not mis-described (squared logs declared as \"furniture parts\", sawn wood as \"transformed\"). National timber-legality and export-ban laws may still apply.</p>";
-      h += "<p><b>Population covered:</b> " + esc(t.population_scope) + (o.sp && o.sp.note ? " " + esc(o.sp.note) : "") + "</p>";
+      h += "<p><b>Population covered:</b> " + "<span>" + esc(t.population_scope) + "</span>" + (o.sp && o.sp.note && o.sp.note !== t.population_scope ? ". <span>" + esc(o.sp.note.replace(/\.$/, "")) + "</span>" : "") + "</p>";
       h += '<p class="small noprint"><a href="#permit">Check the permit</a> &nbsp;|&nbsp; <a href="field.html#sampling">Take samples</a> &nbsp;|&nbsp; <button class="btn ghost sm" onclick="print()">Print this result</button></p></div>';
       V.innerHTML = h;
     }

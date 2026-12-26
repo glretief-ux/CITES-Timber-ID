@@ -5,7 +5,7 @@
   let DATA, INDEX = [], LISTED = new Set(), GENERA = new Map(), scope = "timber", active = -1, cur = [], LOOK = [];
   const spLink = n => "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=" + encodeURIComponent(n);
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-  const PH = { timber: "Scientific, trade or common name, e.g. kosso, bubinga, Dalbergia latifolia", flora: "Any plant: scientific name, genus, family or common name, e.g. Aloe ferox, orchid", fauna: "Any animal: scientific name, genus, family or common name, e.g. Varanus, pangolin" };
+  const PH = { timber: "Any name, e.g. kosso or bubinga", flora: "Any plant, e.g. Aloe ferox or orchid", fauna: "Any animal, e.g. Varanus or pangolin" };
 
   /* ---------------- favourites and recently viewed (kept on this device only) ---------------- */
   const store = {
@@ -112,7 +112,7 @@
     cur = lens.concat(micro); // the order the enlarged view steps through
     const shot = (p, i) => '<button class="shot' + (p.listed === false ? " nl" : "") + '" data-i="' + i + '"><img loading="lazy" src="' + BASE + "photos/" + p.thumb + '" alt="End grain of ' + esc(p.species) + '">' +
       "<span><em>" + esc(p.species) + "</em>" + (p.listed === false ? '<br><b>Look-alike, not CITES-listed</b>' : "") + '<br><span class="muted">' + esc(p.optics || "") + "</span></span></button>";
-    const sources = list => esc([...new Set(list.map(p => p.source + ", " + p.licence))].join("; "));
+    const sources = list => '<span translate="no">' + esc([...new Set(list.map(p => p.source + ", " + p.licence))].join("; ")) + "</span>";
     let h = "";
     if (!lens.some(p => p.listed !== false)) h += '<div class="alert grey">' + (t.photo_links.length ? '<a class="btn" style="float:right;margin:0 0 6px 10px" target="_blank" rel="noopener" href="' + esc(t.photo_links[0].url) + '">See the 10x end-grain photo on DELTA</a>' : "") +
       '<b>No 10x photo of this timber in the app yet.</b> None that may legally be copied here has been found. ' + (t.photo_links.length ? "The published 10x photograph is one tap away on DELTA (needs a connection). " : "") +
@@ -147,7 +147,7 @@
       '<div class="actions">' + favButton(here) + '<a class="btn sm" href="check.html#' + t.id + '">Check a consignment</a><a class="btn ghost sm" href="compare.html#' + t.id + '">Compare my photo</a><a class="btn ghost sm" href="record.html#new/' + t.id + (fsp ? "/" + encodeURIComponent(fsp.name) : "") + '">Start inspection record</a><button class="btn ghost sm" id="bprint">Print this sheet</button><button class="btn ghost sm" id="bcopy">Copy link</button>' +
       '<a class="btn ghost sm" target="_blank" rel="noopener" href="' + spLink((fsp || {}).name || t.scientific_name.split(/[,(]/)[0].replace("spp.", "").trim()) + '">Live listing on Species+</a></div></div></div>';
     if (fsp) h += '<div class="alert blue"><b class="sci">' + esc(fsp.name) + "</b> is covered by this entry: Appendix " + fsp.app + ", " + (fsp.ann === "none" ? "no annotation" : "annotation " + fsp.ann) +
-      (fsp.note ? ". " + esc(fsp.note) : "") + (fsp.dist ? ". Native to " + esc(fsp.dist.replace(/,/g, ", ")) + "." : ".") + "</div>";
+      "." + (fsp.note ? " <span>" + esc(fsp.note.replace(/\.$/, "")) + "</span>." : "") + (fsp.dist ? " <span>Native to</span> <span>" + esc(fsp.dist.replace(/,/g, ", ")) + "</span>." : "") + "</div>";
     h += '<div class="alert' + (t.appendix === "I" ? " red" : "") + '"><b>Population covered:</b> ' + esc(t.population_scope) + "</div>";
     h += '<div class="sect"><h3>What is controlled</h3>' + coverage(t.ann_codes) + (t.ann_codes.length > 1 ? '<p class="small">Listing text: ' + esc(t.annotation) + "</p>" : "") + "</div>";
     h += '<div class="sect"><h3>Documents the consignment needs</h3><p>' + DOCS[t.appendix] + '</p><p class="small"><a href="check.html#documents">How to check a permit</a></p></div>';
@@ -196,7 +196,7 @@
     const f = $("#spf"); if (f) f.oninput = () => { const v = f.value.toLowerCase(); $("#sprows").innerHTML = sl.filter(s => (s.name + " " + s.dist + " " + s.trade).toLowerCase().includes(v)).map(srow).join(""); };
     out.querySelectorAll(".shot").forEach(b => b.onclick = () => openLB(+b.dataset.i));
     out.querySelectorAll(".cmpb").forEach(b => b.onclick = () => {
-      const r = LOOK[+b.dataset.i], fig = (p, title, note) => '<figure><a href="' + BASE + "photos/" + p.file + '" target="_blank"><img src="' + BASE + "photos/" + p.file + '" alt="End grain of ' + esc(p.species) + '"></a><figcaption><b>' + title + '</b><br><span class="sci">' + esc(p.species) + "</span>" + note + '<br><span class="tiny muted">' + esc(p.optics || "") + ". " + esc(p.source) + ", " + esc(p.licence) + "</span></figcaption></figure>";
+      const r = LOOK[+b.dataset.i], fig = (p, title, note) => '<figure><a href="' + BASE + "photos/" + p.file + '" target="_blank"><img src="' + BASE + "photos/" + p.file + '" alt="End grain of ' + esc(p.species) + '"></a><figcaption><b>' + title + '</b><br><span class="sci">' + esc(p.species) + "</span>" + note + '<br><span class="tiny muted"><span>' + esc(p.optics || "") + '</span>. <span translate="no">' + esc(p.source) + ", " + esc(p.licence) + "</span></span></figcaption></figure>";
       $("#cmp").innerHTML = '<div class="cmp">' + fig(mine, "This timber", "") + fig(r.photo, "Look-alike", r.o ? ", Appendix " + r.o.appendix : ", not CITES-listed") + '</div><p class="tiny muted">Tap a photo to open it full size. Magnification can differ between photos: compare the pattern of pores, pale tissue and rays, not their size.</p>';
       $("#cmp").scrollIntoView({ block: "nearest" });
     });
@@ -231,8 +231,14 @@
 
   /* ---------------- browse grid ---------------- */
   const card = t => '<a class="tcard" href="#t/' + t.id + '">' + thumb(t) + '<span><b class="sci">' + esc(t.scientific_name.split("(")[0].replace(/, /g, ", ")) + '</b><span class="cn">' + esc(t.common_names.slice(0, 3).join(", ")) + "</span>" + chip(t.appendix) + ' <span class="chip ann">' + esc(t.ann_codes.join(" ").replace("none", "all parts")) + "</span></span></a>";
+  let appSel = "";
+  function appKeys() { // Appendix filter keys with the number of entries behind each
+    const n = a => DATA.taxa.filter(t => !a || t.appendix === a).length;
+    $("#fapp").innerHTML = [["", "All"], ["I", "Appendix I"], ["II", "Appendix II"], ["III", "Appendix III"]].map(x => '<button type="button" data-a="' + x[0] + '" aria-pressed="' + (x[0] === appSel) + '">' + x[1] + " <span>" + n(x[0]) + "</span></button>").join("");
+    $("#fapp").onclick = e => { const b = e.target.closest("button"); if (!b) return; appSel = b.dataset.a; $("#fapp").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); grid(); };
+  }
   function grid() {
-    const a = $("#fapp").value, r = $("#freg").value, w = $("#fwood").value, p = $("#fphoto").value;
+    const a = appSel, r = $("#freg").value, w = $("#fwood").value, p = $("#fphoto").value;
     const list = DATA.taxa.filter(t => (!a || t.appendix === a) && (!r || (t.regions || []).includes(r)) && (!w || t.wood_type === w) && (!p || (p === "y") === (lensPhotos(t).length > 0)))
       .sort((x, y) => x.scientific_name.localeCompare(y.scientific_name));
     $("#cards").innerHTML = list.map(card).join("") || '<p class="muted">No entry matches these filters.</p>';
@@ -263,14 +269,14 @@
     if (k !== "genus") return ["Named species only", "Only the species named here are listed through this entry. Other species of the genus are not covered by it."];
     const lim = uniq([...x.ids].map(id => DATA.byId[id].population_scope));
     const all = !lim.length || lim.every(l => l === "All populations");
-    return [all ? "Whole genus" : "Whole genus, with limits", "Every species of the genus is covered, including newly described names that may not appear below." + (all ? "" : " <b>Limits:</b> " + lim.filter(l => l !== "All populations").map(esc).join(" | "))];
+    return [all ? "Whole genus" : "Whole genus, with limits", "Every species of the genus is covered, including newly described names that may not appear below." + (all ? "" : " <b>Limits:</b> " + lim.filter(l => l !== "All populations").map(l => "<span>" + esc(l) + "</span>").join(" | "))];
   }
   function genusBlock(x) {
     const apps = uniq(x.rows.flatMap(r => String(r.app).split("/"))).sort(), anns = uniq(x.rows.map(r => r.ann)), sc = scopeText(x);
     const rows = x.rows.slice().sort((a, b) => a.name.localeCompare(b.name)).map(r => '<tr data-n="' + esc(fold(r.name)) + '"><td><a class="sci" href="' + (r.id ? "#t/" + r.id + "/" : "#flora/") + encodeURIComponent(r.name) + '">' + esc(r.name) + "</a></td><td>" + chips(r.app) + "</td><td>" + esc(r.ann === "none" ? "all parts" : r.ann) + "</td><td>" + esc((r.dist || "").replace(/,/g, ", ")) + "</td></tr>").join("");
     return '<details class="more gen" data-g="' + esc(fold(x.g)) + '" data-s="' + ((DATA.genus_scope || {})[x.g] || "species") + '" data-a="' + apps.join(" ") + '"><summary><span class="sci">' + esc(x.g) + "</span> (" + x.rows.length + ") " + apps.map(chip).join(" ") + ' <span class="chip ann">' + sc[0] + "</span></summary><div>" +
       '<p class="small">' + sc[1] + " <b>Annotation:</b> " + esc(anns.map(a => a === "none" ? "none (all parts)" : a).join(", ")) + ".</p>" +
-      (x.ids.size ? '<p class="small">Timber profile: ' + [...x.ids].map(id => '<a class="sci" href="#t/' + id + '">' + esc(DATA.byId[id].scientific_name.split("(")[0].trim()) + "</a>").join("; ") + "</p>" : '<p class="small muted">' + esc(x.group || "") + ": not normally traded as timber, no end-grain profile.</p>") +
+      (x.ids.size ? '<p class="small">Timber profile: ' + [...x.ids].map(id => '<a class="sci" href="#t/' + id + '">' + esc(DATA.byId[id].scientific_name.split("(")[0].trim()) + "</a>").join("; ") + "</p>" : '<p class="small muted">' + "<span>" + esc(x.group || "") + "</span>: <span>not normally traded as timber, no end-grain profile.</span></p>") +
       '<div class="scroll"><table><thead><tr><th>Species</th><th>App.</th><th>Annot.</th><th>Native distribution</th></tr></thead><tbody>' + rows + "</tbody></table></div></div></details>";
   }
   function woodList() {
@@ -301,8 +307,8 @@
     li = (i + cur.length) % cur.length; const p = cur[li];
     lb.classList.add("on"); $("#lbstage").classList.remove("zoom");
     $("#lbimg").src = BASE + "photos/" + p.file; $("#lbimg").alt = "End grain of " + p.species;
-    $("#lbcap").innerHTML = "<b class='sci'>" + esc(p.species) + "</b>" + (p.listed === false ? " (look-alike, not CITES-listed)" : "") + ". " + esc(p.surface || "") + ", " + esc(p.optics || "") + ".<br>" +
-      esc(p.credit || p.source) + ". " + (p.licence_url ? '<a target="_blank" rel="noopener" href="' + p.licence_url + '">' + esc(p.licence) + "</a>" : esc(p.licence || "")) + ". Resized from the original." + " " + (li + 1) + " / " + cur.length;
+    $("#lbcap").innerHTML = "<b class='sci'>" + esc(p.species) + "</b>" + (p.listed === false ? " (look-alike, not CITES-listed)" : "") + ". <span>" + esc(p.surface || "") + "</span>, <span>" + esc(p.optics || "") + "</span>.<br>" +
+      esc(p.credit || p.source) + ". " + (p.licence_url ? '<a target="_blank" rel="noopener" href="' + p.licence_url + '">' + esc(p.licence) + "</a>" : esc(p.licence || "")) + ". <span>Resized from the original.</span> " + (li + 1) + " / " + cur.length;
   }
   $("#lbclose").onclick = () => lb.classList.remove("on");
   $("#lbprev").onclick = () => openLB(li - 1); $("#lbnext").onclick = () => openLB(li + 1);
@@ -347,6 +353,7 @@
     let h = '<article class="card">' + (note ? '<div class="alert blue">' + note + "</div>" : "") + '<h2 class="sci">' + esc(t.name) + "</h2><p class='muted' style='margin:4px 0 10px'>" + esc([t.rank, t.fam, t.ord, t.cls].filter(Boolean).join(" | ")) + "</p>" + chips(t.app) +
       (t.party ? ' <span class="chip ann">Listed by ' + esc(t.party.split(",").map(c => iso[c] || c).join(", ")) + "</span>" : "") +
       '<div class="actions">' + favButton(here) + (ti !== undefined && ti !== false ? '<a class="btn sm" href="#t/' + DATA.taxa[ti].id + "/" + encodeURIComponent(t.name) + '">Open the timber profile</a>' : "") + '<a class="btn ghost sm" target="_blank" rel="noopener" href="' + spLink(t.name) + '">Live listing on Species+</a></div>';
+    if (I18N.lang !== "en") h += '<p class="small muted" translate="no" style="margin-top:14px">' + (I18N.lang === "fr" ? "Les notes et conseils officiels ci-dessous sont affich\u00e9s en anglais, comme dans Species+." : "Las notas y consejos siguientes se muestran en ingl\u00e9s, como en Species+.") + "</p>";
     if (t.notes.length) h += '<div class="sect"><h3>Listing notes</h3>' + t.notes.map(x => "<p>" + fmt(x) + "</p>").join("") + "</div>";
     h += '<div class="sect"><h3>What is controlled</h3>' + (t.ann.length ? t.ann.map(x => "<p>" + fmt(x) + "</p>").join("") : "<p>No annotation: every specimen, part and derivative is controlled" + (kind === "fauna" ? ", alive or dead" : "") + ".</p>") + "</div>";
     h += '<div class="sect"><h3>Documents the consignment needs</h3>' + t.app.split("/").map(a => "<p><b>Appendix " + a + ":</b> " + DOCS[a] + "</p>").join("") + "</div>";
@@ -356,8 +363,8 @@
   }
   function listCard(kind, w, title, idxs, note) {
     const apps = {}; idxs.forEach(i => { const a = w.d.T[i][5]; apps[a] = (apps[a] || 0) + 1; });
-    const lim = 400, rows = idxs.slice(0, lim).map(i => { const t = tx(w, i); return '<tr><td><a href="#' + kind + "/" + encodeURIComponent(t.name) + '" class="sci">' + esc(t.name) + "</a></td><td>" + chips(t.app) + "</td><td>" + esc(t.fam) + "</td><td>" + esc(t.dist.replace(/,/g, ", ").slice(0, 90)) + (t.dist.length > 90 ? "..." : "") + "</td></tr>"; }).join("");
-    return '<article class="card">' + (note || "") + "<h2>" + title + '</h2><p class="muted">' + idxs.length.toLocaleString("en") + " listed taxa: " + Object.keys(apps).sort().map(a => apps[a] + " in Appendix " + a).join(", ") + '.</p><div class="scroll"><table><thead><tr><th>Taxon</th><th>Appendix</th><th>Family</th><th>Native distribution</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
+    const lim = 400, rows = idxs.slice(0, lim).map(i => { const t = tx(w, i); return '<tr><td><a href="#' + kind + "/" + encodeURIComponent(t.name) + '" class="sci">' + esc(t.name) + "</a></td><td>" + chips(t.app) + "</td><td>" + esc(t.fam) + "</td><td>" + esc(t.dist.split(",").slice(0, 6).join(", ")) + (t.dist.split(",").length > 6 ? " ..." : "") + "</td></tr>"; }).join("");
+    return '<article class="card">' + (note || "") + "<h2>" + title + '</h2><p class="muted"><span>' + idxs.length.toLocaleString("en") + " listed taxa</span>: " + Object.keys(apps).sort().map(a => "<span>" + apps[a] + " in Appendix " + a + "</span>").join(", ") + '.</p><div class="scroll"><table><thead><tr><th>Taxon</th><th>Appendix</th><th>Family</th><th>Native distribution</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
       (idxs.length > lim ? '<p class="small muted">Showing the first ' + lim + ". Type more of the name to narrow the list.</p>" : "") + "</article>";
   }
   function lookupWL(kind, v) {
@@ -397,8 +404,8 @@
   /* ---------------- search box wiring ---------------- */
   function setScope(s) {
     scope = s; document.querySelectorAll(".scope button").forEach(b => b.setAttribute("aria-selected", b.dataset.scope === s));
-    q.placeholder = PH[s]; $("#browse").style.display = s === "timber" ? "" : "none"; $("#try").style.display = s === "timber" ? "" : "none";
-    sugg.style.display = "none";
+    q.placeholder = PH[s]; $("#browse").style.display = s === "timber" ? "" : "none"; $("#keys").style.display = s === "timber" ? "" : "none"; $("#try").style.display = s === "timber" ? "" : "none";
+    sugg.style.display = "none"; const hb = $("#heard"); if (hb) hb.innerHTML = "";
   }
   function showSugg() {
     const v = q.value; active = -1;
@@ -420,9 +427,61 @@
   });
   q.addEventListener("blur", () => setTimeout(() => sugg.style.display = "none", 150));
   $("#go").onclick = go;
-  $("#sname").onclick = () => { if (scope !== "timber") { setScope("timber"); out.innerHTML = ""; history.replaceState(null, "", "#timber"); q.value = ""; } q.scrollIntoView({ block: "center" }); q.focus(); };
   document.querySelectorAll(".scope button").forEach(b => b.onclick = () => { setScope(b.dataset.scope); q.value = ""; if (b.dataset.scope === "timber") { out.innerHTML = ""; history.replaceState(null, "", "#timber"); } else lookupWL(b.dataset.scope, ""); q.focus(); });
   document.querySelectorAll("#try button").forEach(b => b.onclick = () => { q.value = b.textContent; go(); });
+
+  /* ---------------- voice search: spoken wood names are matched by sound, not spelling ---------------- */
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition, mic = $("#mic"), heardBox = $("#heard");
+  const sound = s => fold(s).replace(/ph/g, "f").replace(/ch|ck|qu|q|c|x/g, "k").replace(/gh|g/g, "g").replace(/y/g, "i").replace(/w/g, "v").replace(/z/g, "s").replace(/h/g, "").replace(/ou|oo/g, "u").replace(/ee|ea|ie/g, "i").replace(/ae|oe/g, "e").replace(/(.)\1+/g, "$1").replace(/ /g, "");
+  function far(a, b, max) { // edit distance, abandoned once it passes max
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let p = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) { const r = [i]; let m = i; for (let j = 1; j <= b.length; j++) { r[j] = Math.min(p[j] + 1, r[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (r[j] < m) m = r[j]; } if (m > max) return max + 1; p = r; }
+    return p[b.length];
+  }
+  let SOUNDS = {};
+  function pool() {
+    if (SOUNDS[scope]) return SOUNDS[scope];
+    const seenK = new Set(), L = [], put = (label, small, r) => { const k = sound(label); if (k.length < 3 || seenK.has(k + label)) return; seenK.add(k + label); L.push({ k, label, small, r }); };
+    if (scope === "timber") INDEX.forEach(e => put(e.label, kindLabel(e), { label: e.label, e }));
+    else { const w = WL[scope]; if (!w.d) return L; w.ckeys.forEach(c => { const n = w.n.c[w.cm.get(c)[0]]; put(c, "common name, " + n[2], { label: n[0], go: n[0] }); }); w.ix.genus.forEach((a, g) => put(cap(g), "genus, " + a.length + " taxa", { label: cap(g), go: cap(g) })); w.d.T.forEach(t => put(t[0], "Appendix " + t[5], { label: t[0], go: t[0] })); }
+    return SOUNDS[scope] = L;
+  }
+  function soundsLike(said) { // said: what the phone thinks it heard, best guess first
+    const best = new Map();
+    said.forEach((s, rank) => {
+      const k = sound(s); if (k.length < 3) return;
+      const max = Math.max(1, Math.floor(k.length * 0.42));
+      pool().forEach(e => { let d = far(k, e.k, max); if (d > max && k.length > 5 && e.k.includes(k)) d = max; if (d > max) return; const sc = d / Math.max(k.length, e.k.length) + rank * 0.03 + (e.r.e && e.r.e.kind === "look" ? 0.04 : 0); const o = best.get(e.label); if (!o || o.sc > sc) best.set(e.label, { e, sc, d }); });
+    });
+    return [...best.values()].sort((a, b) => a.sc - b.sc || a.e.label.length - b.e.label.length);
+  }
+  function heard(said) {
+    const hits = soundsLike(said), top = hits[0];
+    if (top && top.d === 0 && top.sc < 0.05) { heardBox.innerHTML = ""; pick(top.e.r); return; }
+    q.value = said[0] || "";
+    heardBox.innerHTML = '<p><span>I heard</span> <b translate="no">' + esc(said[0] || "") + "</b>. <span>" + (hits.length ? "Which name did you mean?" : "No listed name sounds like that. Try again, or type the name.") + "</span></p>" +
+      (hits.length ? '<div class="pick">' + hits.slice(0, 6).map((x, i) => '<button type="button" class="btn ghost" data-i="' + i + '"><span translate="no">' + esc(cap(x.e.label)) + "</span><small>" + esc(x.e.small) + "</small></button>").join("") + "</div>" : "");
+    heardBox.onclick = ev => { const b = ev.target.closest("[data-i]"); if (b) { heardBox.innerHTML = ""; pick(hits[+b.dataset.i].e.r); } };
+  }
+  const say = m => { heardBox.innerHTML = "<p>" + m + "</p>"; };
+  if (SR) {
+    mic.hidden = false; let rec = null;
+    const TYPE = "You can also tap the search box and use the microphone key on the keyboard.";
+    mic.onclick = () => {
+      if (rec) { try { rec.stop(); } catch (e) {} return; }
+      try { rec = new SR(); } catch (e) { rec = null; say("Voice search does not work here. " + TYPE); return; }
+      let got = false, bad = false;
+      rec.lang = I18N.voice; rec.interimResults = false; rec.continuous = false; rec.maxAlternatives = 5;
+      rec.onstart = () => { mic.classList.add("on"); mic.setAttribute("aria-label", "Stop listening"); say("Listening. Say one wood name."); };
+      rec.onresult = ev => { got = true; const r = ev.results[ev.results.length - 1]; heard([...r].map(a => a.transcript.trim()).filter(Boolean)); };
+      rec.onerror = ev => { if (ev.error === "aborted" || got) return; bad = true; say(ev.error === "no-speech" ? "I did not hear anything. Tap the microphone and try again." : ev.error === "network" ? "Voice search needs a connection on this device. Type the name instead." : /not-allowed/.test(ev.error) ? "The microphone is blocked here. Allow it for this app in the device settings. " + TYPE : "Voice search does not work here. " + TYPE); };
+      rec.onend = () => { rec = null; mic.classList.remove("on"); mic.setAttribute("aria-label", "Speak the name"); if (!got && !bad) say("I did not hear anything. Tap the microphone and try again."); };
+      try { rec.start(); } catch (e) { rec = null; say("Voice search does not work here. " + TYPE); }
+    };
+  }
+  q.addEventListener("input", () => { heardBox.innerHTML = ""; });
+  window.TIDheard = heard;
 
   function route() {
     const h = decodeURIComponent(location.hash.slice(1)), p = h.split("/");
@@ -434,7 +493,7 @@
     DATA = d; buildIndex();
     $("#stat").innerHTML = "<b>" + d.counts.species + "</b> listed tree taxa in <b>" + d.counts.entries + "</b> identification entries, <b>" + d.counts.photos + "</b> end-grain photographs, plus <a href=\"#timber\" id=\"toother\">" + (d.other_woody || []).length + " other listed trees and woody plants</a> with no timber profile. " + esc(d.listing_basis);
     const jump = $("#toother"); if (jump) jump.onclick = ev => { ev.preventDefault(); $("#other").scrollIntoView(); };
-    ["fapp", "freg", "fwood", "fphoto"].forEach(id => $("#" + id).onchange = grid); grid(); otherList(); drawMine(); route();
+    ["freg", "fwood", "fphoto"].forEach(id => $("#" + id).onchange = grid); appKeys(); grid(); otherList(); drawMine(); route();
     window.addEventListener("hashchange", route);
   }).catch(() => { out.innerHTML = '<div class="card">The data could not be loaded. Open this page through GitHub Pages or a local web server, not as a file.</div>'; });
 })();

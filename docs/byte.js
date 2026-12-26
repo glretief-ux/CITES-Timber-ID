@@ -78,8 +78,8 @@
   /* ---------- talking to Byte: speech in (microphone) and speech out (read answers aloud) ---------- */
   var mic=g('byteMic'),spk=g('byteSpk'),vrow=g('byteVoiceRow'),vmsg=g('byteVoiceMsg');
   var SR=window.SpeechRecognition||window.webkitSpeechRecognition,TTS=('speechSynthesis' in window)&&window.SpeechSynthesisUtterance,speakOn=false,rec=null,listening=false;
-  function speakText(html){if(!TTS||!speakOn)return;try{speechSynthesis.cancel();var t=document.createElement('div');t.innerHTML=html.replace(/<\/(p|li|div)>/g,'. </$1>').replace(/\.\s*\./g,'.');
-    var u=new SpeechSynthesisUtterance((t.textContent||'').replace(/\s+/g,' ').trim().slice(0,600));u.lang='en-GB';u.rate=1.02;speechSynthesis.speak(u);}catch(e){}}
+  function speakText(html){if(!TTS||!speakOn)return;try{speechSynthesis.cancel();var t=document.createElement('div');t.innerHTML=html.replace(/<\/(p|li|div)>/g,'. </$1>').replace(/\.\s*\./g,'.');if(window.I18N){var w=document.createTreeWalker(t,4),n;while((n=w.nextNode()))n.data=I18N.t(n.data);}
+    var u=new SpeechSynthesisUtterance((t.textContent||'').replace(/\s+/g,' ').trim().slice(0,600));u.lang=window.I18N?I18N.voice:'en-GB';u.rate=1.02;speechSynthesis.speak(u);}catch(e){}}
   function stopSpeak(){try{if(TTS)speechSynthesis.cancel();}catch(e){}}
   function setSpk(on){speakOn=on;spk.setAttribute('aria-pressed',on?'true':'false');spk.textContent=on?'Reading answers aloud':'Read answers aloud';if(!on)stopSpeak();}
   function stopListen(){if(rec&&listening){try{rec.stop();}catch(e){}}}
@@ -93,7 +93,7 @@
         if(listening){stopListen();return;}
         stopSpeak();
         try{rec=new SR();}catch(e){mic.hidden=true;return;}
-        rec.lang='en-GB';rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;
+        rec.lang=window.I18N?I18N.voice:'en-GB';rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;
         var finalText='',failed=false;
         rec.onstart=function(){listening=true;mic.classList.add('on');mic.setAttribute('aria-label','Stop listening');vmsg.textContent='Listening... speak now.';};
         rec.onresult=function(ev){var t='';for(var i=ev.resultIndex;i<ev.results.length;i++){t+=ev.results[i][0].transcript;if(ev.results[i].isFinal)finalText+=ev.results[i][0].transcript;}inp.value=(finalText||t).trim();};

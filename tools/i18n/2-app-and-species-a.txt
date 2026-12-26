@@ -1,0 +1,382 @@
+// English || French || Spanish
+CITES Timber ID | Field reference for enforcement officers || CITES Timber ID | Référence de terrain pour les agents de contrôle || CITES Timber ID | Referencia de campo para agentes de control
+Skip to content || Aller au contenu || Ir al contenido
+CITES Timber ID || CITES Timber ID || CITES Timber ID
+Field reference for enforcement officers || Référence de terrain pour les agents de contrôle || Referencia de campo para agentes de control
+Sections || Rubriques || Secciones
+Lookup || Recherche || Búsqueda
+Identify || Identifier || Identificar
+Documents || Documents || Documentos
+Compare || Comparer || Comparar
+Map || Carte || Mapa
+Records || Dossiers || Registros
+More || Plus || Más
+Field procedure || Procédure de terrain || Procedimiento de campo
+DELTA keys || Clés DELTA || Claves DELTA
+Photo ID (trial) || Photo ID (essai) || Foto ID (prueba)
+Training course || Formation || Curso de formación
+Lens trainer || Entraînement à la loupe || Práctica con lupa
+Sources || Sources || Fuentes
+Language || Langue || Idioma
+Night mode || Mode nuit || Modo noche
+Screening aid, not evidence of species. || Aide au dépistage, pas une preuve de l'espèce. || Ayuda para el cribado, no prueba de la especie.
+A hand lens usually reaches genus or group. Confirm with a laboratory and the live listing on || Une loupe permet en général d'atteindre le genre ou le groupe. Confirmez avec un laboratoire et l'inscription en vigueur sur || Una lupa suele llegar al género o al grupo. Confirme con un laboratorio y con el listado vigente en
+Species+ || Species+ || Species+
+before enforcement action. || avant toute mesure. || antes de actuar.
+Is this wood || Ce bois est-il || ¿Esta madera está
+CITES-listed? || inscrit à la CITES ? || incluida en la CITES?
+Type the name on the documents, or the name you suspect. You get the listing, end-grain photographs, look-alikes and the documents to ask for. || Tapez le nom figurant sur les documents, ou le nom que vous soupçonnez. Vous obtenez l'inscription, des photos du bois de bout, les sosies et les documents à demander. || Escriba el nombre que figura en los documentos o el que sospecha. Verá la inclusión en la CITES, fotografías de la testa, maderas parecidas y los documentos que debe pedir.
+What to search || Que rechercher || Qué buscar
+Timber || Bois || Maderas
+All plants || Toutes les plantes || Todas las plantas
+All animals || Tous les animaux || Todos los animales
+Species name || Nom de l'espèce || Nombre de la especie
+Speak the name || Dicter le nom || Decir el nombre
+Look up || Chercher || Buscar
+Try || Essayez || Pruebe
+End grain with a movable lens || Bois de bout avec une loupe mobile || Testa con una lupa móvil
+Lens position. Use the arrow keys to move it. || Position de la loupe. Utilisez les flèches du clavier pour la déplacer. || Posición de la lupa. Use las flechas del teclado para moverla.
+Tools || Outils || Herramientas
+Identify the wood || Identifier le bois || Identificar la madera
+Match what you see on the end grain || D'après ce que montre le bois de bout || Según lo que se ve en la testa
+Check documents || Vérifier les documents || Comprobar documentos
+Which CITES papers the goods need || Quels documents CITES sont nécessaires || Qué documentos CITES hacen falta
+Compare a photo || Comparer une photo || Comparar una foto
+Your photo beside the reference || Votre photo à côté de la référence || Su foto junto a la de referencia
+Country map || Carte des pays || Mapa de países
+Listed species native to a country || Espèces inscrites présentes dans un pays || Especies incluidas nativas de un país
+Inspection record || Dossier d'inspection || Registro de inspección
+Notes, photos and a PDF report || Notes, photos et rapport PDF || Notas, fotos e informe en PDF
+Red flags, sampling and custody || Signaux d'alerte, échantillons et scellés || Señales de alerta, muestras y custodia
+Name the timber from its end grain || Nommer le bois d'après son bois de bout || Nombrar la madera por su testa
+¤ lessons in English and French || ¤ leçons en anglais et en français || ¤ lecciones en inglés y francés
+Favourites and recently viewed || Favoris et consultés récemment || Favoritos y vistos recientemente
+Listed timbers || Bois inscrits || Maderas incluidas
+Appendix || Annexe || Apéndice
+Region of origin || Région d'origine || Región de origen
+Any region || Toutes les régions || Cualquier región
+Africa and Madagascar || Afrique et Madagascar || África y Madagascar
+Americas || Amériques || Américas
+Asia and Pacific || Asie et Pacifique || Asia y Pacífico
+Wood type || Type de bois || Tipo de madera
+Hardwood or softwood || Feuillu ou résineux || Frondosa o conífera
+Hardwood (has pores) || Feuillu (avec pores) || Frondosa (con poros)
+Softwood (no pores) || Résineux (sans pores) || Conífera (sin poros)
+Photographs || Photographies || Fotografías
+With or without photos || Avec ou sans photos || Con o sin fotos
+Has ¤x or close-up photos || Avec photos ¤x ou en gros plan || Con fotos ¤x o de primer plano
+No close-up photo yet || Pas encore de gros plan || Aún sin primer plano
+The ring colour shows the Appendix: red I, amber II, blue III. A card marked "drawing" has no openly licensed photograph yet. || La couleur de l'anneau indique l'Annexe : rouge I, ambre II, bleu III. Une fiche marquée « dessin » n'a pas encore de photo sous licence libre. || El color del anillo indica el Apéndice: rojo I, ámbar II, azul III. Una ficha marcada «dibujo» todavía no tiene foto con licencia abierta.
+Photograph || Photographie || Fotografía
+Previous photo || Photo précédente || Foto anterior
+Next photo || Photo suivante || Foto siguiente
+Zoom || Zoom || Zoom
+Close || Fermer || Cerrar
+Main menu || Menu principal || Menú principal
+Sources, photo credits and licences || Sources, crédits photo et licences || Fuentes, créditos fotográficos y licencias
+Repository || Dépôt || Repositorio
+| Works offline after the first visit. || | Fonctionne hors ligne après la première visite. || | Funciona sin conexión después de la primera visita.
+Need help? Ask Byte || Besoin d'aide ? Demandez à Byte || ¿Necesita ayuda? Pregunte a Byte
+Not sure where to start? Tap here and ask Byte. || Vous ne savez pas par où commencer ? Touchez ici et demandez à Byte. || ¿No sabe por dónde empezar? Toque aquí y pregunte a Byte.
+Ask Byte || Demander à Byte || Preguntar a Byte
+Close help || Fermer l'aide || Cerrar la ayuda
+Ask a question, e.g. how do I identify a wood? || Posez une question, p. ex. comment identifier un bois ? || Haga una pregunta, p. ej. ¿cómo identifico una madera?
+Ask Byte a question || Poser une question à Byte || Hacer una pregunta a Byte
+Speak your question || Dicter votre question || Decir su pregunta
+Ask || Demander || Preguntar
+Read answers aloud || Lire les réponses à voix haute || Leer las respuestas en voz alta
+Tap the microphone and speak. || Touchez le micro et parlez. || Toque el micrófono y hable.
+Where do I start? || Par où commencer ? || ¿Por dónde empiezo?
+How do I identify a wood? || Comment identifier un bois ? || ¿Cómo identifico una madera?
+Is it a final identification? || Est-ce une identification définitive ? || ¿Es una identificación definitiva?
+Which documents are needed? || Quels documents faut-il ? || ¿Qué documentos hacen falta?
+Look up a species || Chercher une espèce || Buscar una especie
+What are annotations? || Que sont les annotations ? || ¿Qué son las anotaciones?
+I'm not a live AI. I answer from a built-in list of questions about this tool, so short, simple questions work best. This tool is a screening aid, never a final identification. || Je ne suis pas une IA en direct. Je réponds à partir d'une liste de questions sur cet outil : les questions courtes et simples marchent le mieux. Cet outil est une aide au dépistage, jamais une identification définitive. || No soy una IA en directo. Respondo a partir de una lista de preguntas sobre esta herramienta, así que funcionan mejor las preguntas cortas y sencillas. Esta herramienta ayuda a cribar; nunca da una identificación definitiva.
+Get the app || Installer l'appli || Instalar la app
+App and offline use || Appli et utilisation hors ligne || App y uso sin conexión
+CITES Timber ID app || Appli CITES Timber ID || App CITES Timber ID
+Install it || L'installer || Instalarla
+Install now || Installer maintenant || Instalar ahora
+In Edge or Chrome, use the install icon in the address bar, or the browser menu, then || Dans Edge ou Chrome, utilisez l'icône d'installation de la barre d'adresse, ou le menu du navigateur, puis || En Edge o Chrome, use el icono de instalación de la barra de direcciones, o el menú del navegador, y luego
+Install || Installer || Instalar
+(on Android: || (sur Android : || (en Android:
+Add to Home screen || Ajouter à l'écran d'accueil || Añadir a pantalla de inicio
+Use it without a connection || L'utiliser sans connexion || Usarla sin conexión
+Saves every profile photo, drawing and the full plant and animal checklists on this device (about || Enregistre sur cet appareil toutes les photos des fiches, les dessins et les listes complètes de plantes et d'animaux (environ || Guarda en este dispositivo todas las fotos de las fichas, los dibujos y las listas completas de plantas y animales (unos
+MB). Use Wi-Fi. Links to Species+ and DELTA, and the Photo ID trial, still need a connection unless already opened. || Mo). Utilisez le Wi-Fi. Les liens vers Species+ et DELTA, et l'essai Photo ID, exigent toujours une connexion sauf s'ils ont déjà été ouverts. || MB). Use Wi-Fi. Los enlaces a Species+ y DELTA, y la prueba Foto ID, siguen necesitando conexión salvo que ya se hayan abierto.
+Save offline copy || Enregistrer la copie hors ligne || Guardar copia sin conexión
+Remove it || La supprimer || Eliminarla
+Listing data checked ¤ December ¤ (Species+ export ¤-¤-¤) || Données d'inscription vérifiées le ¤ décembre ¤ (export Species+ ¤-¤-¤) || Datos de inclusión comprobados el ¤ de diciembre de ¤ (exportación de Species+ ¤-¤-¤)
+listed tree taxa in || taxons d'arbres inscrits en || taxones de árboles incluidos en
+identification entries, || fiches d'identification, || fichas de identificación,
+end-grain photographs, plus || photos du bois de bout, plus || fotografías de la testa, más
+¤ other listed trees and woody plants || ¤ autres arbres et plantes ligneuses inscrits || otros ¤ árboles y plantas leñosas incluidos
+with no timber profile. CITES Appendices in force from ¤ March ¤ (amendments adopted at CoP¤, Samarkand, ¤ Nov - ¤ Dec ¤), checked against the official Appendices and the Species+ export of ¤-¤-¤. || sans fiche bois. Annexes CITES en vigueur depuis le ¤ mars ¤ (amendements adoptés à la CoP¤, Samarcande, ¤ nov. - ¤ déc. ¤), vérifiées avec les Annexes officielles et l'export Species+ du ¤-¤-¤. || sin ficha de madera. Apéndices de la CITES en vigor desde el ¤ de marzo de ¤ (enmiendas adoptadas en la CoP¤, Samarcanda, ¤ nov. - ¤ dic. ¤), comprobados con los Apéndices oficiales y la exportación de Species+ del ¤-¤-¤.
+All || Tous || Todos
+all parts || toutes parties || todas las partes
+¤ of ¤ entries || ¤ fiches sur ¤ || ¤ de ¤ fichas
+Other listed trees and woody plants || Autres arbres et plantes ligneuses inscrits || Otros árboles y plantas leñosas incluidos
+listed taxa that are not normally traded as timber. They have no end-grain profile: tap a name for the listing, annotation and documents. || taxons inscrits qui ne sont normalement pas commercialisés comme bois. Ils n'ont pas de fiche de bois de bout : touchez un nom pour voir l'inscription, l'annotation et les documents. || taxones incluidos que normalmente no se comercian como madera. No tienen ficha de testa: toque un nombre para ver la inclusión, la anotación y los documentos.
+Taxon || Taxon || Taxón
+App. || Ann. || Ap.
+Annot. || Annot. || Anot.
+Native distribution || Répartition naturelle || Distribución natural
+none || aucune || ninguna
+Large listed groups with some tree-like members: || Grands groupes inscrits comprenant des membres arborescents : || Grandes grupos incluidos con algunos miembros arbóreos:
+cacti || cactus || cactus
+other cycads (Zamiaceae) || autres cycas (Zamiaceae) || otras cícadas (Zamiaceae)
+Any name, e.g. kosso or bubinga || Un nom, p. ex. kosso ou bubinga || Un nombre, p. ej. kosso o bubinga
+Open profile || Ouvrir la fiche || Abrir ficha
+Next timber || Bois suivant || Otra madera
+I heard || J'ai entendu || He oído
+Which name did you mean? || Quel nom vouliez-vous dire ? || ¿Qué nombre quería decir?
+look-alike, not listed || sosie, non inscrit || madera parecida, no incluida
+No listed name sounds like that. Try again, or type the name. || Aucun nom inscrit ne ressemble à cela. Réessayez ou tapez le nom. || Ningún nombre incluido suena así. Inténtelo de nuevo o escriba el nombre.
+No annotation: all parts || Sans annotation : toutes parties || Sin anotación: todas las partes
+☆ Add to favourites || ☆ Ajouter aux favoris || ☆ Añadir a favoritos
+Check a consignment || Vérifier un envoi || Comprobar un envío
+Compare my photo || Comparer ma photo || Comparar mi foto
+Start inspection record || Ouvrir un dossier d'inspection || Iniciar registro de inspección
+Print this sheet || Imprimer cette fiche || Imprimir esta ficha
+Copy link || Copier le lien || Copiar enlace
+Live listing on Species+ || Inscription en vigueur sur Species+ || Listado vigente en Species+
+Population covered: || Population couverte : || Población cubierta:
+What is controlled || Ce qui est contrôlé || Qué está controlado
+No annotation: || Sans annotation : || Sin anotación:
+No annotation: every part and derivative is controlled, including finished products. || Sans annotation : toutes les parties et tous les produits sont contrôlés, y compris les produits finis. || Sin anotación: todas las partes y derivados están controlados, incluidos los productos acabados.
+Controlled || Contrôlé || Controlado
+Logs / roundwood || Grumes / bois ronds || Trozas / madera en rollo
+HS ¤ || SH ¤ || SA ¤
+Sawn wood, sleepers || Bois sciés, traverses || Madera aserrada, traviesas
+HS ¤, ¤ || SH ¤, ¤ || SA ¤, ¤
+Veneer sheets || Feuilles de placage || Láminas de chapa
+Plywood || Contreplaqué || Madera contrachapada
+Transformed wood: flooring strips, decking, mouldings || Bois transformé : lames de parquet, terrasse, moulures || Madera transformada: tablillas para suelos, tarimas, molduras
+Wood chips, particles, sawdust || Copeaux, particules, sciure || Astillas, partículas, serrín
+Powder, extracts, essential oil, resin || Poudre, extraits, huile essentielle, résine || Polvo, extractos, aceite esencial, resina
+HS ¤, ¤, ¤ || SH ¤, ¤, ¤ || SA ¤, ¤, ¤
+Finished products: furniture, carvings, turned items, handicrafts || Produits finis : meubles, sculptures, objets tournés, artisanat || Productos acabados: muebles, tallas, artículos torneados, artesanía
+HS ¤, ¤ and others || SH ¤, ¤ et autres || SA ¤, ¤ y otros
+Finished musical instruments, parts and accessories || Instruments de musique finis, parties et accessoires || Instrumentos musicales acabados, partes y accesorios
+Seeds, pollen, leaves, fruits || Graines, pollen, feuilles, fruits || Semillas, polen, hojas, frutos
+Documents the consignment needs || Documents nécessaires pour l'envoi || Documentos que necesita el envío
+Export permit (or re-export certificate) || Permis d'exportation (ou certificat de réexportation) || Permiso de exportación (o certificado de reexportación)
+and || et || y
+an import permit issued first by the importing country. Trade for primarily commercial purposes is not allowed. || un permis d'importation délivré au préalable par le pays importateur. Le commerce à des fins principalement commerciales n'est pas autorisé. || un permiso de importación expedido antes por el país importador. No se permite el comercio con fines primordialmente comerciales.
+How to check a permit || Comment vérifier un permis || Cómo comprobar un permiso
+End grain under the lens || Le bois de bout sous la loupe || La testa bajo la lupa
+phone camera + ¤x macro lens || appareil photo de téléphone + objectif macro ¤x || cámara de teléfono + lente macro ¤x
+Full credits || Tous les crédits || Créditos completos
+DELTA key (CITESwoodID) || Clé DELTA (CITESwoodID) || Clave DELTA (CITESwoodID)
+Open || Ouvrir || Abrir
+on DELTA || sur DELTA || en DELTA
+Interactive key || Clé interactive || Clave interactiva
+All DELTA descriptions || Toutes les descriptions DELTA || Todas las descripciones DELTA
+Description, macroscopic images and identification key by the Thünen Institute (Richter, Gembruch and Koch). Opens on delta-intkey.com. || Description, images macroscopiques et clé d'identification de l'Institut Thünen (Richter, Gembruch et Koch). S'ouvre sur delta-intkey.com. || Descripción, imágenes macroscópicas y clave de identificación del Instituto Thünen (Richter, Gembruch y Koch). Se abre en delta-intkey.com.
+What to look for. || Ce qu'il faut chercher. || Qué buscar.
+Dark heartwood with black streaks + rose scent + medium pores (few, solitary/short multiples) + banded/aliform parenchyma + very fine rays. Cannot be separated reliably from other Dalbergia (esp. D. spruceana, D. latifolia) by hand lens alone. || Bois de cœur foncé veiné de noir + odeur de rose + pores moyens (peu nombreux, isolés ou en courtes files) + parenchyme en bandes et aliforme + rayons très fins. Ne peut être distingué de façon fiable des autres Dalbergia (surtout D. spruceana et D. latifolia) à la loupe seule. || Duramen oscuro con vetas negras + olor a rosa + poros medianos (escasos, solitarios o en series cortas) + parénquima en bandas y aliforme + radios muy finos. No se puede separar con seguridad de otras Dalbergia (sobre todo D. spruceana y D. latifolia) solo con lupa.
+Parenchyma forms fine wavy tangential bands and lozenge-aliform patches around pores || Parenchyme en fines bandes tangentielles ondulées et en losanges aliformes autour des pores || Parénquima en finas bandas tangenciales onduladas y manchas aliformes romboidales alrededor de los poros
+Show the schematic drawing || Afficher le dessin schématique || Mostrar el dibujo esquemático
+Schematic drawing of the end grain || Dessin schématique du bois de bout || Dibujo esquemático de la testa
+Schematic drawing built from the features below. Not a photograph. || Dessin schématique construit à partir des caractères ci-dessous. Ce n'est pas une photographie. || Dibujo esquemático hecho a partir de los rasgos siguientes. No es una fotografía.
+Features at ¤x || Caractères au ¤x || Rasgos a ¤x
+hardwood || feuillu || frondosa
+Porosity || Porosité || Porosidad
+diffuse || diffuse || difusa
+Pore size || Taille des pores || Tamaño de los poros
+medium || moyens || medianos
+Pore frequency || Fréquence des pores || Frecuencia de los poros
+few || peu nombreux || pocos
+Pore arrangement || Disposition des pores || Disposición de los poros
+mixed || mixte || mixta
+Pore contents || Contenu des pores || Contenido de los poros
+dark red-brown gum in some pores || gomme brun-rouge foncé dans certains pores || goma marrón rojiza oscura en algunos poros
+Axial parenchyma || Parenchyme axial || Parénquima axial
+Rays || Rayons || Radios
+fine || fins || finos
+Ripple marks (side face) || Plans ligneux étagés (face latérale) || Estratificación (cara lateral)
+variable || variable || variable
+Resin canals || Canaux résinifères || Canales resiníferos
+no || non || no
+In the hand || Dans la main || En la mano
+Heartwood || Bois de cœur || Duramen
+Dark chocolate-brown to purplish/reddish brown with irregular black streaks (spider-web figure); oily feel. || Brun chocolat foncé à brun violacé ou rougeâtre, veines noires irrégulières (dessin en toile d'araignée) ; toucher gras. || Marrón chocolate oscuro a marrón violáceo o rojizo con vetas negras irregulares (dibujo de telaraña); tacto aceitoso.
+Sapwood || Aubier || Albura
+Pale yellowish-white, sharply demarcated. || Blanc jaunâtre pâle, nettement délimité. || Blanco amarillento pálido, bien delimitada.
+Density || Densité || Densidad
+Smell || Odeur || Olor
+Distinct sweet, rose-like scent when freshly cut. || Odeur nette et douce de rose à la coupe fraîche. || Olor claro y dulce a rosa en el corte fresco.
+Native range || Aire naturelle || Área natural
+Atlantic coastal forest of eastern Brazil (Bahia to Minas Gerais / Espírito Santo). || Forêt atlantique côtière de l'est du Brésil (de Bahia au Minas Gerais / Espírito Santo). || Bosque atlántico costero del este de Brasil (de Bahía a Minas Gerais / Espírito Santo).
+Listed since || Inscrit depuis || Incluida desde
+Look-alikes to rule out || Sosies à écarter || Maderas parecidas que hay que descartar
+DELTA key || Clé DELTA || Clave DELTA
+Compare end grain || Comparer le bois de bout || Comparar la testa
+Not CITES-listed || Non inscrit à la CITES || No incluida en la CITES
+photos on The Wood Database || photos sur The Wood Database || fotos en The Wood Database
+Beyond the hand lens: || Au-delà de la loupe : || Más allá de la lupa:
+Fluorescence of ethanol extract, DART-TOF mass spectrometry and DNA have been used to separate D. nigra from look-alikes; macroscopic ID = genus level only. || La fluorescence de l'extrait à l'éthanol, la spectrométrie de masse DART-TOF et l'ADN ont permis de séparer D. nigra de ses sosies ; identification macroscopique = niveau du genre seulement. || La fluorescencia del extracto en etanol, la espectrometría de masas DART-TOF y el ADN han servido para separar D. nigra de las especies parecidas; identificación macroscópica = solo nivel de género.
+Listed taxon || Taxon inscrit || Taxón incluido
+Trade name || Nom commercial || Nombre comercial
+Key || Clé || Clave
+From the Species+ export of ¤-¤-¤. Genus-wide listings cover every species of the genus within the stated populations, including names not shown here. || D'après l'export Species+ du ¤-¤-¤. Une inscription de genre entier couvre toutes les espèces du genre dans les populations indiquées, y compris les noms absents de cette liste. || Según la exportación de Species+ del ¤-¤-¤. La inclusión de un género entero cubre todas sus especies dentro de las poblaciones indicadas, incluidos los nombres que no aparecen aquí.
+Other names used on documents || Autres noms utilisés sur les documents || Otros nombres usados en los documentos
+Published reference photographs and sources || Photos de référence publiées et sources || Fotografías de referencia publicadas y fuentes
+: DELTA description, CITESwoodID (Thünen Institute) || : description DELTA, CITESwoodID (Thünen Institute) || : descripción DELTA, CITESwoodID (Thünen Institute)
+Recently viewed || Consultés récemment || Vistos recientemente
+Clear || Effacer || Borrar
+This timber || Ce bois || Esta madera
+Look-alike || Sosie || Madera parecida
+Tap a photo to open it full size. Magnification can differ between photos: compare the pattern of pores, pale tissue and rays, not their size. || Touchez une photo pour l'ouvrir en taille réelle. Le grossissement peut varier d'une photo à l'autre : comparez la disposition des pores, du tissu clair et des rayons, pas leur taille. || Toque una foto para abrirla a tamaño completo. El aumento puede variar entre fotos: compare el patrón de poros, tejido claro y radios, no su tamaño.
+CITESwoodID has no description page for this timber. || CITESwoodID n'a pas de page de description pour ce bois. || CITESwoodID no tiene página de descripción para esta madera.
+Pale, non-resinous softwood with NO resin canals and no colour difference between heartwood and sapwood. Typical 'fir' - genus level only. Mostly traded as Christmas trees/branches rather than timber. || Résineux clair, non résineux au toucher, SANS canaux résinifères ni différence de couleur entre cœur et aubier. « Sapin » typique : niveau du genre seulement. Commercialisé surtout comme sapins de Noël ou branches plutôt que comme bois. || Conífera clara, no resinosa, SIN canales resiníferos ni diferencia de color entre duramen y albura. «Abeto» típico: solo nivel de género. Se comercia sobre todo como árboles o ramas de Navidad, más que como madera.
+Growth rings distinct; earlywood-latewood transition fairly abrupt || Cernes distincts ; passage du bois initial au bois final assez brusque || Anillos de crecimiento visibles; paso de madera temprana a tardía bastante brusco
+No normal resin canals (traumatic canals in tangential rows possible) || Pas de canaux résinifères normaux (canaux traumatiques en files tangentielles possibles) || Sin canales resiníferos normales (posibles canales traumáticos en filas tangenciales)
+softwood || résineux || conífera
+none noted || aucun relevé || ninguno observado
+not visible || non visible || no visible
+Creamy white to pale buff; no distinct heartwood colour. || Blanc crème à chamois pâle ; pas de cœur coloré distinct. || Blanco crema a beige pálido; sin duramen de color distinto.
+Not distinct from heartwood. || Non distinct du bois de cœur. || No se distingue del duramen.
+Faint, sometimes unpleasant when green; non-resinous. || Faible, parfois désagréable à l'état vert ; non résineuse. || Débil, a veces desagradable en verde; no resinoso.
+Highlands of southern Mexico, Guatemala, Honduras, El Salvador. || Hautes terres du sud du Mexique, Guatemala, Honduras, El Salvador. || Tierras altas del sur de México, Guatemala, Honduras, El Salvador.
+DNA/provenance only; macroscopic ID cannot separate from other firs. || ADN ou provenance seulement ; l'examen macroscopique ne le sépare pas des autres sapins. || Solo ADN o procedencia; el examen macroscópico no lo separa de otros abetos.
+Uniform, fine-textured softwood with faint growth rings and no resin canals. Separation from other Araucaria (e.g. Paraná pine A. angustifolia) needs microscopy or DNA. || Résineux homogène à grain fin, cernes peu marqués, sans canaux résinifères. La séparation d'autres Araucaria (p. ex. le pin de Paraná, A. angustifolia) exige la microscopie ou l'ADN. || Conífera uniforme de textura fina, anillos poco marcados y sin canales resiníferos. Separarla de otras Araucaria (p. ej. el pino de Paraná, A. angustifolia) exige microscopía o ADN.
+Growth rings indistinct to faint; gradual transition || Cernes indistincts à peu marqués ; transition graduelle || Anillos indistintos o poco marcados; transición gradual
+Very uniform, fine texture || Grain très homogène et fin || Textura muy uniforme y fina
+Resin-filled ray cells may appear as tiny dark specks || Les cellules de rayon remplies de résine peuvent apparaître comme de minuscules points foncés || Las células de los radios llenas de resina pueden verse como puntitos oscuros
+Pale yellowish to light brown, sometimes with a pinkish tinge. || Jaunâtre pâle à brun clair, parfois teinté de rose. || Amarillento pálido a marrón claro, a veces con tono rosado.
+Not clearly distinct. || Peu distinct. || Poco diferenciada.
+None distinctive. || Aucune odeur caractéristique. || Sin olor característico.
+Andes of south-central Chile and western Argentina. || Andes du centre-sud du Chili et de l'ouest de l'Argentine. || Andes del centro-sur de Chile y oeste de Argentina.
+Microscopy (araucarioid pitting) for genus; DNA for species. || Microscopie (ponctuations araucarioïdes) pour le genre ; ADN pour l'espèce. || Microscopía (punteaduras araucarioides) para el género; ADN para la especie.
+Reddish non-resin-canal softwood with very narrow regular growth rings and cedar scent. Typical shingles, roof tiles, furniture of old-growth origin. || Résineux rougeâtre sans canaux résinifères, cernes très étroits et réguliers, odeur de cèdre. Produits typiques : bardeaux, tuiles de bois, meubles issus de vieux peuplements. || Conífera rojiza sin canales resiníferos, con anillos muy estrechos y regulares y olor a cedro. Productos típicos: tejuelas y muebles de árboles muy viejos.
+Growth rings distinct, often extremely narrow (old trees > 1,000 years) || Cernes distincts, souvent extrêmement étroits (vieux arbres de plus de 1 000 ans) || Anillos visibles, a menudo muy estrechos (árboles viejos de más de 1000 años)
+Gradual earlywood-latewood transition || Passage graduel du bois initial au bois final || Transición gradual de madera temprana a tardía
+Axial parenchyma (resinous) sometimes visible as dark dots || Parenchyme axial (résineux) parfois visible en points foncés || Parénquima axial (resinoso) a veces visible como puntos oscuros
+Reddish-brown to dark red-brown; old-growth wood often with very narrow, regular rings. || Brun rougeâtre à brun-rouge foncé ; les vieux bois ont souvent des cernes très étroits et réguliers. || Marrón rojizo a marrón rojo oscuro; la madera vieja suele tener anillos muy estrechos y regulares.
+Narrow, pale yellowish. || Étroit, jaunâtre pâle. || Estrecha, amarillento pálido.
+Mild cedar-like scent. || Légère odeur de cèdre. || Olor suave a cedro.
+Coastal and Andean ranges of southern Chile and adjacent Argentina. || Cordillères côtière et andine du sud du Chili et zones voisines de l'Argentine. || Cordilleras costera y andina del sur de Chile y zonas vecinas de Argentina.
+Microscopy of cross-field pitting; DNA. || Microscopie des ponctuations de champ de croisement ; ADN. || Microscopía de las punteaduras del campo de cruce; ADN.
+Aromatic, fine-textured cypress-type softwood without resin canals; from Patagonia. Hand lens gives family level only. || Résineux aromatique à grain fin, type cyprès, sans canaux résinifères ; de Patagonie. La loupe ne donne que la famille. || Conífera aromática de textura fina, tipo ciprés, sin canales resiníferos; de la Patagonia. La lupa solo da la familia.
+Narrow distinct growth rings || Cernes étroits et distincts || Anillos estrechos y visibles
+Very durable, fine and even texture || Très durable, grain fin et homogène || Muy duradera, textura fina y uniforme
+Yellowish to light reddish-brown. || Jaunâtre à brun rougeâtre clair. || Amarillento a marrón rojizo claro.
+Pale. || Pâle. || Pálida.
+Aromatic, cypress-like. || Aromatique, rappelant le cyprès. || Aromático, parecido al ciprés.
+Southern Chile and Argentina (Patagonia), wetlands. || Sud du Chili et Argentine (Patagonie), zones humides. || Sur de Chile y Argentina (Patagonia), humedales.
+Microscopy/DNA. || Microscopie ou ADN. || Microscopía o ADN.
+All populations. Transferred from Appendix I to Appendix II at CoP¤ (in force ¤ March ¤) with a ZERO export quota for wild-taken specimens traded for commercial purposes || Toutes les populations. Transféré de l'Annexe I à l'Annexe II à la CoP¤ (en vigueur le ¤ mars ¤) avec un quota d'exportation ZÉRO pour les spécimens prélevés dans la nature et commercialisés à des fins commerciales || Todas las poblaciones. Transferida del Apéndice I al Apéndice II en la CoP¤ (en vigor el ¤ de marzo de ¤) con cupo de exportación CERO para especímenes silvestres comercializados con fines comerciales
+Export permit from the exporting country, or a re-export certificate. CITES itself needs no import permit; many countries, including the EU, require one. || Permis d'exportation du pays exportateur, ou certificat de réexportation. La CITES elle-même n'exige pas de permis d'importation ; de nombreux pays, dont ceux de l'UE, en exigent un. || Permiso de exportación del país exportador, o certificado de reexportación. La CITES en sí no exige permiso de importación; muchos países, incluidos los de la UE, sí lo exigen.
+magnification not stated || grossissement non indiqué || aumento no indicado
+Featureless, uniform yellowish softwood without resin canals and with indistinct rings (typical Podocarpus). || Résineux jaunâtre homogène, sans caractère marquant, sans canaux résinifères, cernes indistincts (Podocarpus typique). || Conífera amarillenta uniforme, sin rasgos marcados ni canales resiníferos, con anillos indistintos (Podocarpus típico).
+Growth rings indistinct || Cernes indistincts || Anillos indistintos
+Very uniform texture, no resin canals || Grain très homogène, pas de canaux résinifères || Textura muy uniforme, sin canales resiníferos
+Uniform pale yellowish-brown. || Brun jaunâtre pâle uniforme. || Marrón amarillento pálido uniforme.
+Not distinct. || Non distinct. || No diferenciada.
+None. || Aucune. || Ninguno.
+Andean Yungas of Argentina and Bolivia. || Yungas andines d'Argentine et de Bolivie. || Yungas andinas de Argentina y Bolivia.
+DNA for species. || ADN pour l'espèce. || ADN para la especie.
+All species except D. nigra (App. I). D. cochinchinensis = #¤; Mexican populations = #¤. Madagascar has a zero export quota for its populations (Notification ¤/¤). || Toutes les espèces sauf D. nigra (Ann. I). D. cochinchinensis = #¤ ; populations du Mexique = #¤. Madagascar a un quota d'exportation zéro pour ses populations (Notification ¤/¤). || Todas las especies salvo D. nigra (Ap. I). D. cochinchinensis = #¤; poblaciones de México = #¤. Madagascar tiene cupo de exportación cero para sus poblaciones (Notificación ¤/¤).
+All parts and derivatives. Exempt: finished products with up to ¤ kg of wood of each listed species per shipment (species weights are not added together); finished musical instruments, parts and accessories; leaves, flowers, fruits, seeds. Dalbergia cochinchinensis follows #¤ and Dalbergia from Mexico follows #¤. || Toutes les parties et tous les produits. Exemptés : produits finis contenant jusqu'à ¤ kg de bois de chaque espèce inscrite par envoi (les poids des espèces ne s'additionnent pas) ; instruments de musique finis, parties et accessoires ; feuilles, fleurs, fruits, graines. Dalbergia cochinchinensis suit #¤ et le Dalbergia du Mexique suit #¤. || Todas las partes y derivados. Exentos: productos acabados con hasta ¤ kg de madera de cada especie incluida por envío (los pesos de las especies no se suman); instrumentos musicales acabados, partes y accesorios; hojas, flores, frutos, semillas. Dalbergia cochinchinensis sigue #¤ y la Dalbergia de México sigue #¤.
+Depends || Selon le cas || Depende
+Not controlled || Non contrôlé || No controlado
+GENUS LEVEL: diffuse-porous, few medium/large pores, fine banded + aliform parenchyma, storied rays (ripple marks), dark often fragrant heartwood. Treat any wood matching this pattern as SUSPECT Dalbergia (CITES App II) until proven otherwise. || NIVEAU DU GENRE : pores diffus, peu nombreux, moyens à grands, parenchyme en fines bandes + aliforme, rayons étagés (plans ligneux étagés), bois de cœur foncé souvent odorant. Traitez tout bois répondant à ce schéma comme un Dalbergia SUSPECT (CITES Ann. II) jusqu'à preuve du contraire. || NIVEL DE GÉNERO: porosidad difusa, pocos poros medianos o grandes, parénquima en bandas finas + aliforme, radios estratificados, duramen oscuro a menudo fragante. Trate toda madera con este patrón como Dalbergia SOSPECHOSA (CITES Ap. II) mientras no se demuestre lo contrario.
+Rays and parenchyma storied: ripple marks often visible on tangential face || Rayons et parenchyme étagés : plans ligneux souvent visibles sur la face tangentielle || Radios y parénquima estratificados: la estratificación suele verse en la cara tangencial
+Fine, regularly spaced parenchyma bands (sometimes wavy) between pores || Fines bandes de parenchyme régulièrement espacées (parfois ondulées) entre les pores || Bandas finas de parénquima regularmente espaciadas (a veces onduladas) entre los poros
+Rays very fine - barely visible even at ¤x || Rayons très fins, à peine visibles même au ¤x || Radios muy finos, apenas visibles incluso a ¤x
+red-brown to black gum in some pores || gomme brun-rouge à noire dans certains pores || goma marrón rojiza a negra en algunos poros
+yes || oui || sí
+Very variable: purple-brown, red-orange, chocolate, nearly black; often streaked. || Très variable : brun violacé, rouge orangé, chocolat, presque noir ; souvent veiné. || Muy variable: marrón violáceo, rojo anaranjado, chocolate, casi negro; a menudo veteado.
+Pale, sharply demarcated. || Pâle, nettement délimité. || Pálida, bien delimitada.
+Many species fragrant (rose, spicy, sweet) when cut or sanded. || Beaucoup d'espèces odorantes (rose, épicé, doux) à la coupe ou au ponçage. || Muchas especies fragantes (rosa, especiado, dulce) al cortar o lijar.
+Pantropical: Central & South America, Africa, Madagascar, South & Southeast Asia (c. ¤-¤ species). || Pantropical : Amérique centrale et du Sud, Afrique, Madagascar, Asie du Sud et du Sud-Est (env. ¤-¤ espèces). || Pantropical: América Central y del Sur, África, Madagascar, Asia meridional y sudoriental (unas ¤-¤ especies).
+DART-TOF mass spectrometry, NIR spectroscopy and DNA barcoding are used to reach species level; macroscopic = genus/group. || La spectrométrie de masse DART-TOF, la spectroscopie NIR et le code-barres ADN permettent d'atteindre l'espèce ; macroscopique = genre ou groupe. || La espectrometría de masas DART-TOF, la espectroscopía NIR y los códigos de barras de ADN permiten llegar a la especie; macroscópico = género o grupo.
+Filter this list || Filtrer cette liste || Filtrar esta lista
+You have mail! || Vous avez du courrier ! || ¡Tiene correo!
+All populations of the three species || Toutes les populations des trois espèces || Todas las poblaciones de las tres especies
+hand-lens scale photo (XyloTron), exact width not stated || photo à l'échelle de la loupe (XyloTron), largeur exacte non indiquée || foto a escala de lupa (XyloTron), ancho exacto no indicado
+Microscope sections (¤): far more magnified than a ¤x lens || Coupes microscopiques (¤) : bien plus grossies qu'avec une loupe ¤x || Cortes microscópicos (¤): mucho más ampliados que con una lupa ¤x
+For specialists. Do not compare these with what you see through a hand lens. || Pour spécialistes. Ne les comparez pas à ce que vous voyez à la loupe. || Para especialistas. No los compare con lo que ve con la lupa.
+microscope section (more magnified than a hand lens) || coupe microscopique (plus grossie qu'à la loupe) || corte microscópico (más ampliado que con lupa)
+Pinkish-red, purple-veined heartwood; medium pores often gum-filled; aliform-confluent parenchyma; NO ripple marks (helps separate from Dalbergia and Pterocarpus). Three listed species cannot be separated from each other or from unlisted Guibourtia (e.g. G. ehie - ovangkol) by hand lens. || Bois de cœur rouge rosé veiné de violet ; pores moyens souvent remplis de gomme ; parenchyme aliforme-confluent ; PAS de plans ligneux étagés (aide à le séparer de Dalbergia et Pterocarpus). Les trois espèces inscrites ne se distinguent à la loupe ni entre elles ni des Guibourtia non inscrits (p. ex. G. ehie, ovangkol). || Duramen rojo rosado con vetas moradas; poros medianos a menudo llenos de goma; parénquima aliforme-confluente; SIN estratificación (ayuda a separarla de Dalbergia y Pterocarpus). Con lupa, las tres especies incluidas no se separan entre sí ni de las Guibourtia no incluidas (p. ej. G. ehie, ovangkol).
+Gum (resin) streaks; occasional axial intercellular canals || Traînées de gomme (résine) ; canaux intercellulaires axiaux occasionnels || Vetas de goma (resina); canales intercelulares axiales ocasionales
+Interlocked/ wavy grain || Contrefil ou fil ondulé || Grano entrelazado u ondulado
+reddish-brown gum common in pores || gomme brun rougeâtre fréquente dans les pores || goma marrón rojiza frecuente en los poros
+Pinkish-red to reddish-brown with darker purple or red veins; figured (pommele, waterfall). || Rouge rosé à brun rougeâtre avec veines violettes ou rouges plus foncées ; figuré (pommelé, cascade). || Rojo rosado a marrón rojizo con vetas moradas o rojas más oscuras; con figura (pomelé, cascada).
+Pale straw, distinct. || Paille pâle, distinct. || Color paja pálido, diferenciada.
+Unpleasant when wet/green, none when dry. || Désagréable à l'état humide ou vert, aucune à l'état sec. || Desagradable en húmedo o verde, ninguno en seco.
+Central Africa: Cameroon, Gabon, Equatorial Guinea, Rep. Congo, DR Congo. || Afrique centrale : Cameroun, Gabon, Guinée équatoriale, Rép. du Congo, RD Congo. || África central: Camerún, Gabón, Guinea Ecuatorial, Rep. del Congo, RD Congo.
+DNA/mass spec for species. || ADN ou spectrométrie de masse pour l'espèce. || ADN o espectrometría de masas para la especie.
+All populations. Since ¤ covered by the Pterocarpus spp. (African populations) listing with annotation #¤. Recommendations to suspend commercial trade have applied to several range States since ¤, and others have zero export quotas. Mali's suspension is partly withdrawn (Notification ¤/¤, June ¤). The Standing Committee reviewed all range States in November ¤: check the current CITES list of suspensions || Toutes les populations. Depuis ¤, couvert par l'inscription de Pterocarpus spp. (populations d'Afrique) avec l'annotation #¤. Des recommandations de suspension du commerce s'appliquent à plusieurs États de l'aire de répartition depuis ¤, et d'autres ont un quota d'exportation zéro. La suspension du Mali est partiellement levée (Notification ¤/¤, juin ¤). Le Comité permanent a examiné tous les États de l'aire en novembre ¤ : consultez la liste CITES actuelle des suspensions || Todas las poblaciones. Desde ¤ cubierta por la inclusión de Pterocarpus spp. (poblaciones de África) con la anotación #¤. Desde ¤ se aplican recomendaciones de suspender el comercio a varios Estados del área de distribución, y otros tienen cupo de exportación cero. La suspensión de Malí se ha retirado en parte (Notificación ¤/¤, junio de ¤). El Comité Permanente examinó a todos los Estados del área en noviembre de ¤: consulte la lista CITES actual de suspensiones
+Logs, sawn wood, veneer sheets, plywood and transformed wood (HS ¤). || Grumes, bois sciés, feuilles de placage, contreplaqué et bois transformé (SH ¤). || Trozas, madera aserrada, láminas de chapa, contrachapado y madera transformada (SA ¤).
+microscope section, scale bar ¤ micrometres (more magnified than a hand lens) || coupe microscopique, échelle ¤ micromètres (plus grossie qu'à la loupe) || corte microscópico, escala ¤ micrómetros (más ampliado que con lupa)
+Red-purple 'rosewood' with semi-ring-porous tendency, fine wavy parenchyma bands and clear ripple marks. Top species in illegal West African hongmu log trade (round logs, squared beams). Annotation #¤ since ¤: logs, sawn wood, veneer, plywood and transformed wood. || « Bois de rose » rouge violacé à tendance semi-poreuse, fines bandes ondulées de parenchyme et plans ligneux étagés nets. Première espèce du trafic ouest-africain de grumes pour le hongmu (grumes rondes, poutres équarries). Annotation #¤ depuis ¤ : grumes, bois sciés, placage, contreplaqué et bois transformé. || «Palisandro» rojo violáceo con tendencia a porosidad semianular, finas bandas onduladas de parénquima y estratificación clara. Principal especie del comercio ilegal de trozas de África occidental para hongmu (trozas redondas, vigas escuadradas). Anotación #¤ desde ¤: trozas, madera aserrada, chapa, contrachapado y madera transformada.
+Distinct fine wavy parenchyma bands (Pterocarpus pattern) || Fines bandes ondulées de parenchyme bien nettes (schéma Pterocarpus) || Bandas finas y onduladas de parénquima bien visibles (patrón Pterocarpus)
+Pores tend to be larger in earlywood (semi-ring porous tendency) || Pores souvent plus grands dans le bois initial (tendance semi-poreuse) || Poros a menudo mayores en la madera temprana (tendencia semianular)
+Ripple marks clear on tangential face || Plans ligneux étagés nets sur la face tangentielle || Estratificación clara en la cara tangencial
+semi-ring || semi-poreuse || semianular
+moderate || modérés || moderados
+dark red gum in some pores || gomme rouge foncé dans certains pores || goma roja oscura en algunos poros
+Golden-red to purplish red-brown with darker streaks. || Rouge doré à brun-rouge violacé, veines plus foncées. || Rojo dorado a marrón rojizo violáceo con vetas más oscuras.
+Pale, wide. || Pâle, large. || Pálida, ancha.
+Faint, slightly sweet. || Faible, légèrement douce. || Débil, ligeramente dulce.
+West African savanna: Senegal to Cameroon / Central African Republic. || Savane d'Afrique de l'Ouest : du Sénégal au Cameroun et à la République centrafricaine. || Sabana de África occidental: de Senegal a Camerún y la República Centroafricana.
+DART-TOF MS and NIR separate P. erinaceus from P. tinctorius/santalinus; DNA. || La spectrométrie DART-TOF et la NIR séparent P. erinaceus de P. tinctorius et P. santalinus ; ADN. || DART-TOF y NIR separan P. erinaceus de P. tinctorius y P. santalinus; ADN.
+Only logs, wood chips, powder and extracts. Sawn wood and finished products are not covered by CITES (national law may still apply). || Seulement les grumes, copeaux, poudre et extraits. Les bois sciés et les produits finis ne sont pas couverts par la CITES (le droit national peut s'appliquer). || Solo trozas, astillas, polvo y extractos. La madera aserrada y los productos acabados no están cubiertos por la CITES (puede aplicarse la ley nacional).
+Extremely dense, very dark red, non-fragrant wood; parenchyma in fine wavy bands; ripple marks; red dye leaches into water/alcohol. Annotation #¤: logs, chips, powder and extracts only. || Bois extrêmement dense, rouge très foncé, sans parfum ; parenchyme en fines bandes ondulées ; plans ligneux étagés ; un colorant rouge passe dans l'eau ou l'alcool. Annotation #¤ : grumes, copeaux, poudre et extraits seulement. || Madera muy densa, rojo muy oscuro, sin fragancia; parénquima en finas bandas onduladas; estratificación; suelta tinte rojo en agua o alcohol. Anotación #¤: solo trozas, astillas, polvo y extractos.
+Wavy-grain ('wavy red sanders') prized || Le fil ondulé (« wavy red sanders ») est très recherché || El grano ondulado («wavy red sanders») es muy apreciado
+Shavings in water give red colour (santalin) - quick field indicator || Des copeaux dans l'eau donnent une couleur rouge (santaline) : indice rapide sur le terrain || Las virutas en agua dan color rojo (santalina): indicio rápido de campo
+Typically traded as billets/logs with bark removed, often smuggled as roots/chips || Commercialisé surtout en billes ou grumes écorcées, souvent en contrebande sous forme de racines ou copeaux || Se comercia sobre todo en trozas descortezadas; a menudo se pasa de contrabando como raíces o astillas
+dark red deposits || dépôts rouge foncé || depósitos rojo oscuro
+Very dark blood-red to purplish-black; red pigment (santalin) stains water and fingers. || Rouge sang très foncé à noir violacé ; le pigment rouge (santaline) tache l'eau et les doigts. || Rojo sangre muy oscuro a negro violáceo; el pigmento rojo (santalina) mancha el agua y los dedos.
+Whitish, sharply demarcated. || Blanchâtre, nettement délimité. || Blanquecina, bien delimitada.
+None (despite the name it is NOT fragrant - unlike true sandalwood Santalum). || Aucune (malgré son nom, il n'est PAS parfumé, contrairement au vrai santal, Santalum). || Ninguno (pese a su nombre NO es fragante, a diferencia del sándalo verdadero, Santalum).
+Endemic to the southern Eastern Ghats, Andhra Pradesh / Tamil Nadu, India. || Endémique du sud des Ghats orientaux, Andhra Pradesh / Tamil Nadu, Inde. || Endémica del sur de los Ghats orientales, Andhra Pradesh / Tamil Nadu, India.
+Mass spectrometry and NIR distinguish from P. tinctorius; DNA. || La spectrométrie de masse et la NIR le distinguent de P. tinctorius ; ADN. || La espectrometría de masas y la NIR la distinguen de P. tinctorius; ADN.
+All populations. Listed in ¤ with #¤; since ¤ covered by the Pterocarpus spp. (African populations) listing with annotation #¤ || Toutes les populations. Inscrit en ¤ avec #¤ ; depuis ¤, couvert par l'inscription de Pterocarpus spp. (populations d'Afrique) avec l'annotation #¤ || Todas las poblaciones. Incluida en ¤ con #¤; desde ¤ cubierta por la inclusión de Pterocarpus spp. (poblaciones de África) con la anotación #¤
+Red Pterocarpus pattern (banded parenchyma, ripple marks). Shipments of red logs out of southern/eastern Africa to Asia should be treated as suspect mukula/red sanders. || Schéma Pterocarpus rouge (parenchyme en bandes, plans ligneux étagés). Les envois de grumes rouges d'Afrique australe ou orientale vers l'Asie doivent être traités comme mukula ou santal rouge suspects. || Patrón de Pterocarpus rojo (parénquima en bandas, estratificación). Los envíos de trozas rojas de África meridional u oriental a Asia deben tratarse como posible mukula o sándalo rojo.
+Very similar to P. santalinus; often traded fraudulently as 'red sandalwood' || Très proche de P. santalinus ; souvent vendu frauduleusement comme « santal rouge » || Muy parecida a P. santalinus; a menudo se vende de forma fraudulenta como «sándalo rojo»
+red gum || gomme rouge || goma roja
+Bright red to deep red-brown, darkening with exposure. || Rouge vif à brun-rouge profond, fonçant à la lumière. || Rojo vivo a marrón rojizo intenso, se oscurece con la exposición.
+DR Congo (Katanga), Zambia, Tanzania, Malawi, Angola, Mozambique. || RD Congo (Katanga), Zambie, Tanzanie, Malawi, Angola, Mozambique. || RD Congo (Katanga), Zambia, Tanzania, Malaui, Angola, Mozambique.
+DART-TOF MS / NIR. || Spectrométrie DART-TOF ou NIR. || DART-TOF o NIR.
+Populations of Africa only || Populations d'Afrique seulement || Solo poblaciones de África
+Same genus pattern as above. Proposal at CoP¤ to remove Central African P. soyauxii was REJECTED - still listed. || Même schéma de genre que ci-dessus. La proposition de la CoP¤ de retirer P. soyauxii d'Afrique centrale a été REJETÉE : toujours inscrit. || Mismo patrón de género que la anterior. La propuesta de la CoP¤ de retirar P. soyauxii de África central fue RECHAZADA: sigue incluida.
+Parenchyma in fine wavy bands alternating with pores || Parenchyme en fines bandes ondulées alternant avec les pores || Parénquima en finas bandas onduladas alternando con los poros
+Storied structure || Structure étagée || Estructura estratificada
+large || grands || grandes
+red-brown gum || gomme brun-rouge || goma marrón rojiza
+Orange-red (padauk) to golden-brown (kiaat/muninga). || Rouge orangé (padouk) à brun doré (kiaat/muninga). || Rojo anaranjado (padauk) a marrón dorado (kiaat/muninga).
+Faint. || Faible. || Débil.
+Sub-Saharan Africa. || Afrique subsaharienne. || África subsahariana.
+DNA / mass spec for species. || ADN ou spectrométrie de masse pour l'espèce. || ADN o espectrometría de masas para la especie.
+S. macrophylla: Neotropics only (plantations in Asia/Fiji not covered) || S. macrophylla : Néotropiques seulement (plantations d'Asie et des Fidji non couvertes) || S. macrophylla: solo Neotrópico (no cubre plantaciones de Asia y Fiyi)
+All parts and derivatives including finished products; seeds are exempt. || Toutes les parties et tous les produits, y compris les produits finis ; les graines sont exemptées. || Todas las partes y derivados, incluidos los productos acabados; las semillas están exentas.
+Only logs, sawn wood and veneer sheets. || Seulement les grumes, bois sciés et feuilles de placage. || Solo trozas, madera aserrada y láminas de chapa.
+Only logs, sawn wood, veneer sheets and plywood. || Seulement les grumes, bois sciés, feuilles de placage et contreplaqué. || Solo trozas, madera aserrada, láminas de chapa y contrachapado.
+Listing text: S. macrophylla #¤ (Neotropical populations); S. humilis #¤; S. mahagoni #¤ || Texte de l'inscription : S. macrophylla #¤ (populations néotropicales) ; S. humilis #¤ ; S. mahagoni #¤ || Texto de la inclusión: S. macrophylla #¤ (poblaciones neotropicales); S. humilis #¤; S. mahagoni #¤
+Diffuse-porous reddish wood with medium pores (solitary + short radial multiples), white or dark gum deposits, distinct marginal parenchyma lines and frequent ripple marks. || Bois rougeâtre à pores diffus, moyens (isolés + courtes files radiales), dépôts de gomme blancs ou foncés, lignes de parenchyme marginal nettes et plans ligneux étagés fréquents. || Madera rojiza de porosidad difusa con poros medianos (solitarios + series radiales cortas), depósitos de goma blancos u oscuros, líneas claras de parénquima marginal y estratificación frecuente.
+Distinct pale lines of marginal (terminal) parenchyma delimit growth rings || Des lignes claires de parenchyme marginal (terminal) délimitent les cernes || Líneas claras de parénquima marginal (terminal) delimitan los anillos
+Ripple marks frequently present on tangential face || Plans ligneux étagés souvent présents sur la face tangentielle || Estratificación frecuente en la cara tangencial
+Rays visible at ¤x, reddish || Rayons visibles au ¤x, rougeâtres || Radios visibles a ¤x, rojizos
+dark red-brown gum and/or white deposits in some pores || gomme brun-rouge foncé et/ou dépôts blancs dans certains pores || goma marrón rojiza oscura y/o depósitos blancos en algunos poros
+Light pinkish to deep reddish-brown, darkening; lustrous with ribbon figure. || Rosé clair à brun rougeâtre profond, fonçant ; lustré, figure rubanée. || Rosado claro a marrón rojizo intenso, se oscurece; lustroso, con figura en cintas.
+Yellowish-white. || Blanc jaunâtre. || Blanco amarillento.
+None to faint. || Aucune à faible. || Ninguno a débil.
+Mexico through Central America to the Amazon (S. macrophylla); Pacific dry forest of Mexico-Costa Rica (S. humilis); Caribbean & Florida (S. mahagoni). || Du Mexique à l'Amazonie par l'Amérique centrale (S. macrophylla) ; forêt sèche du Pacifique, du Mexique au Costa Rica (S. humilis) ; Caraïbes et Floride (S. mahagoni). || De México a la Amazonia por América Central (S. macrophylla); bosque seco del Pacífico, de México a Costa Rica (S. humilis); Caribe y Florida (S. mahagoni).
+Microscopy separates Swietenia from Khaya (ray structure, crystals); DNA/MS for species. || La microscopie sépare Swietenia de Khaya (structure des rayons, cristaux) ; ADN ou spectrométrie de masse pour l'espèce. || La microscopía separa Swietenia de Khaya (estructura de los radios, cristales); ADN o espectrometría de masas para la especie.
+Neotropical populations only || Populations néotropicales seulement || Solo poblaciones neotropicales
+Light, soft, aromatic reddish wood that is ring/semi-ring porous with marginal parenchyma - the scent plus ring porosity separates it from Swietenia. || Bois rougeâtre léger, tendre et aromatique, à zone poreuse ou semi-poreuse avec parenchyme marginal : l'odeur et la zone poreuse le séparent de Swietenia. || Madera rojiza ligera, blanda y aromática, de porosidad anular o semianular con parénquima marginal: el olor y la porosidad anular la separan de Swietenia.
+Ring-porous to semi-ring-porous: large earlywood pores in a row, smaller latewood pores || Zone poreuse à semi-poreuse : grands pores initiaux alignés, petits pores finaux || Porosidad anular a semianular: poros grandes en fila en la madera temprana, más pequeños en la tardía
+Marginal parenchyma band with the earlywood pores || Bande de parenchyme marginal avec les pores du bois initial || Banda de parénquima marginal junto a los poros de la madera temprana
+Soft, light; aromatic || Tendre, léger ; aromatique || Blanda, ligera; aromática
+ring || à zone poreuse || anular
+Light pinkish to reddish-brown; may exude resin/gum. || Rosé clair à brun rougeâtre ; peut exsuder résine ou gomme. || Rosado claro a marrón rojizo; puede exudar resina o goma.
+Pinkish-white. || Blanc rosé. || Blanco rosado.
+Strong, characteristic spicy-cedar scent (cigar boxes) - key field feature. || Odeur forte et caractéristique de cèdre épicé (boîtes à cigares) : caractère clé sur le terrain. || Olor fuerte y característico a cedro especiado (cajas de puros): rasgo clave en campo.
+Mexico & Caribbean to northern Argentina. || Du Mexique et des Caraïbes au nord de l'Argentine. || De México y el Caribe al norte de Argentina.
+Toona vs Cedrela: microscopy/DNA. || Toona ou Cedrela : microscopie ou ADN. || Toona o Cedrela: microscopía o ADN.
+Populations of Africa || Populations d'Afrique || Poblaciones de África
+end grain through a hand lens || bois de bout vu à la loupe || testa vista con lupa

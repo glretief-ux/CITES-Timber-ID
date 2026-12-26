@@ -53,9 +53,9 @@
         y -= 3; text(caption, { size: 9, grey: 0.25, after: 10 });
       },
       get lost() { return lost; },
-      finish(title, footer) {
+      finish(title, footer, pg) {
         const lostBody = lost;
-        pages.forEach((p, i) => { ops = p; wrap(footer, 7.5, "r", CW - 70).slice(0, 3).forEach((l, k) => draw(l, M, 40 - k * 10, 7.5, "r", 0.35)); const n = codes("Page " + (i + 1) + " of " + pages.length); draw(n, PW - M - width(n, 8, "r"), 40, 8, "r", 0.35); });
+        pages.forEach((p, i) => { ops = p; wrap(footer, 7.5, "r", CW - 70).slice(0, 3).forEach((l, k) => draw(l, M, 40 - k * 10, 7.5, "r", 0.35)); const n = codes((pg || "Page # of #").replace("#", i + 1).replace("#", pages.length)); draw(n, PW - M - width(n, 8, "r"), 40, 8, "r", 0.35); });
         const enc = s => { const a = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) a[i] = s.charCodeAt(i) & 255; return a; };
         const chunks = [], offs = []; let len = 0;
         const put = c => { const a = typeof c === "string" ? enc(c) : c; chunks.push(a); len += a.length; };

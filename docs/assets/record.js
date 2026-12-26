@@ -66,7 +66,7 @@
     if (!v) { box.innerHTML = '<p class="small muted">Enter a species and a product form to see what the listing controls.</p>'; return; }
     if (v.unknown) { box.innerHTML = '<div class="alert grey">Not a listed timber name in this reference. Choose a name from the list, or <a href="index.html">look it up</a>. It is still recorded as typed.</div>'; return; }
     let h = "<p>" + chip(v.app) + ' <span class="chip ann">' + esc(annText(v.codes)) + '</span> <a href="index.html#t/' + v.t.id + '">Open profile</a></p>';
-    if (v.s) h += '<div class="verdict ' + v.s + '"><div class="big">' + VERDICT[v.s] + "</div><p>" + esc(v.note) + "</p>" + (v.extra ? "<p>" + v.extra + "</p>" : "") + (v.s !== "N" ? "<p><b>Ask for:</b> " + DOCS[v.app] + "</p>" : "") + "<p><b>Population covered:</b> " + esc(v.t.population_scope) + "</p></div>";
+    if (v.s) h += '<div class="verdict ' + v.s + '"><div class="big">' + VERDICT[v.s] + "</div><p>" + esc(v.note.replace(/^No annotation: e/, "E")) + "</p>" + (v.extra ? "<p>" + v.extra + "</p>" : "") + (v.s !== "N" ? "<p><b>Ask for:</b> " + DOCS[v.app] + "</p>" : "") + "<p><b>Population covered:</b> " + esc(v.t.population_scope) + "</p></div>";
     else h += '<p class="small muted">' + (v.codes.length > 1 ? "This entry carries more than one annotation. Choose the exact species." : "Now choose the product form.") + "</p>";
     box.innerHTML = h;
   }
@@ -123,14 +123,17 @@
       });
     };
     $("#pcam").onchange = e => add(e.target); $("#plib").onchange = e => add(e.target);
-    $("#shots").addEventListener("click", e => { const b = e.target.closest("[data-drop]"); if (b && confirm("Remove this photo from the record?")) { rec.photos.splice(+b.dataset.drop, 1); drawPhotos(); changed(true); } });
-    $("#rdel").onclick = () => { if (!confirm("Delete this record and its photos from this device? This cannot be undone.")) return; const id = rec.id; clearTimeout(timer); rec = null; keep.del(id).then(() => (location.hash = "")); };
+    $("#shots").addEventListener("click", e => { const b = e.target.closest("[data-drop]"); if (b && confirm(TID.t("Remove this photo from the record?"))) { rec.photos.splice(+b.dataset.drop, 1); drawPhotos(); changed(true); } });
+    $("#rdel").onclick = () => { if (!confirm(TID.t("Delete this record and its photos from this device? This cannot be undone."))) return; const id = rec.id; clearTimeout(timer); rec = null; keep.del(id).then(() => (location.hash = "")); };
     $("#mkpdf").onclick = makePdf;
   }
   function mark(el) { el.className = "inp" + (el.value === "Problem" ? " bad" : el.value === "OK" ? " good" : ""); }
 
+  /* text of a fragment of page code, translated piece by piece */
+  const words = html => { const d = document.createElement("template"); d.innerHTML = html; const w = document.createTreeWalker(d.content, 4); let n, o = ""; while ((n = w.nextNode())) o += n.parentNode.nodeName === "I" ? n.data : TID.t(n.data); return o; };
   function buildPdf(r) {
-    const doc = TIDpdf(), when = nice(local(new Date()));
+    const raw = TIDpdf(), tr = TID.t;
+    const doc = { title: s => raw.title(tr(s)), heading: (s, h) => raw.heading(tr(s), h), text: (s, o) => raw.text(tr(s), o), field: (a, b) => raw.field(tr(a), b), image: raw.image, finish: raw.finish }, when = nice(local(new Date()));
     doc.title("Timber inspection record");
     doc.text("Made with CITES Timber ID on " + when + (r.ref ? "  |  Reference: " + r.ref : ""), { grey: 0.3, size: 9 });
     const fields = list => list.forEach(f => doc.field(f[1], (f[2] === "datetime-local" ? nice(r[f[0]]) : r[f[0]]) || "-"));
@@ -138,25 +141,25 @@
     doc.heading("Species and CITES status");
     const v = verdict(r), product = D.products.find(p => p.id === r.product);
     doc.field("Species recorded", r.suspect ? r.suspect : "-");
-    doc.field("Product form", product ? product.label + " (" + product.hs + ")" : "-");
-    if (v && v.unknown) doc.field("Listing", "Name not matched to a listed timber in this reference.");
+    doc.field("Product form", product ? tr(product.label) + " (" + tr(product.hs) + ")" : "-");
+    if (v && v.unknown) doc.field("Listing", tr("Name not matched to a listed timber in this reference."));
     else if (v) {
-      doc.field("Listed taxon", v.name); doc.field("Appendix", v.app); doc.field("Annotation", annText(v.codes));
-      if (v.s) { doc.field("Screening result", VERDICT[v.s]); doc.field("Annotation note", v.note + (v.extra ? " " + v.extra.replace(/<[^>]+>/g, "") : "")); if (v.s !== "N") doc.field("Documents to ask for", DOCS[v.app].replace(/<[^>]+>/g, "")); }
-      doc.field("Population covered", v.t.population_scope);
-      doc.field("Listing data", "Checked " + D.checked + ". Confirm on speciesplus.net.");
+      doc.field("Listed taxon", v.name); doc.field("Appendix", v.app); doc.field("Annotation", tr(annText(v.codes)));
+      if (v.s) { doc.field("Screening result", tr(VERDICT[v.s])); doc.field("Annotation note", tr(v.note.replace(/^No annotation: e/, "E")) + (v.extra ? " " + words(v.extra) : "")); if (v.s !== "N") doc.field("Documents to ask for", words(DOCS[v.app])); }
+      doc.field("Population covered", tr(v.t.population_scope));
+      doc.field("Listing data", tr("Checked " + D.checked + ". Confirm on speciesplus.net."));
     }
     doc.field("What was seen", r.features || "-");
     doc.heading("Document checks"); fields(PERMIT);
-    CHECKS.forEach(c => doc.field(r.checks[c[0]] || RESULT[0], c[1]));
+    CHECKS.forEach(c => doc.field(r.checks[c[0]] || RESULT[0], tr(c[1])));
     doc.field("Remarks", r.docnotes || "-");
-    doc.heading("Samples and action"); doc.field("Samples", r.samples || "-"); doc.field("Action taken", r.action || "-"); doc.field("Notes", r.notes || "-");
+    doc.heading("Samples and action"); doc.field("Samples", r.samples || "-"); doc.field("Action taken", tr(r.action || "-")); doc.field("Notes", r.notes || "-");
     if (r.photos.length) {
       const first = r.photos[0]; doc.heading("Photographs (" + r.photos.length + ")", Math.min(499 * first.h / first.w, 292) + 80);
-      r.photos.forEach((p, i) => doc.image(new Uint8Array(p.data), p.w, p.h, "Photo " + (i + 1) + (p.caption ? ": " + p.caption : "") + "  (added " + nice(local(new Date(p.added))) + (p.name ? ", file " + p.name : "") + ")"));
+      r.photos.forEach((p, i) => doc.image(new Uint8Array(p.data), p.w, p.h, tr("Photo " + (i + 1)) + (p.caption ? ": " + p.caption : "") + "  (" + tr("added") + " " + nice(local(new Date(p.added))) + (p.name ? ", " + tr("file") + " " + p.name : "") + ")"));
     }
     doc.heading("Signature"); doc.text(" ", { after: 14 }); doc.text("Officer: ______________________________     Date: ______________");
-    return doc.finish("Timber inspection record " + (r.ref || ""), "Screening record, not evidence of species. A hand lens usually reaches genus or group. Confirm with a laboratory and the live CITES listing before enforcement action.");
+    return doc.finish(tr("Timber inspection record") + " " + (r.ref || ""), tr("Screening record, not evidence of species. A hand lens usually reaches genus or group. Confirm with a laboratory and the live CITES listing before enforcement action."), tr("Page") + " # " + tr("of") + " #");
   }
   function makePdf() {
     save();
@@ -199,7 +202,7 @@
       root.innerHTML = h; if (broken) warn();
       $("#rnew").onclick = () => { const r = fresh(); attach(r, pending).then(() => start(r)); };
       if (pending) $("#pdrop").onclick = () => S.clearPending().then(list);
-      if (rows.length) $("#rall").onclick = () => { if (confirm("Delete all " + rows.length + " records and their photos from this device? This cannot be undone.")) (broken ? Promise.resolve(mem.clear()) : S.clear()).then(list); };
+      if (rows.length) $("#rall").onclick = () => { if (confirm(TID.t("Delete all " + rows.length + " records and their photos from this device? This cannot be undone."))) (broken ? Promise.resolve(mem.clear()) : S.clear()).then(list); };
     }).catch(() => { broken = true; list(); });
   }
   /* move the waiting photo from Photo compare into a record */
